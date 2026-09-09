@@ -91,7 +91,8 @@ namespace GeometryArenaJP.Installer
             string given = args.FirstOrDefault(a => !a.StartsWith("--"));
             if (given != null)
             {
-                if (GameLocator.IsGameDirectory(given)) return given;
+                string resolved = GameLocator.Interpret(given);
+                if (resolved != null) return resolved;
                 Console.Error.WriteLine("指定されたフォルダに Geometry Arena が見つかりません: " + given);
                 return null;
             }
@@ -125,11 +126,19 @@ namespace GeometryArenaJP.Installer
 
             Console.WriteLine("Geometry Arena を自動で見つけられませんでした。");
             Console.WriteLine("Steamの「管理」→「ローカルファイルを閲覧」で開くフォルダを貼り付けてください。");
-            Console.Write("> ");
-            string typed = (Console.ReadLine() ?? "").Trim().Trim('"');
-            if (GameLocator.IsGameDirectory(typed)) return typed;
+            Console.WriteLine("エクスプローラーからこの画面にフォルダをドラッグしても入力できます。");
 
-            Console.Error.WriteLine("そのフォルダに Geometry Arena が見つかりません。");
+            for (int attempt = 0; attempt < 3; attempt++)
+            {
+                Console.Write("> ");
+                string typed = Console.ReadLine();
+                if (typed == null) break;
+
+                string resolved = GameLocator.Interpret(typed);
+                if (resolved != null) return resolved;
+
+                Console.Error.WriteLine("そこに Geometry Arena が見つかりません。もう一度どうぞ。");
+            }
             return null;
         }
 
@@ -138,9 +147,12 @@ namespace GeometryArenaJP.Installer
         {
             pause = false;
             Console.WriteLine("administrator: " + Elevation.IsAdministrator());
+            foreach (string line in GameLocator.DescribeSearch()) Console.WriteLine(line);
 
             string given = args.FirstOrDefault(a => !a.StartsWith("--"));
-            string[] found = given != null ? new[] { given } : GameLocator.FindCandidates().ToArray();
+            string[] found = given != null
+                ? new[] { GameLocator.Interpret(given) }.Where(d => d != null).ToArray()
+                : GameLocator.FindCandidates().ToArray();
             if (found.Length == 0)
             {
                 Console.WriteLine("game: not found");
