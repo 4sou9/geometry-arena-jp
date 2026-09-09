@@ -13,28 +13,51 @@ namespace GeometryArenaJP.Installer
     internal static class Program
     {
         private const string Title = "Geometry Arena 日本語化MOD";
+        private const string InstallFlag = "--install";
+        private const string UninstallFlag = "--uninstall";
+
+        private static bool pause;
 
         private static int Main(string[] args)
         {
             Console.OutputEncoding = Encoding.UTF8;
             Console.Title = Title;
 
+            bool chosenOnCommandLine = args.Contains(InstallFlag) || args.Contains(UninstallFlag);
+            pause = !chosenOnCommandLine || args.Contains(Elevation.PauseFlag);
+
             try
             {
-                bool uninstall = args.Contains("--uninstall");
-                bool unattended = uninstall || args.Contains("--install");
-                string gameDir = ResolveGameDirectory(args, unattended);
-                if (gameDir == null) return Finish(2, unattended);
+                if (args.Contains("--diagnose")) return Diagnose(args);
 
-                if (!unattended)
+                string gameDir = ResolveGameDirectory(args, chosenOnCommandLine);
+                if (gameDir == null) return Finish(2);
+
+                bool uninstall = args.Contains(UninstallFlag);
+                if (!chosenOnCommandLine) uninstall = AskUninstall(gameDir);
+
+                // Ask first, elevate second, so nobody has to answer the same question twice.
+                if (!Elevation.CanWriteGameFiles(gameDir) && !args.Contains(Elevation.ElevatedFlag))
                 {
-                    uninstall = AskUninstall(gameDir);
+                    Console.WriteLine();
+                    Console.WriteLine("ゲームフォルダの書き換えに管理者権限が必要です。");
+                    Console.WriteLine("続けるには、この後に出る確認画面で「はい」を選んでください。");
+                    Elevation.Result elevated = Elevation.Relaunch(uninstall ? UninstallFlag : InstallFlag, gameDir);
+                    if (elevated.Ran)
+                    {
+                        // The elevated window reported the result and waited; nothing to add here.
+                        pause = false;
+                        return elevated.ExitCode;
+                    }
+                    if (elevated.Unavailable)
+                        Console.Error.WriteLine("このEXEを右クリックして「管理者として実行」でやり直してください。");
+                    return Finish(elevated.ExitCode);
                 }
 
                 if (uninstall) Uninstall(gameDir);
                 else Install(gameDir);
 
-                return Finish(0, unattended);
+                return Finish(0);
             }
             catch (UnauthorizedAccessException e)
             {
@@ -42,19 +65,19 @@ namespace GeometryArenaJP.Installer
                 Console.Error.WriteLine("ゲームフォルダに書き込めませんでした。");
                 Console.Error.WriteLine("このEXEを右クリックして「管理者として実行」でやり直してください。");
                 Console.Error.WriteLine("(" + e.Message + ")");
-                return Finish(1, false);
+                return Finish(1);
             }
             catch (Exception e)
             {
                 Console.Error.WriteLine();
                 Console.Error.WriteLine("失敗しました: " + e.Message);
-                return Finish(1, false);
+                return Finish(1);
             }
         }
 
-        private static int Finish(int code, bool unattended)
+        private static int Finish(int code)
         {
-            if (!unattended)
+            if (pause)
             {
                 Console.WriteLine();
                 Console.WriteLine("Enterキーで閉じます。");
@@ -63,7 +86,7 @@ namespace GeometryArenaJP.Installer
             return code;
         }
 
-        private static string ResolveGameDirectory(string[] args, bool unattended)
+        private static string ResolveGameDirectory(string[] args, bool chosenOnCommandLine)
         {
             string given = args.FirstOrDefault(a => !a.StartsWith("--"));
             if (given != null)
@@ -94,7 +117,7 @@ namespace GeometryArenaJP.Installer
                 return null;
             }
 
-            if (unattended)
+            if (chosenOnCommandLine)
             {
                 Console.Error.WriteLine("Geometry Arena が見つかりませんでした。フォルダを引数で指定してください。");
                 return null;
@@ -108,6 +131,30 @@ namespace GeometryArenaJP.Installer
 
             Console.Error.WriteLine("そのフォルダに Geometry Arena が見つかりません。");
             return null;
+        }
+
+        /// <summary>Prints what the installer sees, so a bug report can start from facts.</summary>
+        private static int Diagnose(string[] args)
+        {
+            pause = false;
+            Console.WriteLine("administrator: " + Elevation.IsAdministrator());
+
+            string given = args.FirstOrDefault(a => !a.StartsWith("--"));
+            string[] found = given != null ? new[] { given } : GameLocator.FindCandidates().ToArray();
+            if (found.Length == 0)
+            {
+                Console.WriteLine("game: not found");
+                return 2;
+            }
+
+            foreach (string dir in found)
+            {
+                Console.WriteLine("game: " + dir);
+                Console.WriteLine("  valid:     " + GameLocator.IsGameDirectory(dir));
+                Console.WriteLine("  writable:  " + Elevation.CanWriteGameFiles(dir));
+                Console.WriteLine("  installed: " + CodeInjector.IsInjected(Paths.In(dir, Paths.Assembly)));
+            }
+            return 0;
         }
 
         private static bool AskUninstall(string gameDir)
