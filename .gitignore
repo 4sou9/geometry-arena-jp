@@ -9,3 +9,5 @@ Installer/assets/NotoSansJP-GA-*.ttf
 # Dumps of the game's own text, produced locally with JapaneseMod/dump.enabled.
 translation/work.json
 translation/dump.json
+__pycache__/
+*.pyc
