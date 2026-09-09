@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <AssemblyName>GeometryArenaJP</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <NoWarn>$(NoWarn);CS0436;MSB3277;NU1701</NoWarn>
+    <!-- Overridden by build.ps1; the default is the usual Steam location. -->
+    <GameDir Condition="'$(GameDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Geometry Arena</GameDir>
+    <ManagedDir>$(GameDir)\Geometry Arena_Data\Managed</ManagedDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- The installer is a separate project; keep its sources out of this assembly. -->
+    <Compile Remove="Installer/**" />
+    <None Remove="Installer/**" />
+    <Compile Remove="dist/**" />
+    <None Remove="dist/**" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine"><HintPath>$(ManagedDir)\UnityEngine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UIModule"><HintPath>$(ManagedDir)\UnityEngine.UIModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(ManagedDir)\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

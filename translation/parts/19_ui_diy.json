@@ -1,0 +1,8 @@
+{
+ "LanguageText.skillModule.specialEffect": "特殊効果：",
+ "LanguageText.skillModule.abilityChange": "能力値の変化：",
+ "LanguageText.diy.customizeEnemyColor": "敵の色を指定",
+ "LanguageText.diy.customizeBulletAlpha": "弾を半透明に",
+ "LanguageText.diy.endlessAutoRun": "自動開始",
+ "LanguageText.diy.endlessAutoRunTip": "cd秒後に自動で開始します。\\n（止めたい場合は一時停止画面の右側で設定してください。）"
+}

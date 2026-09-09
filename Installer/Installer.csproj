@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <RootNamespace>GeometryArenaJP.Installer</RootNamespace>
+    <AssemblyName>GeometryArenaJP-Installer</AssemblyName>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <!-- One file the user can double-click: no unzip, no .NET runtime to install. -->
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Mono.Cecil" Version="0.11.5" />
+  </ItemGroup>
+
+  <!-- Built by build.ps1 before this project, so the mod assembly is already in place. -->
+  <ItemGroup>
+    <EmbeddedResource Include="assets\GeometryArenaJP.dll" LogicalName="GeometryArenaJP.dll" />
+    <EmbeddedResource Include="assets\japanese.json" LogicalName="japanese.json" />
+    <EmbeddedResource Include="assets\scene_japanese.json" LogicalName="scene_japanese.json" />
+    <EmbeddedResource Include="assets\NotoSansJP-GA-Regular.ttf" LogicalName="NotoSansJP-GA-Regular.ttf" />
+    <EmbeddedResource Include="assets\NotoSansJP-GA-Bold.ttf" LogicalName="NotoSansJP-GA-Bold.ttf" />
+  </ItemGroup>
+
+</Project>

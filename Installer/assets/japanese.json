@@ -1,0 +1,5722 @@
+[
+ {
+  "key": "DataBase.dataBattleBuffs[0].infos",
+  "jp": "fac1tがfac2pm、fac0n秒間持続。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[0].names",
+  "jp": "射速2倍"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[10].infos",
+  "jp": "fac1tがfac2pm、fac0n秒間持続。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[10].names",
+  "jp": "射速3倍"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[11].infos",
+  "jp": "fac1tがfac2pa、fac3tが2倍、fac0n秒間持続。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[11].names",
+  "jp": "スーパークリティカル"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[12].infos",
+  "jp": "範囲爆発を起こします。ダメージは[fac1t^2 fac3pm]です。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[12].names",
+  "jp": "範囲爆発"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[13].infos",
+  "jp": "fac1pnのfac2tを回復します（切り上げ）。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[13].names",
+  "jp": "50%回復"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[14].infos",
+  "jp": "ランダムな敵に榴弾をfac1n発撃ちます。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[14].names",
+  "jp": "三重榴弾"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[1].infos",
+  "jp": "fac1tがfac2pa、fac3tがfac4pa、fac0n秒間持続。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[1].names",
+  "jp": "クリティカル強化"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[20].infos",
+  "jp": "すべての敵の行動速度がfac1pm、fac0n秒間持続。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[20].names",
+  "jp": "時間停止"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[21].infos",
+  "jp": "fac1tがfac2pm、fac3tがfac4pm、fac5tがfac6pm、fac7tがfac8pm、fac0n秒間持続。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[21].names",
+  "jp": "火力全開"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[22].infos",
+  "jp": "fac1pnのfac2tを回復します（切り上げ）。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[22].names",
+  "jp": "全回復"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[23].infos",
+  "jp": "fac1n秒ごとに地雷を1個生成、fac0n秒間持続。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[23].names",
+  "jp": "地雷陣"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[2].infos",
+  "jp": "fac1tがfac2pm、fac0n秒間持続。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[2].names",
+  "jp": "移動速度2倍"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[30].infos",
+  "jp": "範囲爆発を3回連続で起こします。1回のダメージは[fac1t^2 fac3pm]です。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[30].names",
+  "jp": "究極連鎖爆発"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[31].infos",
+  "jp": "ランダムな敵に榴弾をfac1n発、高速で連射します。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[31].names",
+  "jp": "榴弾の雨"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[32].infos",
+  "jp": "fac1n秒ごとに地雷を1個生成、fac0n秒間持続。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[32].names",
+  "jp": "究極地雷陣"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[33].infos",
+  "jp": "fac1tがfac2pm、fac3tがfac4pm、fac5tがfac6pm、さらにすべての敵の行動速度がfac7pm、fac0n秒間持続。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[33].names",
+  "jp": "天神降臨"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[3].infos",
+  "jp": "fac0n秒間にミサイルを複数発射します。発射数はあなたのfac1tに応じて変わります。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[3].names",
+  "jp": "ミサイル群"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[4].infos",
+  "jp": "fac1pnのfac2tを回復します（切り上げ）。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[4].names",
+  "jp": "20%回復"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[5].infos",
+  "jp": "ランダムな敵に榴弾を1発撃ちます。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[5].names",
+  "jp": "榴弾1発"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[6].infos",
+  "jp": "地雷を1個生成します。"
+ },
+ {
+  "key": "DataBase.dataBattleBuffs[6].names",
+  "jp": "地雷1個"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[0].names",
+  "jp": "イージーモード"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[10].names",
+  "jp": "中央砲台"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[11].names",
+  "jp": "原始武器"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[12].infos",
+  "jp": "最大難度レベルから開始します。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[12].names",
+  "jp": "ベテラン"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[13].infos",
+  "jp": "壁に触れるとダメージを1回受け、反発力が5倍になります。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[13].names",
+  "jp": "強壁"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[14].infos",
+  "jp": "ボスの体力が3倍になります。\nボスを倒したときに得られるスターと欠片も3倍になります。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[14].names",
+  "jp": "三倍の楽しみ"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[15].infos",
+  "jp": "隣り合った同種の敵が融合します。\n融合後の敵の体力と融合レベルは2体の合計になります（新規の敵の融合レベルは1です）。\n融合レベルが1上がるごとに、敵のサイズ+60%、移動速度と射速+5%。\n召喚や分裂の能力を持つ敵の場合、召喚・分裂で生まれた敵は親の融合レベルを引き継ぎます。\n融合レベルが90以上になった敵は、それ以上融合しません。\n\nヒント：召喚や分裂で生まれた敵は欠片を落とさず、スター報酬も30%です。\n融合後は、それぞれの敵に応じた欠片とスターの報酬が正しく合算されます。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[15].names",
+  "jp": "幾何融合"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[16].infos",
+  "jp": "すべてが同じ比率で縮小されます。\nただし敵の移動速度は下がりません。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[16].names",
+  "jp": "ミクロの世界"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[17].infos",
+  "jp": "すべての敵があなたの位置に出現し、出現に必要な演出時間も短くなります。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[17].names",
+  "jp": "熱狂的ファン"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[18].infos",
+  "jp": "進攻フェイズの終了時に、戦場アイテムがすべて消えます。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[18].names",
+  "jp": "一掃"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[19].infos",
+  "jp": "ショップの枠が1つ減りますが、ゲーム開始時のショップには必ずレジェンダリー強化が並びます。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[19].names",
+  "jp": "経済危機"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[1].infos",
+  "jp": "召喚能力を持つ敵は、一度に召喚する数が2倍になります。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[1].names",
+  "jp": "大群"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[20].infos",
+  "jp": "すべての敵は体力が減るほどサイズが大きくなり、最大2.5倍になります。\nこの効果は敵の他のサイズ増加効果と重なります。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[20].names",
+  "jp": "フグの闘技場"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[21].infos",
+  "jp": "カラーによる能力の変動がなくなります。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[21].names",
+  "jp": "保守派"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[22].infos",
+  "jp": "慣性が支配する世界に入り、まったく新しい操作感になります。\n進攻フェイズの終了時に滑走は自動で止まります（放浪モードを除く）。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[22].names",
+  "jp": "宇宙遊泳"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[23].infos",
+  "jp": "進攻フェイズ中、3秒ごとに自分にダメージを与えます。\nダメージ量は現在の体力の20%です（切り捨て、最低1）。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[23].names",
+  "jp": "生命流出"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[24].infos",
+  "jp": "敵は死亡時に爆発し、あなたに1ダメージを与えます。\n爆発範囲は敵のサイズに応じて変わります。\n\nヒント：「打たれ弱い」も有効にしている場合、ダメージは3になります。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[24].names",
+  "jp": "距離を取れ"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[25].infos",
+  "jp": "進攻フェイズ中、時間の経過とともに戦場が狭くなります。\n準備フェイズに入ると戦場は元の広さに戻ります。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[25].names",
+  "jp": "収縮"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[26].infos",
+  "jp": "n秒ごとに、Bossが他の敵1体（種類は問わず）をランダムに捕食し、体力を回復してサイズを大きくします。\nnは[Bossの現在体力 / 最大体力 x3]で、最低0.3です。\nBossの体力回復量は捕食した敵の現在体力と同じで、サイズ増加量は捕食した敵の現在サイズ x60%です。\nこの効果でBossの最大体力は増えません。\nBossが複数いる場合、互いを捕食することがあります。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[26].names",
+  "jp": "捕食者"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[27].infos",
+  "jp": "敵は移動タイプに応じて、次のいずれかのバフを得ます。\n追尾タイプはより機敏に旋回します（旋回速度 x300%）。\n跳弾タイプはより速く動きます（移動速度 x150%）。\n突進タイプはより頻繁に突進します（突進間隔 x33%）。\n跳躍タイプはより頻繁に跳びます（跳躍間隔 x50%）。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[27].names",
+  "jp": "特殊訓練"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[28].infos",
+  "jp": "進攻フェイズの終了時に、体力とシールドが回復しなくなります。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[28].names",
+  "jp": "補給断絶"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[29].infos",
+  "jp": "あなたがダメージを受けるたびに、場にいるすべての敵が体力を10%回復します。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[29].names",
+  "jp": "養育者"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[2].names",
+  "jp": "猛攻"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[30].infos",
+  "jp": "あなたのノックバック効果はBossに一切効かなくなります。弾、剣、バリアなどすべて含みます。\n敵に接触したとき、敵が受ける反発力は半分に、あなたが受ける反発力は3倍になります。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[30].names",
+  "jp": "踏み止まる者"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[31].infos",
+  "jp": "敵同士が衝突し、互いに弾き飛ばし合います。\n「幾何融合」を同時に有効にしている場合、融合条件を満たす敵は衝突せずに融合します。\nBossは弾き飛ばされません。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[31].names",
+  "jp": "バンパーカー闘技場"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[3].names",
+  "jp": "加速する世界"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[4].names",
+  "jp": "巨人の国"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[5].names",
+  "jp": "丸腰"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[6].names",
+  "jp": "丸腰装備"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[7].infos",
+  "jp": "エリートの体力、サイズ、射速が2倍になります。\nエリートを倒したときに得られるスターと欠片も2倍になります。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[7].names",
+  "jp": "エリート挑戦"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[8].infos",
+  "jp": "敵から受けるダメージが3倍になります。\n自分で自分に与えるダメージはこのオプションの影響を受けません。"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[8].names",
+  "jp": "打たれ弱い"
+ },
+ {
+  "key": "DataBase.dataDifficultyOptions[9].names",
+  "jp": "照準喪失"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[0].names",
+  "jp": "単三角"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[10].names",
+  "jp": "小さな太陽"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[11].names",
+  "jp": "十八合一"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[12].names",
+  "jp": "単円"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[13].names",
+  "jp": "単円環"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[14].names",
+  "jp": "二重円環"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[15].names",
+  "jp": "双半円"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[16].names",
+  "jp": "四重円環"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[17].names",
+  "jp": "四分割円"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[18].names",
+  "jp": "ドーナツ"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[19].names",
+  "jp": "扇風機"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[1].names",
+  "jp": "双三角"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[20].names",
+  "jp": "二層ドーナツ"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[21].names",
+  "jp": "大円環"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[22].names",
+  "jp": "八分割円"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[23].names",
+  "jp": "四層ドーナツ"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[24].names",
+  "jp": "単四角"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[25].names",
+  "jp": "中空四角"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[26].names",
+  "jp": "双四角"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[27].names",
+  "jp": "三連四角"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[28].names",
+  "jp": "巨大四角"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[29].names",
+  "jp": "小型空母"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[2].names",
+  "jp": "重なり三角"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[30].names",
+  "jp": "２×２キューブ"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[31].names",
+  "jp": "十字四角"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[32].names",
+  "jp": "大風車"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[33].names",
+  "jp": "３×３キューブ"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[34].names",
+  "jp": "大型空母"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[35].names",
+  "jp": "４×４キューブ"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[36].names",
+  "jp": "単三角"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[37].names",
+  "jp": "平四角（廃止）"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[38].names",
+  "jp": "幅広四角（廃止）"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[3].names",
+  "jp": "ピラミッド"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[4].names",
+  "jp": "クローバー"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[5].names",
+  "jp": "六合一"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[6].names",
+  "jp": "四つ葉のクローバー"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[7].names",
+  "jp": "手裏剣"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[8].names",
+  "jp": "重なり手裏剣"
+ },
+ {
+  "key": "DataBase.dataEnemyModels[9].names",
+  "jp": "大ピラミッド"
+ },
+ {
+  "key": "DataBase.dataGuides[0].infos",
+  "jp": "Geometry Arena へようこそ！\n\nこれはゲーム内マニュアルです。\nこのゲームを遊ぶうえで必要な基礎をここで学べます。\n\n左側が目次です。見たい項目を選んでください。\n目次は複数ページあります。目次下部の三角ボタンを押すか、A/D（←/→）でページをめくれます。\nW/S（↑/↓）で前後の項目に移動します。"
+ },
+ {
+  "key": "DataBase.dataGuides[0].names",
+  "jp": "ようこそ！"
+ },
+ {
+  "key": "DataBase.dataGuides[10].infos",
+  "jp": "ロビー右上の「難度オプション」欄で、次のゲームの難度オプションを設定します。\n\n最初の「イージーモード」以外はすべて、ゲームをより手強く、あるいは面白くし、獲得スターを増やします。\n\n組み合わせは完全に自由です。好きなように組み合わせて、大量のスターを狙いましょう。"
+ },
+ {
+  "key": "DataBase.dataGuides[10].names",
+  "jp": "難度オプション"
+ },
+ {
+  "key": "DataBase.dataGuides[11].infos",
+  "jp": "1回のゲームは複数のレベルで構成されます。\n\n通常モードでは1ゲームにつき20レベルです。\nエンドレスモードと放浪モードではレベルは無限に続きます。\n\n各レベルは準備フェイズと進攻フェイズからなります。\nつまり、この2つのフェイズの繰り返しがゲームの流れです。\n\nゲーム中はいつでも画面右上で現在のレベル情報を確認できます。"
+ },
+ {
+  "key": "DataBase.dataGuides[11].names",
+  "jp": "ゲームの流れ"
+ },
+ {
+  "key": "DataBase.dataGuides[12].infos",
+  "jp": "準備フェイズでできることは3つです。\n画面右下に「ショップ」「挑戦」「出撃」の3つのボタンがあります。\n\n「ショップ」には頻繁に足を運び、欠片を使って欲しい強化を買いましょう。\n\n今の難度に余裕があるなら、「挑戦」パネルで難度レベルを上げてみてください。報酬が増えます。\n\nすべての準備が整ったら「出撃」を押します。準備フェイズが終わり、進攻フェイズが始まります。\n\n各システムの詳細は対応する項目を見てください。"
+ },
+ {
+  "key": "DataBase.dataGuides[12].names",
+  "jp": "準備フェイズ"
+ },
+ {
+  "key": "DataBase.dataGuides[13].infos",
+  "jp": "進攻フェイズでは戦闘に集中するだけです。\n\n敵が四方から現れ、あなたに襲いかかります。\n敵を倒すと欠片とスターが手に入ります。\n\nすべての敵を倒すと進攻フェイズが終わり、次のレベルの準備フェイズに移ります。\n\n進攻フェイズ中は戦場アイテムがランダムに出現します。\n拾うと一時的に能力値が上がったり、特殊能力が得られたりします。"
+ },
+ {
+  "key": "DataBase.dataGuides[13].names",
+  "jp": "進攻フェイズ"
+ },
+ {
+  "key": "DataBase.dataGuides[14].infos",
+  "jp": "ゲームには三角、円、四角などの基本図形からなる36種類の敵がいます。\n\n敵はそれぞれ形状、体力、サイズ、移動タイプ、速度が異なります。\n個別の数値は「敵図鑑」で確認できます。\n\n通常の敵と比べて、エリートは欠片2倍・スター10倍、ボスは欠片5倍・スター30倍を落とします。"
+ },
+ {
+  "key": "DataBase.dataGuides[14].names",
+  "jp": "敵"
+ },
+ {
+  "key": "DataBase.dataGuides[15].infos",
+  "jp": "欠片はゲーム内の重要な資源です。\n\n「進攻フェイズ」で敵を倒すと手に入り、「強化ショップ」で強化を買うのに使います。\n\n通常の敵と比べて、エリートは2倍、ボスは5倍の欠片を落とします。\n\n難度レベルを上げると、獲得できる欠片の数も増えます。"
+ },
+ {
+  "key": "DataBase.dataGuides[15].names",
+  "jp": "欠片"
+ },
+ {
+  "key": "DataBase.dataGuides[16].infos",
+  "jp": "敵を倒すとスターが手に入ります。\n\n通常の敵と比べて、エリートは10倍、ボスは30倍のスターを落とします。\n\nスターはスコアも兼ねており、ランキングの基準になります。\n\nゲーム終了後はロビーに戻り、スターを使ってクラスの才能をレベルアップできます。\n\nルーン工房の解放後は、ルーンショップでスターをジオメトリコインに交換できます。\n\n難度オプションと難度レベルは獲得スター数に影響します。\n準備が整ったら、難度オプションを増やすか難度レベルを上げて、より多くのスターを狙いましょう。"
+ },
+ {
+  "key": "DataBase.dataGuides[16].names",
+  "jp": "スター"
+ },
+ {
+  "key": "DataBase.dataGuides[17].infos",
+  "jp": "ゲーム終了後にジオメトリコインが手に入ります。\n枚数は難度オプションや難度レベルの影響を受けず、ルーン工房でのみ使えます。\n\n基本的に、生き延びたレベル1つにつき1枚もらえます。\n各クラスの熟練度を上げると枚数が増えます。\nエンドレスモードと放浪モードではジオメトリコイン x120%。\n\nスターが余っていれば、ルーンショップでジオメトリコインに交換することもできます。"
+ },
+ {
+  "key": "DataBase.dataGuides[17].names",
+  "jp": "ジオメトリコイン"
+ },
+ {
+  "key": "DataBase.dataGuides[18].infos",
+  "jp": "準備フェイズで画面右下の「ショップ」を押すと、強化ショップのパネルが開きます。\n\n強化ショップにはさまざまな強化がランダムに並び、欠片を使って買えます。\n一般に、ランクが高い強化ほど出現確率は低くなります。\n\nショップは進攻フェイズが終わるたびに自動更新されます。\n「更新」ボタンを押せば欠片を使って手動更新もできます。\n手動更新を1回行うごとに、次の手動更新の費用が欠片1つ分ずつ上がります。\n自動更新させたくない場合は「ロック」ボタンを押して一時的に止められます。"
+ },
+ {
+  "key": "DataBase.dataGuides[18].names",
+  "jp": "強化ショップ"
+ },
+ {
+  "key": "DataBase.dataGuides[19].infos",
+  "jp": "準備フェイズで画面右下の「挑戦」を押すと、難度レベルのパネルが開きます。\n\n初期状態では難度レベルFから始まります。\n難度レベルを上げると敵の能力値が上がりますが、獲得できる欠片とスターが増え、高ランク強化の出現確率も上がります。\n\n自分の実力を見極めながら、好きなだけ上げてください。\n\nまだゲームに慣れていないうちは、当面は難度レベルFのままをおすすめします。\n\n一度上げた難度レベルは下げられません。ただし強化ショップで「青い薬」を買うと1段階だけ下げられます。"
+ },
+ {
+  "key": "DataBase.dataGuides[19].names",
+  "jp": "難度レベル"
+ },
+ {
+  "key": "DataBase.dataGuides[1].infos",
+  "jp": "[移動]\nWSAD または ↑↓←→\n\n[射撃]\n左クリック\n\n[スキル]\n右クリック または スペースキー\n （詳しい使い方は各クラスのスキル説明を確認してください）"
+ },
+ {
+  "key": "DataBase.dataGuides[1].names",
+  "jp": "操作"
+ },
+ {
+  "key": "DataBase.dataGuides[20].infos",
+  "jp": "通常モードをクリアすると、エンドレスモードとルーン工房が解放されます。\n\nエンドレスモードでは本物の挑戦と大量のスター報酬が待っており、ランキングにも参加できます。\n\nルーン工房では固有のルーンを作り、それを携えてより多くのレベルに挑めます。"
+ },
+ {
+  "key": "DataBase.dataGuides[20].names",
+  "jp": "最初の一歩"
+ },
+ {
+  "key": "DataBase.dataGuides[21].infos",
+  "jp": "ssEndlessInfo"
+ },
+ {
+  "key": "DataBase.dataGuides[21].names",
+  "jp": "エンドレスモード"
+ },
+ {
+  "key": "DataBase.dataGuides[22].infos",
+  "jp": "ssWanderInfo"
+ },
+ {
+  "key": "DataBase.dataGuides[22].names",
+  "jp": "放浪モード"
+ },
+ {
+  "key": "DataBase.dataGuides[23].infos",
+  "jp": "ssDailyInfo"
+ },
+ {
+  "key": "DataBase.dataGuides[23].names",
+  "jp": "デイリーチャレンジ"
+ },
+ {
+  "key": "DataBase.dataGuides[24].infos",
+  "jp": "通常モードをクリアすると、ルーン工房を訪れられるようになります。\n\nルーン工房には「管理」と「ショップ」の2つの機能があります。\n「管理」ページではルーンの装備と合成ができます。\n「ショップ」ページでは新しいルーンの購入と古いルーンの回収ができます。\n\nルーンの育成は複雑ですが、まずは単純なルーンを買って合成してみてください。\n\n各システムの詳細は対応する項目を見てください。"
+ },
+ {
+  "key": "DataBase.dataGuides[24].names",
+  "jp": "ルーン工房"
+ },
+ {
+  "key": "DataBase.dataGuides[25].infos",
+  "jp": "ルーンショップではジオメトリコインを使ってルーンを買えます。\n\nルーンショップは自動更新されません。\n「更新」ボタンを押し、ジオメトリコイン1枚を使って手動で更新します。\nまた3分ごとに無料更新の機会が1回得られます。\n\n更新のたびに驚きがあり、ときには特性9個のレジェンダリールーンが現れることもあります。\n\nスターが余っていれば、ここでジオメトリコインに交換できます。\n交換回数が増えるほど交換価格が徐々に上がる点に注意してください。"
+ },
+ {
+  "key": "DataBase.dataGuides[25].names",
+  "jp": "ルーンショップ"
+ },
+ {
+  "key": "DataBase.dataGuides[26].infos",
+  "jp": "ルーンは合成によって強くなります。\n\n2つのルーンを合成スロットに入れ、「合成」ボタンを押すとジオメトリコイン1枚で合成を試せます。\nその後、合成結果の候補が画面に表示されます。\n\n結果に満足できない場合は「再合成」ボタンを押し、ジオメトリコイン1枚を使って結果を作り直せます。\n\n合成をやめたい場合は「あとで決める」ボタンを押すと2つのルーンが戻ります。ただし使ったジオメトリコインは戻りません。\n\n結果に満足したら「決定」ボタンを押します。2つのルーンが消費され、合成されたルーンが手に入ります。\nおめでとうございます、ルーン合成の完了です！\n\nルーン合成ではルーンのランク、特性の数、特性の内容を強化できます。\n最大で特性9個のレジェンダリールーンを作れます。"
+ },
+ {
+  "key": "DataBase.dataGuides[26].names",
+  "jp": "ルーン合成"
+ },
+ {
+  "key": "DataBase.dataGuides[2].infos",
+  "jp": "メインメニュー左下の「ランキング」ボタンを押すと順位データを見られます。\n\nエンドレスモード、放浪モード、デイリーチャレンジの3モード分のデータがあります。\n\nランキングはクラスごとに分かれています。\n\n見たいモードとクラスはパネル上部で選べます。"
+ },
+ {
+  "key": "DataBase.dataGuides[2].names",
+  "jp": "ランキング"
+ },
+ {
+  "key": "DataBase.dataGuides[3].infos",
+  "jp": "メインメニュー左下の「図鑑」ボタンを押すと図鑑を見られます。\n\n強化、敵、戦場アイテムの3種類があります。\n\n強化図鑑では、ゲーム中に実際に出会った強化だけがアイコンとして点灯します。\n\n敵図鑑では、すべての敵の形状、ランク、体力、サイズ、速度、移動タイプ、召喚能力を確認できます。\n\n戦場アイテム図鑑では、すべてのアイテムのランクと効果を確認できます。"
+ },
+ {
+  "key": "DataBase.dataGuides[3].names",
+  "jp": "図鑑"
+ },
+ {
+  "key": "DataBase.dataGuides[4].infos",
+  "jp": "メインメニュー中央の「ゲーム開始」ボタンを押すとロビーに入ります。\n\nロビーではクラス、カラー、難度オプションを自由に選び、自分好みのゲームに調整できます。\n\nさらにここでクラスを強化したり、ルーン工房に入ってルーンを作ったりもできます。\n\n各システムの詳細は対応する項目を見てください。"
+ },
+ {
+  "key": "DataBase.dataGuides[4].names",
+  "jp": "ロビー"
+ },
+ {
+  "key": "DataBase.dataGuides[5].infos",
+  "jp": "ロビー左上の「クラス」欄で、アイコンを押すとクラスを選べます。\n\nゲームには12のクラスがあります。\n初めて遊ぶときは3つだけ使えます。\n心配はいりません。「才能」欄でクラススキルをレベルアップすれば、新しいクラスが解放されます。\nこの12クラスはそれぞれ能力値、スキル、スキルモジュールが異なります。\n\n「クラス」欄のアイコンにカーソルを合わせると能力値が、「カラー」欄の右にある「スキル」アイコンに合わせるとクラススキルの説明が表示されます。"
+ },
+ {
+  "key": "DataBase.dataGuides[5].names",
+  "jp": "クラス"
+ },
+ {
+  "key": "DataBase.dataGuides[6].infos",
+  "jp": "ロビー左上の「カラー」欄で、アイコンを押すと色を選べます。\n機体と弾の色が変わり、能力にも変化が生じます。\n\n最初は3色しか使えません。\n「才能」欄でクラスのカラーランクを上げると、より多くの色を使えるようになります。"
+ },
+ {
+  "key": "DataBase.dataGuides[6].names",
+  "jp": "カラー"
+ },
+ {
+  "key": "DataBase.dataGuides[7].infos",
+  "jp": "ロビー左下の「才能」欄では、スターを使ってクラスの能力値、スキル、カラーランクをレベルアップできます。\n\nただし「熟練度」だけはスターでは上がらず、プレイすることでのみ上昇します。\nクラス熟練度を上げると、獲得できるジオメトリコインの枚数とそのクラスの弾ダメージが永続的に増加します。\nクラス熟練度が上がると、スキルモジュールも解放されていきます。\n\n才能はクラスごとに独立していますが、あるクラスの才能を上げると全クラスがわずかに強化されます。"
+ },
+ {
+  "key": "DataBase.dataGuides[7].names",
+  "jp": "才能"
+ },
+ {
+  "key": "DataBase.dataGuides[8].infos",
+  "jp": "ロビー右下の「能力値」欄ですべての能力値を確認できます。\n\n能力値はクラス、カラー、ルーン、才能、難度オプションによって決まります。\n\n各項目にカーソルを合わせると詳細が表示されます。"
+ },
+ {
+  "key": "DataBase.dataGuides[8].names",
+  "jp": "能力値"
+ },
+ {
+  "key": "DataBase.dataGuides[9].infos",
+  "jp": "「才能」欄の右にある「スキルモジュール」欄でクラスのモジュールを確認できます。\n\nクラススキルが最大レベルに達すると、そのクラスのスキルモジュールが解放されます。\n\nクラス熟練度が高いほど、解放されるモジュールが増えます。\n\nスキルモジュールには利点と欠点があり、能力値とスキルの挙動を変化させます。\n\n組み合わせは完全に自由なので、自分だけの戦い方を作り上げられます。"
+ },
+ {
+  "key": "DataBase.dataGuides[9].names",
+  "jp": "スキルモジュール"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].jobInfo",
+  "jp": "標準的な能力値を持ち、シールドで敵を防ぎます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].jobName",
+  "jp": "ソルジャー"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillLevels[0].skillInfoArray",
+  "jp": "skbを押し続けると自機の周囲にシールドを展開し、敵を押しのけます。\nシールド展開中も射撃できます。\n展開中は毎秒fac1nのエネルギーを消費します。\n展開していないときは毎秒fac2nのエネルギーを回復します。\nエネルギーはfac3nまで蓄えられます。 "
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillLevels[0].skillNameArray",
+  "jp": "バリア"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillLevels[1].skillInfoArray",
+  "jp": "skbを押し続けると自機の周囲にシールドを展開し、敵を押しのけます。\nシールド展開中も射撃できます。\n展開中は毎秒fac1nのエネルギーを消費します。\n展開していないときは毎秒fac2nのエネルギーを回復します。\nエネルギーはfac3nまで蓄えられます。\nshradがfac0pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillLevels[1].skillNameArray",
+  "jp": "バリア"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillLevels[2].skillInfoArray",
+  "jp": "skbを押し続けると自機の周囲にシールドを展開し、敵を押しのけます。\nシールド展開中も射撃できます。\n展開中は毎秒fac1nのエネルギーを消費します。\n展開していないときは毎秒fac2nのエネルギーを回復します。\nエネルギーはfac3nまで蓄えられます。\nshradがfac0pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillLevels[2].skillNameArray",
+  "jp": "バリア"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillModules[0].skillModuleInfos",
+  "jp": "shradがfac0pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillModules[0].skillModuleNames",
+  "jp": "重装兵"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillModules[1].skillModuleInfos",
+  "jp": "sSkillName使用中、fac0tがfac1pm。ただしencostがfac2pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillModules[1].skillModuleNames",
+  "jp": "エネルギーガン"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillModules[2].skillModuleInfos",
+  "jp": "shradがfac0pm、encostがfac1pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillModules[2].skillModuleNames",
+  "jp": "省エネ"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillModules[3].skillModuleInfos",
+  "jp": "シールドは正面の敵しか防げなくなりますが、encostがfac0pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillModules[3].skillModuleNames",
+  "jp": "攻勢"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillModules[4].skillModuleInfos",
+  "jp": "enmaxがfac0pm、enrecがfac1pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillModules[4].skillModuleNames",
+  "jp": "急速充電"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillModules[5].skillModuleInfos",
+  "jp": "進攻フェイズ中、fac0n秒ごとに現在位置にupType3Nameを1個生成しますが、射撃はできなくなります。\nupType3Name系統の強化を1つ持つごとに、生成間隔がfac1n秒短くなります（最短fac2n秒）。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillModules[5].skillModuleNames",
+  "jp": "工兵"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillModules[6].skillModuleInfos",
+  "jp": "敵がバリアに触れると、[fac0t ^2]のダメージを与えます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[0].skillModules[6].skillModuleNames",
+  "jp": "棘のバリア"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].jobInfo",
+  "jp": "レーザーを撃ち、体力の管理が鍵になります。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].jobName",
+  "jp": "プリズム"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillLevels[0].skillInfoArray",
+  "jp": "通常弾の代わりにレーザーを放ちます。\nレーザーは敵を貫通します。\nレーザーはupType1Name、upType2Name、upType4Name系統の強化の効果を発動しませんが、特定のスキルモジュールで反射できます。\nupType0Name系統の強化を1つ持つごとに、sLaserFireNumがfac5nm。ただし射出方向が散らばります。\nsLaserDamageFrequencyはあなたのfac0t、sLaserDamageはあなたのfac9t、sLaserWidthは[fac1t^0.5]に比例し、sLaserLengthはあなたのfac2tです。\nレーザーはクリティカルしますが、クリティカルはsLaserDamageのみを上げ、sLaserWidthとsLaserLengthには影響しません。\nfac3tとfac4tはレーザーに影響しません。\n\nskbを押し続けるとsLaserOverloadに入ります。sLaserWidthがfac5pm、sLaserDamageがfac6pmになりますが、fac7n秒ごとに自分にfac8nのダメージを与えます。\nこのダメージ量は他の仕組みの影響を受けませんが、シールドで打ち消せます。\n\n*性能最適化のため、プリズムのfac2tが1000を超えると、超過分はfac9tの補正に変換されます。\n\n*このクラスの使用中、強化ショップにupType1Name、upType2Name、upType4Name系統の強化は並びません。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillLevels[0].skillNameArray",
+  "jp": "レーザー"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillLevels[1].skillInfoArray",
+  "jp": "通常弾の代わりにレーザーを放ちます。\nレーザーは敵を貫通します。\nレーザーはupType1Name、upType2Name、upType4Name系統の強化の効果を発動しませんが、特定のスキルモジュールで反射できます。\nupType0Name系統の強化を1つ持つごとに、sLaserFireNumがfac5nm。ただし射出方向が散らばります。\nsLaserDamageFrequencyはあなたのfac0t、sLaserDamageはあなたのfac9t、sLaserWidthは[fac1t^0.5]に比例し、sLaserLengthはあなたのfac2tです。\nレーザーはクリティカルしますが、クリティカルはsLaserDamageのみを上げ、sLaserWidthとsLaserLengthには影響しません。\nfac3tとfac4tはレーザーに影響しません。\n\nskbを押し続けるとsLaserOverloadに入ります。sLaserWidthがfac5pm、sLaserDamageがfac6pmになりますが、fac7n秒ごとに自分にfac8nのダメージを与えます。\nこのダメージ量は他の仕組みの影響を受けませんが、シールドで打ち消せます。\n\n*性能最適化のため、プリズムのfac2tが1000を超えると、超過分はfac9tの補正に変換されます。\n\n*このクラスの使用中、強化ショップにupType1Name、upType2Name、upType4Name系統の強化は並びません。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillLevels[1].skillNameArray",
+  "jp": "レーザー"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillLevels[2].skillInfoArray",
+  "jp": "通常弾の代わりにレーザーを放ちます。\nレーザーは敵を貫通します。\nレーザーはupType1Name、upType2Name、upType4Name系統の強化の効果を発動しませんが、特定のスキルモジュールで反射できます。\nupType0Name系統の強化を1つ持つごとに、sLaserFireNumがfac5nm。ただし射出方向が散らばります。\nsLaserDamageFrequencyはあなたのfac0t、sLaserDamageはあなたのfac9t、sLaserWidthは[fac1t^0.5]に比例し、sLaserLengthはあなたのfac2tです。\nレーザーはクリティカルしますが、クリティカルはsLaserDamageのみを上げ、sLaserWidthとsLaserLengthには影響しません。\nfac3tとfac4tはレーザーに影響しません。\n\nskbを押し続けるとsLaserOverloadに入ります。sLaserWidthがfac5pm、sLaserDamageがfac6pmになりますが、fac7n秒ごとに自分にfac8nのダメージを与えます。\nこのダメージ量は他の仕組みの影響を受けませんが、シールドで打ち消せます。\n\n*性能最適化のため、プリズムのfac2tが1000を超えると、超過分はfac9tの補正に変換されます。\n\n*このクラスの使用中、強化ショップにupType1Name、upType2Name、upType4Name系統の強化は並びません。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillLevels[2].skillNameArray",
+  "jp": "レーザー"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillModules[0].skillModuleNames",
+  "jp": "スポットライト"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillModules[1].skillModuleInfos",
+  "jp": "sLaserWidthがfac0pm"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillModules[1].skillModuleNames",
+  "jp": "増幅"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillModules[2].skillModuleInfos",
+  "jp": "sLaserWidthがfac0pm"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillModules[2].skillModuleNames",
+  "jp": "伸長"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillModules[3].skillModuleInfos",
+  "jp": "レーザーは壁に当たると無制限に反射します。\nヒント：反射で生まれたレーザーは新しいレーザーとして扱われ、敵に再度当たります。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillModules[3].skillModuleNames",
+  "jp": "鏡面反射"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillModules[4].skillModuleInfos",
+  "jp": "upType0Name系統の強化を1つ持つごとに、\nsLaserFireNumのfac0nmはなくなる代わりに、sLaserWidthがfac1pm、sLaserDamageがfac2pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillModules[4].skillModuleNames",
+  "jp": "レーザー集束器"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillModules[5].skillModuleInfos",
+  "jp": "sLaserOverloadの効果が次のように変わります。sLaserWidthがfac0pm、sLaserDamageがfac1pm、sLaserLengthがfac2pm。ただしfac3n秒ごとに自分にfac4nのダメージを与えます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillModules[5].skillModuleNames",
+  "jp": "レーザーオーバーロード Plus"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillModules[6].skillModuleInfos",
+  "jp": "射撃中はfac0nの角速度で自動的に回転します。\n6方向へ同時にレーザーを放ちますが、ダメージは大幅に下がります。\n\n*性能最適化のため、プリズムのfac6tが150を超えると、超過分はfac7tの補正に変換されます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillModules[6].skillModuleNames",
+  "jp": "ヘキサプリズム"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillModules[7].skillModuleInfos",
+  "jp": "レーザー1本ごとにダメージ判定が発生するたび、\n命中した敵fac0n体につき、fac0nのfac1tを回復します。\n1体にも当たらなかった場合、自分にfac2nのダメージを与えます。\n回復量もダメージ量も、関連する強化の効果を受けます。\nヒント：反射や分裂で生まれたレーザーはすべて新しいレーザーとして扱われます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[10].skillModules[7].skillModuleNames",
+  "jp": "光の達人"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].jobInfo",
+  "jp": "最大6種のドローンを運用し、多彩な育成ルートを持ちます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].jobName",
+  "jp": "コア"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillLevels[0].skillInfoArray",
+  "jp": "自分では射撃できませんが、ssBulletDronesを召喚して戦わせます。\nfkbを押すと、fac0pnのfac1tと同量のfac5tを失い、ssBulletDroneを1機召喚します。\nskbを押すと、ssBulletDroneを1機破棄し、失ったfac1tを取り戻して同量のfac5tを回復します。\nfac5tの減少と回復は他の特殊効果の影響を受けません。\nssBulletDronesはランダムな敵を自動で狙い、通常弾を撃ちます。\nssBulletDronesのfac3tはあなたのfac3t fac4pmです。\nssBulletDronesは最大fac2n機まで持てます。\n敵が近づきすぎると、すべてのssBulletDronesがその敵を優先して狙います。\n\n特殊操作：\nfkb/skbを押すときにSHIFTを同時に押すと、すべてのssBulletDronesを一度に召喚／破棄します。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillLevels[0].skillNameArray",
+  "jp": "ドローン"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillLevels[1].skillInfoArray",
+  "jp": "自分では射撃できませんが、ssBulletDronesを召喚して戦わせます。\nfkbを押すと、fac0pnのfac1tと同量のfac5tを失い、ssBulletDroneを1機召喚します。\nskbを押すと、ssBulletDroneを1機破棄し、失ったfac1tを取り戻して同量のfac5tを回復します。\nfac5tの減少と回復は他の特殊効果の影響を受けません。\nssBulletDronesはランダムな敵を自動で狙い、通常弾を撃ちます。\nssBulletDronesのfac3tはあなたのfac3t fac4pmです。\nssBulletDronesは最大fac2n機まで持てます。\n敵が近づきすぎると、すべてのssBulletDronesがその敵を優先して狙います。\n\n特殊操作：\nfkb/skbを押すときにSHIFTを同時に押すと、すべてのssBulletDronesを一度に召喚／破棄します。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillLevels[1].skillNameArray",
+  "jp": "ドローン"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillLevels[2].skillInfoArray",
+  "jp": "自分では射撃できませんが、ssBulletDronesを召喚して戦わせます。\nfkbを押すと、fac0pnのfac1tと同量のfac5tを失い、ssBulletDroneを1機召喚します。\nskbを押すと、ssBulletDroneを1機破棄し、失ったfac1tを取り戻して同量のfac5tを回復します。\nfac5tの減少と回復は他の特殊効果の影響を受けません。\nssBulletDronesはランダムな敵を自動で狙い、通常弾を撃ちます。\nssBulletDronesのfac3tはあなたのfac3t fac4pmです。\nssBulletDronesは最大fac2n機まで持てます。\n敵が近づきすぎると、すべてのssBulletDronesがその敵を優先して狙います。\n\n特殊操作：\nfkb/skbを押すときにSHIFTを同時に押すと、すべてのssBulletDronesを一度に召喚／破棄します。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillLevels[2].skillNameArray",
+  "jp": "ドローン"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillModules[0].skillModuleInfos",
+  "jp": "ssGrenadeDroneを1機得ます。\n進攻フェイズ中、fac1n秒ごとにランダムな敵へupType5Nameを自動で1発撃ちます。\nfac3tがfac2pnあるごとに、ssGrenadeDroneを1機追加で得ます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillModules[0].skillModuleNames",
+  "jp": "榴弾支援"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillModules[1].skillModuleInfos",
+  "jp": "ssBulletDronesはランダムな敵を自動で狙わなくなり、照準方向へ一斉に射撃します。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillModules[1].skillModuleNames",
+  "jp": "攻撃モード"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillModules[2].skillModuleInfos",
+  "jp": "ssTargetDroneを1機得ます。あなたの代わりに敵の標的になりますが、ダメージは受けません。\nssTargetDroneは常に戦場をゆっくりとランダムに動き回ります。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillModules[2].skillModuleNames",
+  "jp": "デコイ"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillModules[3].skillModuleInfos",
+  "jp": "ssLaserDronesをfac2n機得ます。ランダムな敵を自動で追い、レーザーを撃ちます。\nレーザーはfac1n秒ごとにダメージを与えます。sLaserDamageはあなたの[fac2t x fac3t fac4pm]で、クリティカルします。\nsLaserLengthは[あなたのfac0t^0.5]、sLaserWidthは固定値です。\nssLaserDroneのfac6tは[fac7n + あなたのfac6t fac9pm]です。\nfac6tがfac5nあるごとに、ssLaserDroneを1機追加で得ます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillModules[3].skillModuleNames",
+  "jp": "火の牙"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillModules[4].skillModuleInfos",
+  "jp": "ssItemDroneを1機得ます。\n進攻フェイズ中、fac1n秒ごとに戦場アイテムを1個生成します。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillModules[4].skillModuleNames",
+  "jp": "兵站"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillModules[5].skillModuleInfos",
+  "jp": "ssBulletDronesが通常弾の代わりにupType4Nameを撃ちます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillModules[5].skillModuleNames",
+  "jp": "ミサイルドローン"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillModules[6].skillModuleInfos",
+  "jp": "ssLightDroneを1機得ます。最も大きい敵を追いかけてダメージを与えます。\nfac5n秒ごとに、ssLightDroneは接触した敵に[あなたのfac6t^2 fac7pm]のダメージを与え、クリティカルします。\nssLightDroneのサイズは[あなたのfac9t^0.5]、fac2tはあなたのfac3tと同じです。\nfac0tがfac1nあるごとに、ssLightDroneを1機追加で得ます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillModules[6].skillModuleNames",
+  "jp": "オーブドローン"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillModules[7].skillModuleInfos",
+  "jp": "ssGrenadeDroneの榴弾発射間隔がfac0pm。\nssLaserDroneの移動速度がfac1pm。\nssItemDroneの戦場アイテム生成間隔がfac2pm。\nssLightDroneのダメージがfac3pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[11].skillModules[7].skillModuleNames",
+  "jp": "最良の相棒"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[1].jobInfo",
+  "jp": "静止しての迎撃を得意とし、狙撃中は能力値が上がります。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[1].jobName",
+  "jp": "スナイパー"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[1].skillLevels[0].skillInfoArray",
+  "jp": "skbを押し続けると狙撃状態に入ります。\n狙撃中は移動できませんが、fac0tがfac1pa、fac4tがfac5pm。\n狙撃中はバレットタイムに入り、すべての敵の行動速度がfac6pm。\n自機と自弾の動きはその影響を受けません。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[1].skillLevels[0].skillNameArray",
+  "jp": "狙撃"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[1].skillLevels[1].skillInfoArray",
+  "jp": "skbを押し続けると狙撃状態に入ります。\n狙撃中は移動できませんが、fac0tがfac1pa、fac4tがfac5pm、fac2tがfac3pa。\n狙撃中はバレットタイムに入り、すべての敵の行動速度がfac6pm。\n自機と自弾の動きはその影響を受けません。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[1].skillLevels[1].skillNameArray",
+  "jp": "狙撃"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[1].skillLevels[2].skillInfoArray",
+  "jp": "skbを押し続けると狙撃状態に入ります。\n狙撃中は移動できませんが、fac0tがfac1pa、fac4tがfac5pm、fac2tがfac3pa。\n狙撃中はバレットタイムに入り、すべての敵の行動速度がfac6pm。\n自機と自弾の動きはその影響を受けません。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[1].skillLevels[2].skillNameArray",
+  "jp": "狙撃"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[1].skillModules[0].skillModuleNames",
+  "jp": "AWM"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[1].skillModules[1].skillModuleInfos",
+  "jp": "常にsSkillName状態になり、通常どおり移動できますが、fac0tの補正は得られなくなります。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[1].skillModules[1].skillModuleNames",
+  "jp": "動的照準"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[1].skillModules[2].skillModuleInfos",
+  "jp": "sSkillName使用時、バレットタイムに入る代わりにfac0tがfac1pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[1].skillModules[2].skillModuleNames",
+  "jp": "時の支配者"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[1].skillModules[3].skillModuleNames",
+  "jp": "射撃の名手"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[1].skillModules[4].skillModuleInfos",
+  "jp": "弾は敵に当たっても消滅せず、そのまま貫通します。\n強化upname7eを持ち、跳弾回数が残っている場合は、跳弾が優先されます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[1].skillModules[4].skillModuleNames",
+  "jp": "貫通弾"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[2].jobInfo",
+  "jp": "周囲を回る魔法弾を自動で撃ちます。回転半径は自由に操作できます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[2].jobName",
+  "jp": "マジシャン"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[2].skillLevels[0].skillInfoArray",
+  "jp": "周囲を回る弾を自動で撃つ魔法銃を持っています。\nfkbまたはskbを押し続けると、魔法銃を手元に引き寄せたり遠くへ押し出したりできます。\n魔法銃の最大距離はfac0nです。押し引きの速度はfac1n/秒です。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[2].skillLevels[0].skillNameArray",
+  "jp": "マジック"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[2].skillLevels[1].skillInfoArray",
+  "jp": "周囲を回る弾を自動で撃つ魔法銃を持っています。\nfkbまたはskbを押し続けると、魔法銃を手元に引き寄せたり遠くへ押し出したりできます。\n魔法銃の最大距離はfac0nです。押し引きの速度はfac1n/秒です。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[2].skillLevels[1].skillNameArray",
+  "jp": "マジック"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[2].skillLevels[2].skillInfoArray",
+  "jp": "周囲を回る弾を自動で撃つ魔法銃を持っています。\nfkbまたはskbを押し続けると、魔法銃を手元に引き寄せたり遠くへ押し出したりできます。\n魔法銃の最大距離はfac0nです。押し引きの速度はfac1n/秒です。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[2].skillLevels[2].skillNameArray",
+  "jp": "マジック"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[2].skillModules[0].skillModuleNames",
+  "jp": "高速詠唱"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[2].skillModules[1].skillModuleInfos",
+  "jp": "魔法銃は常に最も近い位置に固定され、遠くへ押し出せなくなります。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[2].skillModules[1].skillModuleNames",
+  "jp": "ファイアボール"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[2].skillModules[2].skillModuleInfos",
+  "jp": "弾のfac0t、fac1t、fac2tが徐々に上昇します。上昇率はfac0tがfac3pa/秒、fac1tがfac4pa/秒、fac2tがfac5pa/秒です。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[2].skillModules[2].skillModuleNames",
+  "jp": "魔力充填"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[2].skillModules[3].skillModuleNames",
+  "jp": "魔法クリティカル"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[2].skillModules[4].skillModuleInfos",
+  "jp": "魔法銃を3本持ちます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[2].skillModules[4].skillModuleNames",
+  "jp": "トリニティフォース"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[3].jobInfo",
+  "jp": "ダッシュのスキルを持ち、戦場を軽快に駆け抜けます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[3].jobName",
+  "jp": "レンジャー"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[3].skillLevels[0].skillInfoArray",
+  "jp": "skbを押すと、fac4t fac5pmの速度で目標地点へダッシュします。\nダッシュ後fac7n秒間、fac0tがfac1pm、fac2tがfac3pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[3].skillLevels[0].skillNameArray",
+  "jp": "ダッシュ"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[3].skillLevels[1].skillInfoArray",
+  "jp": "skbを押すと、fac4t fac5pmの速度で目標地点へダッシュします。\nダッシュ後fac7n秒間、fac0tがfac1pm、fac2tがfac3pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[3].skillLevels[1].skillNameArray",
+  "jp": "ダッシュ"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[3].skillLevels[2].skillInfoArray",
+  "jp": "skbを押すと、fac4t fac5pmの速度で目標地点へダッシュします。\nダッシュ後fac7n秒間、fac0tがfac1pm、fac2tがfac3pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[3].skillLevels[2].skillNameArray",
+  "jp": "ダッシュ"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[3].skillModules[0].skillModuleNames",
+  "jp": "襲撃者"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[3].skillModules[1].skillModuleInfos",
+  "jp": "sSkillNameによるfac1tの変化がfac2pmに変わり、バフの持続時間がfac3pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[3].skillModules[1].skillModuleNames",
+  "jp": "陣地戦"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[3].skillModules[2].skillModuleNames",
+  "jp": "サイレンサー"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[3].skillModules[3].skillModuleInfos",
+  "jp": "sSkillNameの方向が移動方向と同じになり、距離は[fac3t x fac2n]になります。\nsSkillNameのあと、追加でfac0tfac1pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[3].skillModules[3].skillModuleNames",
+  "jp": "回避"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[3].skillModules[4].skillModuleInfos",
+  "jp": "sSkillName使用時にfac0nのfac1tを消費し、ダッシュ後に追加でfac2tがfac3pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[3].skillModules[4].skillModuleNames",
+  "jp": "犠牲"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[3].skillModules[5].skillModuleInfos",
+  "jp": "sSkillNameを使えなくなりますが、能力値が大きく上がります。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[3].skillModules[5].skillModuleNames",
+  "jp": "万能射手"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[4].jobInfo",
+  "jp": "3方向に同時に射撃しますが、機体が勝手に回転します。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[4].jobName",
+  "jp": "トルネード"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[4].skillLevels[0].skillInfoArray",
+  "jp": "射撃中は制御できない回転をします。\n回転速度はfac0t fac1pmです。\n回転中はfac2tがfac3pm。\n回転中はfac0tとfac6tが上昇し、fac7n秒でfac8pmまで上がります。\nダメージを受けるとこの上昇はfac9pmに戻ります。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[4].skillLevels[0].skillNameArray",
+  "jp": "ストーム"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[4].skillLevels[1].skillInfoArray",
+  "jp": "射撃中は制御できない回転をします。\n回転速度はfac0t fac1pmです。\n回転中はfac2tがfac3pm。\n回転中はfac0tとfac6tが上昇し、fac7n秒でfac8pmまで上がります。\nダメージを受けるとこの上昇はfac9pmに戻ります。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[4].skillLevels[1].skillNameArray",
+  "jp": "ストーム"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[4].skillLevels[2].skillInfoArray",
+  "jp": "射撃中は制御できない回転をします。\n回転速度はfac0t fac1pmです。\n回転中はfac2tがfac3pm。\n回転中はfac0tとfac6tが上昇し、fac7n秒でfac8pmまで上がります。\nダメージを受けるとこの上昇はfac9pmに戻ります。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[4].skillLevels[2].skillNameArray",
+  "jp": "ストーム"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[4].skillModules[0].skillModuleNames",
+  "jp": "集束"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[4].skillModules[1].skillModuleNames",
+  "jp": "嵐の中心"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[4].skillModules[2].skillModuleInfos",
+  "jp": "sSkillNameのsBuffMaxがfac0pm。ただしsBuffSpdがfac1pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[4].skillModules[2].skillModuleNames",
+  "jp": "スロースターター"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[4].skillModules[3].skillModuleInfos",
+  "jp": "sSkillNameのsBuffSpdがfac0pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[4].skillModules[3].skillModuleNames",
+  "jp": "効率優先"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[4].skillModules[4].skillModuleInfos",
+  "jp": "ダメージを受けてもsSkillNameの上昇がリセットされなくなります。\nただし受けるダメージがfac1pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[4].skillModules[4].skillModuleNames",
+  "jp": "ハードロック"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[4].skillModules[5].skillModuleInfos",
+  "jp": "ダメージを受けるたびに全方向へupType5Nameを発射します。数は[fac0t^(1/2)]（切り上げ）です。\nただし受けるダメージがfac1pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[4].skillModules[5].skillModuleNames",
+  "jp": "究極兵器"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[5].jobInfo",
+  "jp": "自動で弾を撃ちます。弾は敵を自動で追尾します。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[5].jobName",
+  "jp": "サモナー"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[5].skillLevels[0].skillInfoArray",
+  "jp": "自動で射撃します。弾はランダムに標的を探し、追尾します。\n弾の最大旋回角速度は[fac0t x fac8t fac1pm]です。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[5].skillLevels[0].skillNameArray",
+  "jp": "召喚"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[5].skillLevels[1].skillInfoArray",
+  "jp": "自動で射撃します。弾はランダムに標的を探し、追尾します。\n弾の最大旋回角速度は[fac0t x fac8t fac1pm]です。\nfac8tが1%あるごとに、fac2tがfac3pa。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[5].skillLevels[1].skillNameArray",
+  "jp": "召喚"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[5].skillLevels[2].skillInfoArray",
+  "jp": "自動で射撃します。弾はランダムに標的を探し、追尾します。\n弾の最大旋回角速度は[fac0t x fac8t fac1pm]です。\nfac8tが1%あるごとに、fac2tがfac3pa、fac4tがfac5pa。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[5].skillLevels[2].skillNameArray",
+  "jp": "召喚"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[5].skillModules[0].skillModuleNames",
+  "jp": "静かな歩み"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[5].skillModules[1].skillModuleNames",
+  "jp": "局所照準"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[5].skillModules[2].skillModuleInfos",
+  "jp": "弾が旋回しなくなります。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[5].skillModules[2].skillModuleNames",
+  "jp": "直接攻撃"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[5].skillModules[3].skillModuleInfos",
+  "jp": "弾は常に最も近い敵を追尾します。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[5].skillModules[3].skillModuleNames",
+  "jp": "近接優先"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[5].skillModules[4].skillModuleInfos",
+  "jp": "新スキル：skbを押すと目標地点へ瞬間移動し、速度がfac0nにリセットされます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[5].skillModules[4].skillModuleNames",
+  "jp": "スペースウォーカー"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[6].jobInfo",
+  "jp": "弾のサイズとダメージに特化。弾は倒した敵を貫通します。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[6].jobName",
+  "jp": "キャノン"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[6].skillLevels[0].skillInfoArray",
+  "jp": "弾が敵を倒した場合、その弾は消滅しません。\nこの弾は敵を1体倒すごとに、fac0tがfac1pm。\n通常弾、ミサイル、榴弾のすべてでこの効果が発動します。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[6].skillLevels[0].skillNameArray",
+  "jp": "突破"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[6].skillLevels[1].skillInfoArray",
+  "jp": "弾が敵を倒した場合、その弾は消滅しません。\nこの弾は敵を1体倒すごとに、fac0tがfac1pm、fac2tがfac3pm。\n通常弾、ミサイル、榴弾のすべてでこの効果が発動します。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[6].skillLevels[1].skillNameArray",
+  "jp": "突破"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[6].skillLevels[2].skillInfoArray",
+  "jp": "弾が敵を倒した場合、その弾は消滅しません。\nこの弾は敵を1体倒すごとに、fac0tがfac1pm、fac2tがfac3pm。\n通常弾、ミサイル、榴弾のすべてでこの効果が発動します。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[6].skillLevels[2].skillNameArray",
+  "jp": "突破"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[6].skillModules[0].skillModuleNames",
+  "jp": "超級砲弾"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[6].skillModules[1].skillModuleInfos",
+  "jp": "敵を倒しても弾はfac0tの強化を得なくなります。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[6].skillModules[1].skillModuleNames",
+  "jp": "圧縮砲弾"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[6].skillModules[2].skillModuleInfos",
+  "jp": "進攻フェイズ中、fac0n秒ごとにランダムな敵へupType5Nameを1発撃ちます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[6].skillModules[2].skillModuleNames",
+  "jp": "擲弾兵"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[6].skillModules[3].skillModuleInfos",
+  "jp": "fac0tが1を超える場合、超過分がそのままfac1tに変換されます。\n弾は壁を突き破り、遠い星々へ飛んでいきます。\n強化upname7eを持ち、跳弾回数が残っている場合は、跳弾が優先されます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[6].skillModules[3].skillModuleNames",
+  "jp": "重砲"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[6].skillModules[4].skillModuleInfos",
+  "jp": "弾を撃つとき、またはスキルモジュールsSMEffect2Nameで榴弾を撃つとき、fac0nのfac1tを消費します。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[6].skillModules[4].skillModuleNames",
+  "jp": "巨砲"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[7].jobInfo",
+  "jp": "1回の射撃で5発撃ちます。体力と引き換えに追加の速射ができます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[7].jobName",
+  "jp": "ショットガン"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[7].skillLevels[0].skillInfoArray",
+  "jp": "skbを押すと自分にfac0nのダメージを与え、fac4n秒間にfac2t fac3pm回（切り上げ）射撃します。\n射撃中は一時的にfac5tがfac6pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[7].skillLevels[0].skillNameArray",
+  "jp": "オーバーロード"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[7].skillLevels[1].skillInfoArray",
+  "jp": "skbを押すと自分にfac0nのダメージを与え、fac4n秒間にfac2t fac3pm回（切り上げ）射撃します。\n射撃中は一時的にfac5tがfac6pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[7].skillLevels[1].skillNameArray",
+  "jp": "オーバーロード"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[7].skillLevels[2].skillInfoArray",
+  "jp": "skbを押すと自分にfac0nのダメージを与え、fac4n秒間にfac2t fac3pm回（切り上げ）射撃します。\n射撃中は一時的にfac5tがfac6pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[7].skillLevels[2].skillNameArray",
+  "jp": "オーバーロード"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[7].skillModules[0].skillModuleNames",
+  "jp": "生命変換"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[7].skillModules[1].skillModuleInfos",
+  "jp": "sSkillName使用時に追加でfac0nのfac1tを消費しますが、sSkillNameの射撃回数と持続時間がfac2pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[7].skillModules[1].skillModuleNames",
+  "jp": "オーバーロード Plus"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[7].skillModules[2].skillModuleInfos",
+  "jp": "sSkillName使用時、通常弾を撃たずfac1tの補正も得られなくなる代わりに、ランダムな敵へupType5Nameをfac0n発ずつ撃ちます（合計15発）。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[7].skillModules[2].skillModuleNames",
+  "jp": "弾薬強化"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[7].skillModules[3].skillModuleInfos",
+  "jp": "sSkillName使用後、sSkillNameの弾をすべて撃ち終わるまでfac0tがfac1pm、fac2tがfac3pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[7].skillModules[3].skillModuleNames",
+  "jp": "要点"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[7].skillModules[4].skillModuleNames",
+  "jp": "自由射撃"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[7].skillModules[5].skillModuleNames",
+  "jp": "究極火力"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[8].jobInfo",
+  "jp": "高い生存能力を持ちます。体力と引き換えに大規模な爆発を起こせます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[8].jobName",
+  "jp": "デストロイヤー"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[8].skillLevels[0].skillInfoArray",
+  "jp": "skbを押すと自分にfac0nのダメージを与え、周囲に爆発を起こして範囲内の敵にダメージを与えます。\n爆発範囲は[あなたのfac2t xfac3n]です。\n爆発ダメージは[あなたのfac4t x fac5t^2]です。\n爆発はクリティカルし、範囲とダメージがそれに応じて増加します。\n失っているfac1tがfac6n点あるごとに、爆発ダメージがfac7pa。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[8].skillLevels[0].skillNameArray",
+  "jp": "破壊"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[8].skillLevels[1].skillInfoArray",
+  "jp": "skbを押すと自分にfac0nのダメージを与え、周囲に爆発を起こして範囲内の敵にダメージを与えます。\n爆発範囲は[あなたのfac2t xfac3n]です。\n爆発ダメージは[あなたのfac4t x fac5t^2]です。\n爆発はクリティカルし、範囲とダメージがそれに応じて増加します。\n失っているfac1tがfac6n点あるごとに、爆発ダメージがfac7pa。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[8].skillLevels[1].skillNameArray",
+  "jp": "破壊"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[8].skillLevels[2].skillInfoArray",
+  "jp": "skbを押すと自分にfac0nのダメージを与え、周囲に爆発を起こして範囲内の敵にダメージを与えます。\n爆発範囲は[あなたのfac2t xfac3n]です。\n爆発ダメージは[あなたのfac4t x fac5t^2]です。\n爆発はクリティカルし、範囲とダメージがそれに応じて増加します。\n失っているfac1tがfac6n点あるごとに、爆発ダメージがfac7pa。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[8].skillLevels[2].skillNameArray",
+  "jp": "破壊"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[8].skillModules[0].skillModuleNames",
+  "jp": "制圧射撃"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[8].skillModules[1].skillModuleNames",
+  "jp": "重機関銃"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[8].skillModules[2].skillModuleInfos",
+  "jp": "sSkillName使用時に追加でfac0nのfac1tを消費しますが、爆発範囲とダメージがfac2pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[8].skillModules[2].skillModuleNames",
+  "jp": "破壊 Plus"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[8].skillModules[3].skillModuleInfos",
+  "jp": "fac1tをfac0pn失うごとに、fac2tがfac3pa。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[8].skillModules[3].skillModuleNames",
+  "jp": "虚勢"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[8].skillModules[4].skillModuleInfos",
+  "jp": "fac1tをfac0pn失うごとに、fac2tがfac3paになりますがfac5tがfac4pa。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[8].skillModules[4].skillModuleNames",
+  "jp": "重火器熟練"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[8].skillModules[5].skillModuleNames",
+  "jp": "軽機関銃"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[8].skillModules[6].skillModuleInfos",
+  "jp": "通常弾の代わりにupType4Nameを発射します。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[8].skillModules[6].skillModuleNames",
+  "jp": "ミサイルランチャー"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].jobInfo",
+  "jp": "剣術の達人。剣を意のままに操ります。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].jobName",
+  "jp": "ソードマスター"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillLevels[0].skillInfoArray",
+  "jp": "通常弾を撃てなくなりますが、ssSwordを持ちます。\nssSwordsはupType1Name、upType2Name、upType4Name系統の強化の効果を一切発動しません。\nupType0Name系統の強化を1つ持つごとに、ssSwordNumがfac9nm。\n\nfac0n秒ごとに、ssSwordsは接触した敵にダメージとノックバックを与えます。\nssSwordDamageは[fac1t x fac2t x fac3t fac4pm]です。\nssSwordHitBackは[fac3t x fac5t]に比例します。\nssSwordLengthはあなたの[fac6t^0.5]で、ssSwordWidthは固定値です。\n\nfkbを押すと、手元にssSwordsがあれば照準方向へssSwordを1本投げます。このときssSwordSpeedはfac7tです。\nskbを押すと、照準位置に最も近いssSwordが手元へ戻ります。このときssSwordSpeedはfac7t fac8pmです。\nssSwordsは飛行中、fac7t fac10pmの角速度で回転します。\n\n特殊操作：\nfkb/skbを押すときにSHIFTを同時に押すと、すべてのssSwordsを一度に投げる／呼び戻します。\n\n*このクラスの使用中、強化ショップにupType1Name、upType2Name、upType4Name系統の強化は並びません。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillLevels[0].skillNameArray",
+  "jp": "剣"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillLevels[1].skillInfoArray",
+  "jp": "通常弾を撃てなくなりますが、ssSwordを持ちます。\nssSwordsはupType1Name、upType2Name、upType4Name系統の強化の効果を一切発動しません。\nupType0Name系統の強化を1つ持つごとに、ssSwordNumがfac9nm。\n\nfac0n秒ごとに、ssSwordsは接触した敵にダメージとノックバックを与えます。\nssSwordDamageは[fac1t x fac2t x fac3t fac4pm]です。\nssSwordHitBackは[fac3t x fac5t]に比例します。\nssSwordLengthはあなたの[fac6t^0.5]で、ssSwordWidthは固定値です。\n\nfkbを押すと、手元にssSwordsがあれば照準方向へssSwordを1本投げます。このときssSwordSpeedはfac7tです。\nskbを押すと、照準位置に最も近いssSwordが手元へ戻ります。このときssSwordSpeedはfac7t fac8pmです。\nssSwordsは飛行中、fac7t fac10pmの角速度で回転します。\n\n特殊操作：\nfkb/skbを押すときにSHIFTを同時に押すと、すべてのssSwordsを一度に投げる／呼び戻します。\n\n*このクラスの使用中、強化ショップにupType1Name、upType2Name、upType4Name系統の強化は並びません。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillLevels[1].skillNameArray",
+  "jp": "剣"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillLevels[2].skillInfoArray",
+  "jp": "通常弾を撃てなくなりますが、ssSwordを持ちます。\nssSwordsはupType1Name、upType2Name、upType4Name系統の強化の効果を一切発動しません。\nupType0Name系統の強化を1つ持つごとに、ssSwordNumがfac9nm。\n\nfac0n秒ごとに、ssSwordsは接触した敵にダメージとノックバックを与えます。\nssSwordDamageは[fac1t x fac2t x fac3t fac4pm]です。\nssSwordHitBackは[fac3t x fac5t]に比例します。\nssSwordLengthはあなたの[fac6t^0.5]で、ssSwordWidthは固定値です。\n\nfkbを押すと、手元にssSwordsがあれば照準方向へssSwordを1本投げます。このときssSwordSpeedはfac7tです。\nskbを押すと、照準位置に最も近いssSwordが手元へ戻ります。このときssSwordSpeedはfac7t fac8pmです。\nssSwordsは飛行中、fac7t fac10pmの角速度で回転します。\n\n特殊操作：\nfkb/skbを押すときにSHIFTを同時に押すと、すべてのssSwordsを一度に投げる／呼び戻します。\n\n*このクラスの使用中、強化ショップにupType1Name、upType2Name、upType4Name系統の強化は並びません。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillLevels[2].skillNameArray",
+  "jp": "剣"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillModules[0].skillModuleInfos",
+  "jp": "自機と手元のssSwordがfac0t fac1pmの角速度で回転します。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillModules[0].skillModuleNames",
+  "jp": "旋風剣術"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillModules[1].skillModuleInfos",
+  "jp": "ssSwordNumがfac0nm。ただしssSwordWidthがfac1pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillModules[1].skillModuleNames",
+  "jp": "二刀流"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillModules[2].skillModuleInfos",
+  "jp": "投げたssSwordsは呼び戻すまで飛び続けます。\n飛行中に壁に当たると跳ね返り、飛行方向が変わります。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillModules[2].skillModuleNames",
+  "jp": "飛剣モード"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillModules[3].skillModuleInfos",
+  "jp": "ssSwordsを投げられなくなります。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillModules[3].skillModuleNames",
+  "jp": "近接特化"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillModules[4].skillModuleInfos",
+  "jp": "upType0Name系統の強化を1つ持つごとに、\nssSwordNumのfac0nmはなくなる代わりに、ssSwordWidthがfac1pm、ssSwordLengthがfac2pm、ssSwordDamageがfac3pm。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillModules[4].skillModuleNames",
+  "jp": "大剣術"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillModules[5].skillModuleInfos",
+  "jp": "ssSwordを1本投げるたびに、自分にfac0nのダメージを与えます。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillModules[5].skillModuleNames",
+  "jp": "狂剣術"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillModules[6].skillModuleInfos",
+  "jp": "fac1tがfac0nあるごとに、fac2tがfac3pa、fac4tがfac5pa。"
+ },
+ {
+  "key": "DataBase.dataPlayerModels[9].skillModules[6].skillModuleNames",
+  "jp": "嵐剣術"
+ },
+ {
+  "key": "DataBase.dataRuneDatas[0].nameArray",
+  "jp": "小三角"
+ },
+ {
+  "key": "DataBase.dataRuneDatas[10].nameArray",
+  "jp": "[イベント] 神盾の戦士"
+ },
+ {
+  "key": "DataBase.dataRuneDatas[11].nameArray",
+  "jp": "[イベント] スーパースター"
+ },
+ {
+  "key": "DataBase.dataRuneDatas[12].nameArray",
+  "jp": "[祝日] 端午のしょっぱい粽"
+ },
+ {
+  "key": "DataBase.dataRuneDatas[13].nameArray",
+  "jp": "[祝日] 端午の甘い粽"
+ },
+ {
+  "key": "DataBase.dataRuneDatas[1].nameArray",
+  "jp": "中空三角"
+ },
+ {
+  "key": "DataBase.dataRuneDatas[2].nameArray",
+  "jp": "小円"
+ },
+ {
+  "key": "DataBase.dataRuneDatas[3].nameArray",
+  "jp": "円環"
+ },
+ {
+  "key": "DataBase.dataRuneDatas[4].nameArray",
+  "jp": "小四角"
+ },
+ {
+  "key": "DataBase.dataRuneDatas[5].nameArray",
+  "jp": "中空四角"
+ },
+ {
+  "key": "DataBase.dataRuneDatas[6].nameArray",
+  "jp": "[イベント] ペインター"
+ },
+ {
+  "key": "DataBase.dataRuneDatas[7].nameArray",
+  "jp": "[イベント] ブラスター"
+ },
+ {
+  "key": "DataBase.dataRuneDatas[8].nameArray",
+  "jp": "[イベント] 無限ミサイル"
+ },
+ {
+  "key": "DataBase.dataRuneDatas[9].nameArray",
+  "jp": "[イベント] 幸運到来"
+ },
+ {
+  "key": "DataBase.dataTutorials[0].info.langs",
+  "jp": "ゲームには12のクラスがあり、初心者は3つを使えます。 \\nそれでは「クラス」パネルで、好きなクラスを選んで先に進みましょう。"
+ },
+ {
+  "key": "DataBase.dataTutorials[0].name.langs",
+  "jp": "クラスを選ぶ"
+ },
+ {
+  "key": "DataBase.dataTutorials[10].info.langs",
+  "jp": "前回のゲームでスターを獲得しました。 \\nスターを使って才能をレベルアップし、能力値を伸ばしましょう。"
+ },
+ {
+  "key": "DataBase.dataTutorials[10].name.langs",
+  "jp": "才能"
+ },
+ {
+  "key": "DataBase.dataTutorials[11].info.langs",
+  "jp": "もっとスターが欲しいですか？ 難度オプションを見てみましょう。 \\n難度オプションはゲームの仕組みを変え、獲得スターを増やします。 \\nただし最初の「イージーモード」だけは初心者向けで、スターが減ります。 \\n難度オプションを自由に組み合わせて、自分だけの体験を作れます。 \\nスターを増やしたいなら、気になるオプションを有効にしてみてください。"
+ },
+ {
+  "key": "DataBase.dataTutorials[11].name.langs",
+  "jp": "難度オプション"
+ },
+ {
+  "key": "DataBase.dataTutorials[12].info.langs",
+  "jp": "おめでとうございます、最初のスキルモジュールを解放しました！ \\nスキルモジュールはクラスの能力値とスキルを変化させます。 \\n自由に組み合わせて、自分の戦い方を作りましょう。 \\nアイコンにカーソルを合わせると詳細が表示されます。 \\nそれでは、最初のスキルモジュールを有効にしてみましょう！"
+ },
+ {
+  "key": "DataBase.dataTutorials[12].name.langs",
+  "jp": "スキルモジュール"
+ },
+ {
+  "key": "DataBase.dataTutorials[13].info.langs",
+  "jp": "通常モードのクリア、おめでとうございます！\\nエンドレスモードが遊べるようになりました。 \\nゲームには4つのモードがあります。通常モード、エンドレスモード、放浪モード、デイリーチャレンジです。 \\nモードアイコンを押すと切り替えられます。"
+ },
+ {
+  "key": "DataBase.dataTutorials[13].name.langs",
+  "jp": "エンドレスモード"
+ },
+ {
+  "key": "DataBase.dataTutorials[14].info.langs",
+  "jp": "エンドレスモードの解放に加えて、ルーンも使えるようになりました！ \\nルーンアイコンを押してルーン工房に入りましょう。"
+ },
+ {
+  "key": "DataBase.dataTutorials[14].name.langs",
+  "jp": "ルーン工房に入る"
+ },
+ {
+  "key": "DataBase.dataTutorials[15].info.langs",
+  "jp": "ルーン工房には2つの機能があります。ルーンの管理とルーンショップです。 \\n今はルーンを持っていないので、「ルーンショップ」に行きましょう（ショートカット：Tab）。"
+ },
+ {
+  "key": "DataBase.dataTutorials[15].name.langs",
+  "jp": "ルーン工房の紹介"
+ },
+ {
+  "key": "DataBase.dataTutorials[16].info.langs",
+  "jp": "ここでは新しいルーンを買ったり、古いルーンを回収したりできます。 \\nルーンの購入にはジオメトリコインを使います。基本的にレベルを1つクリアするごとに1枚もらえます。 \\n欲しいルーンがない場合は、1枚使ってショップを更新するか（ショートカット：R）、ランダムなルーンを買えます（ショートカット：F）。 \\nそれでは、最初のルーンを買って先に進みましょう。"
+ },
+ {
+  "key": "DataBase.dataTutorials[16].name.langs",
+  "jp": "最初のルーンを買う"
+ },
+ {
+  "key": "DataBase.dataTutorials[17].info.langs",
+  "jp": "買い物が終わったら「管理」に戻りましょう（ショートカット：Tab）。"
+ },
+ {
+  "key": "DataBase.dataTutorials[17].name.langs",
+  "jp": "ルーンの管理へ"
+ },
+ {
+  "key": "DataBase.dataTutorials[18].info.langs",
+  "jp": "ここではルーンの装備と合成ができます。 \\nまだルーンが少ないので、合成はあとで試しましょう。 \\nまずは今買ったルーンを装備します。 \\n画面左側に手持ちのルーンがすべて表示されます。ルーンを押すと、画面中央に詳細が表示されます。 \\n「装備」ボタン（ショートカット：1）を押して装備しましょう。チュートリアルはこれで終わりです。"
+ },
+ {
+  "key": "DataBase.dataTutorials[18].name.langs",
+  "jp": "ルーンを装備する"
+ },
+ {
+  "key": "DataBase.dataTutorials[1].info.langs",
+  "jp": "各クラスは固有のスキルを持ち、アクティブなものとパッシブなものがあります。 \\nスキルアイコンから効果と使い方を確認できます。 \\nそれでは、スキルを確認して先に進みましょう。"
+ },
+ {
+  "key": "DataBase.dataTutorials[1].name.langs",
+  "jp": "スキルを確認する"
+ },
+ {
+  "key": "DataBase.dataTutorials[2].info.langs",
+  "jp": "カラーは見た目と能力値を変えます。12色のうち初心者は3色を使えます。 \\nそれでは、好きな色を選んで先に進みましょう。"
+ },
+ {
+  "key": "DataBase.dataTutorials[2].name.langs",
+  "jp": "カラーを選ぶ"
+ },
+ {
+  "key": "DataBase.dataTutorials[3].info.langs",
+  "jp": "ゲーム開始前には、ルーン、スキルモジュール、難度オプションも設定できます。 \\nそのあたりはまた次の機会に紹介します。 \\nそれでは、最初のゲームを始めましょう！"
+ },
+ {
+  "key": "DataBase.dataTutorials[3].name.langs",
+  "jp": "最初のゲームを始める"
+ },
+ {
+  "key": "DataBase.dataTutorials[4].info.langs",
+  "jp": "移動：WSAD または ↑↓←→\\n射撃：左クリック\\nスキル：右クリック または スペースキー（詳しい使い方は各クラスのスキル説明を確認してください）\\n準備ができたら、最初の戦闘を始めましょう！"
+ },
+ {
+  "key": "DataBase.dataTutorials[4].name.langs",
+  "jp": "戦闘の準備"
+ },
+ {
+  "key": "DataBase.dataTutorials[5].info.langs",
+  "jp": "最初のレベルクリア、おめでとうございます！ \\nスターと欠片をいくつか獲得しました。数は画面右側で確認できます。 \\nこのゲームを終えたあと、ロビーでスターを使うとクラスを永続的に強化できます。 \\n欠片はゲーム中に強化を買うために使います。 \\nそれでは「ショップ」ボタン（ショートカット：Q）を押して入りましょう。"
+ },
+ {
+  "key": "DataBase.dataTutorials[5].name.langs",
+  "jp": "ショップに入る"
+ },
+ {
+  "key": "DataBase.dataTutorials[6].info.langs",
+  "jp": "強化は能力値を伸ばし、特殊な効果を与えます。 \\nレベルをクリアするたびにショップは自動で更新され、欠片を使って手動で更新することもできます（ショートカット：R）。 \\nそれでは、強化をいくつか買ってみましょう。終わったらこの画面を閉じてください（ショートカット：ESC または Q）。"
+ },
+ {
+  "key": "DataBase.dataTutorials[6].name.langs",
+  "jp": "強化を買う"
+ },
+ {
+  "key": "DataBase.dataTutorials[7].info.langs",
+  "jp": "次のレベルを始める前に、強化を買うだけでなく難度も自由に調整できます。 \\n「挑戦」ボタン（ショートカット：E）を押して画面を開きましょう。"
+ },
+ {
+  "key": "DataBase.dataTutorials[7].name.langs",
+  "jp": "もっと高い難度に挑む？"
+ },
+ {
+  "key": "DataBase.dataTutorials[8].info.langs",
+  "jp": "ゲームには18段階の難度レベルがあります。 \\n低い難度は気楽に、高い難度は実入りが良くなります。 \\n自分に合った難度を探すのも楽しみのひとつです。 \\nそれでは、難度をレベルEに上げるかどうか考えてみましょう。 \\n決めたらこの画面を閉じてください（ショートカット：ESC または E）。"
+ },
+ {
+  "key": "DataBase.dataTutorials[8].name.langs",
+  "jp": "難度レベル"
+ },
+ {
+  "key": "DataBase.dataTutorials[9].info.langs",
+  "jp": "ゲームの流れはこれで完璧です！ \\n通常モードは4つの大レベルからなり、それぞれに5つの小レベルがあります。 \\n通常モードをクリアすると、新しいモードと機能が解放されます。 \\n「強化ショップ」と「難度レベル」を活用するのを忘れずに。急速に強くなれます。 \\n健闘を祈ります！"
+ },
+ {
+  "key": "DataBase.dataTutorials[9].name.langs",
+  "jp": "戦闘に戻る"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[0].typeInfos",
+  "jp": "この系統の強化は弾を複数の子弾に分裂させます。\n分裂しても弾のダメージは下がりませんが、弾のサイズは分裂後の弾に均等に分配されます。\n購入前に、分裂に必要な射程と分裂の形が自分の狙いに合うか確認してください。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[0].typeNames",
+  "jp": "弾分裂"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[10].typeInfos",
+  "jp": "この系統の強化は直接戦闘以外の性能を調整します。\n移動速度や精度など、ダメージに直結しない能力が対象です。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[10].typeNames",
+  "jp": "補助"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[11].typeInfos",
+  "jp": "この系統の強化はシールドの容量と回復能力を変えます。\nシールドは進攻フェイズの終了時に自動で全回復します。\nダメージを受ける直前にシールドが残っていれば、シールドを1点消費してそのダメージを完全に打ち消します。被弾時の他の効果は通常どおり発動します。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[11].typeNames",
+  "jp": "シールド"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[12].typeInfos",
+  "jp": "この系統の強化は特定の条件で体力を回復する能力を与えます。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[12].typeNames",
+  "jp": "回復"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[13].typeInfos",
+  "jp": "この系統の強化は特定の構成を強化する特効を与えます。組み合わせればより強力な効果になります。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[13].typeNames",
+  "jp": "キャラ特効"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[14].typeInfos",
+  "jp": "この系統の強化はゲームの物理法則に作用し、常識を反転させます。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[14].typeNames",
+  "jp": "動力"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[15].typeInfos",
+  "jp": "この系統の強化は確率で発動します。運試しをどうぞ。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[15].typeNames",
+  "jp": "幸運"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[16].typeInfos",
+  "jp": "この系統の強化は少し特殊です。\n購入してもその強化自体は手に入らず、代わりに別の強化か一度きりの効果が得られます。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[16].typeNames",
+  "jp": "神秘"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[17].typeInfos",
+  "jp": "この系統の強化は特定の条件で瞬間移動を起こします。\n移動先は完全にランダムです。命拾いすることも窮地に飛び込むこともあります。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[17].typeNames",
+  "jp": "転移"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[18].typeInfos",
+  "jp": "この系統の強化は特定の条件で戦闘能力を大きく高めます。\nバフはすべての種類が完全に重ね掛けできます。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[18].typeNames",
+  "jp": "バフ"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[1].typeInfos",
+  "jp": "この系統の強化は飛行中の弾を徐々に変化させます。\n弾変化の効果は種類を増やすほど組み合わさり、強力になります。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[1].typeNames",
+  "jp": "弾変化"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[20].typeInfos",
+  "jp": "この強化は一度しか購入できません。\n所持している間、ショップには並びません。\n購入後に捨てると、ショップに再び並ぶようになります。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[20].typeNames",
+  "jp": "ユニーク"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[2].typeInfos",
+  "jp": "この系統の強化は瞬間移動などの特殊な挙動を弾に与えます。組み合わせ次第で面白い効果を生みます。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[2].typeNames",
+  "jp": "弾特効"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[3].typeInfos",
+  "jp": "一部の戦場アイテムと強化は地雷を生成する能力を与えます。\n一部の強化は地雷の威力を高めます。\n地雷のサイズはあなたのfac1tと同じです。\n地雷は起動時に爆発を起こします。\n爆発のダメージは[あなたのfac2t^2]です。\n爆発の範囲は[地雷のサイズxfac3n]です。\n地雷の爆発はクリティカルし、爆発ダメージが上がります。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[3].typeNames",
+  "jp": "地雷"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[4].typeInfos",
+  "jp": "一部の戦場アイテムと強化はミサイルを発射する能力を与えます。\n一部の強化はミサイルの威力を高めます。\nミサイルは弾特効を引き継ぎ、fac0tとfac1tは通常弾の数倍になりますが、分裂と跳弾は起こりません。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[4].typeNames",
+  "jp": "ミサイル"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[5].typeInfos",
+  "jp": "一部の戦場アイテムと強化は榴弾を発射する能力を与えます。\n一部の強化は榴弾の威力を高めます。\n榴弾は弾特効を引き継ぎ、fac1tは通常弾の数倍になりますが、分裂は起こりません。\n榴弾は破壊されると爆発します。\n爆発のダメージは[あなたのfac2t×fac3t]です。\n爆発の範囲は[榴弾のサイズxfac4n]です。\n榴弾の爆発はクリティカルし、爆発ダメージが上がります。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[5].typeNames",
+  "jp": "榴弾"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[6].typeInfos",
+  "jp": "この系統の強化は、進攻フェイズ中に出現する戦場アイテムの発生率と効果を高めます。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[6].typeNames",
+  "jp": "戦場アイテム"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[7].typeInfos",
+  "jp": "この系統の強化はショップの仕組みを変え、強化を安く買えるようにするなど買い物を有利にします。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[7].typeNames",
+  "jp": "ショップ改造"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[8].typeInfos",
+  "jp": "この系統の強化はダメージやクリティカル率など、攻撃に関する数値を伸ばします。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[8].typeNames",
+  "jp": "攻撃能力"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[9].typeInfos",
+  "jp": "この系統の強化は耐久力と生存力を高め、より打たれ強くします。"
+ },
+ {
+  "key": "DataBase.dataUpgradeTypes[9].typeNames",
+  "jp": "生存能力"
+ },
+ {
+  "key": "DataBase.dataUpgrades[0].infos",
+  "jp": "弾はrngの射程でY字に2発へ分裂します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[0].names",
+  "jp": "Y字分裂"
+ },
+ {
+  "key": "DataBase.dataUpgrades[100].names",
+  "jp": "要塞"
+ },
+ {
+  "key": "DataBase.dataUpgrades[101].names",
+  "jp": "速射手"
+ },
+ {
+  "key": "DataBase.dataUpgrades[102].names",
+  "jp": "バーサーカー"
+ },
+ {
+  "key": "DataBase.dataUpgrades[103].names",
+  "jp": "レーザー照準"
+ },
+ {
+  "key": "DataBase.dataUpgrades[104].names",
+  "jp": "バッテリー"
+ },
+ {
+  "key": "DataBase.dataUpgrades[105].names",
+  "jp": "ハチドリ"
+ },
+ {
+  "key": "DataBase.dataUpgrades[106].names",
+  "jp": "せっかち"
+ },
+ {
+  "key": "DataBase.dataUpgrades[107].names",
+  "jp": "着実"
+ },
+ {
+  "key": "DataBase.dataUpgrades[108].names",
+  "jp": "重火器"
+ },
+ {
+  "key": "DataBase.dataUpgrades[109].names",
+  "jp": "無差別"
+ },
+ {
+  "key": "DataBase.dataUpgrades[10].names",
+  "jp": "加熱弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[110].names",
+  "jp": "巨弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[111].names",
+  "jp": "攻城兵器"
+ },
+ {
+  "key": "DataBase.dataUpgrades[112].names",
+  "jp": "暗殺者"
+ },
+ {
+  "key": "DataBase.dataUpgrades[113].names",
+  "jp": "疾風"
+ },
+ {
+  "key": "DataBase.dataUpgrades[114].names",
+  "jp": "暴雨"
+ },
+ {
+  "key": "DataBase.dataUpgrades[115].names",
+  "jp": "止まらぬ者"
+ },
+ {
+  "key": "DataBase.dataUpgrades[116].names",
+  "jp": "狙撃"
+ },
+ {
+  "key": "DataBase.dataUpgrades[117].names",
+  "jp": "小人"
+ },
+ {
+  "key": "DataBase.dataUpgrades[118].infos",
+  "jp": "fac0tがfac1pnを超える場合、超過分fac2pnごとにfac4tがfac3pa"
+ },
+ {
+  "key": "DataBase.dataUpgrades[118].names",
+  "jp": "クリティカル変換"
+ },
+ {
+  "key": "DataBase.dataUpgrades[119].names",
+  "jp": "献身"
+ },
+ {
+  "key": "DataBase.dataUpgrades[11].names",
+  "jp": "充填弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[120].names",
+  "jp": "超音速"
+ },
+ {
+  "key": "DataBase.dataUpgrades[121].names",
+  "jp": "速射砲"
+ },
+ {
+  "key": "DataBase.dataUpgrades[122].names",
+  "jp": "冷兵器"
+ },
+ {
+  "key": "DataBase.dataUpgrades[123].names",
+  "jp": "巨人"
+ },
+ {
+  "key": "DataBase.dataUpgrades[124].names",
+  "jp": "脆弱"
+ },
+ {
+  "key": "DataBase.dataUpgrades[125].names",
+  "jp": "不注意"
+ },
+ {
+  "key": "DataBase.dataUpgrades[126].names",
+  "jp": "軽装備"
+ },
+ {
+  "key": "DataBase.dataUpgrades[127].names",
+  "jp": "重弩"
+ },
+ {
+  "key": "DataBase.dataUpgrades[128].names",
+  "jp": "野蛮"
+ },
+ {
+  "key": "DataBase.dataUpgrades[129].names",
+  "jp": "先進兵器"
+ },
+ {
+  "key": "DataBase.dataUpgrades[12].names",
+  "jp": "万能弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[130].names",
+  "jp": "平和主義"
+ },
+ {
+  "key": "DataBase.dataUpgrades[131].names",
+  "jp": "百発百中"
+ },
+ {
+  "key": "DataBase.dataUpgrades[132].names",
+  "jp": "過負荷装置"
+ },
+ {
+  "key": "DataBase.dataUpgrades[133].names",
+  "jp": "チョーク"
+ },
+ {
+  "key": "DataBase.dataUpgrades[134].infos",
+  "jp": "進攻フェイズを終えるたびに、この強化を1つ自動で失います"
+ },
+ {
+  "key": "DataBase.dataUpgrades[134].names",
+  "jp": "アドレナリン"
+ },
+ {
+  "key": "DataBase.dataUpgrades[135].names",
+  "jp": "大剣"
+ },
+ {
+  "key": "DataBase.dataUpgrades[136].names",
+  "jp": "軽弩"
+ },
+ {
+  "key": "DataBase.dataUpgrades[13].names",
+  "jp": "加速弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[149].infos",
+  "jp": "敵が壁に触れるたび、[fac0t x fac1t x 敵のサイズ]のダメージを与えます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[149].names",
+  "jp": "棘の壁"
+ },
+ {
+  "key": "DataBase.dataUpgrades[14].names",
+  "jp": "減速弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[150].infos",
+  "jp": "ボスを倒すたびに、すべてのエリートを破壊します。"
+ },
+ {
+  "key": "DataBase.dataUpgrades[150].names",
+  "jp": "ターミネーター"
+ },
+ {
+  "key": "DataBase.dataUpgrades[151].infos",
+  "jp": "エリートを倒すたびに、通常の敵をランダムに3体破壊します。"
+ },
+ {
+  "key": "DataBase.dataUpgrades[151].names",
+  "jp": "連鎖反応"
+ },
+ {
+  "key": "DataBase.dataUpgrades[156].infos",
+  "jp": "進攻フェイズが始まるたびに、upname134eの強化を1つ自動で得ます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[156].names",
+  "jp": "注射器"
+ },
+ {
+  "key": "DataBase.dataUpgrades[157].infos",
+  "jp": "敵にノックバックされなくなります"
+ },
+ {
+  "key": "DataBase.dataUpgrades[157].names",
+  "jp": "不動"
+ },
+ {
+  "key": "DataBase.dataUpgrades[158].infos",
+  "jp": "体力が0になったとき、体力を全回復して大爆発を起こし、この強化を失います"
+ },
+ {
+  "key": "DataBase.dataUpgrades[158].names",
+  "jp": "護符"
+ },
+ {
+  "key": "DataBase.dataUpgrades[159].infos",
+  "jp": "強化を買うたびに、その枠が即座に別のコモン強化で埋まります"
+ },
+ {
+  "key": "DataBase.dataUpgrades[159].names",
+  "jp": "スマート陳列棚"
+ },
+ {
+  "key": "DataBase.dataUpgrades[15].names",
+  "jp": "集束弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[160].infos",
+  "jp": "ショップに枠が1つ増え、その枠にはレジェンダリー強化のみが並びます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[160].names",
+  "jp": "黄金の伝説"
+ },
+ {
+  "key": "DataBase.dataUpgrades[161].infos",
+  "jp": "被弾後、体力がfac0pn以下ならランダムな戦場アイテムを1個生成します（準備フェイズでは無効）\nこの効果はfac2n秒に1回だけ発動します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[161].names",
+  "jp": "緊急配送"
+ },
+ {
+  "key": "DataBase.dataUpgrades[162].infos",
+  "jp": "戦場アイテムを使うたびに体力を1回復します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[162].names",
+  "jp": "救急キット"
+ },
+ {
+  "key": "DataBase.dataUpgrades[163].infos",
+  "jp": "体力が20%以下のとき、体力とシールドの回復効果が2倍になります"
+ },
+ {
+  "key": "DataBase.dataUpgrades[163].names",
+  "jp": "応急処置"
+ },
+ {
+  "key": "DataBase.dataUpgrades[164].infos",
+  "jp": "ショップが更新されるたび、最初の枠には必ずupType16Name系統の強化が並びます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[164].names",
+  "jp": "神秘の招待状"
+ },
+ {
+  "key": "DataBase.dataUpgrades[165].infos",
+  "jp": "ダメージを受けるたび、fac0pnの確率でfac1nのfac5tを回復しますが、fac2pnの確率でfac4n秒後に自分へfac3nのダメージを与えます。\nこの追加ダメージは、upname57eを除くすべての被弾時効果を発動させます。この輪自身も含みます。"
+ },
+ {
+  "key": "DataBase.dataUpgrades[165].names",
+  "jp": "運命の輪"
+ },
+ {
+  "key": "DataBase.dataUpgrades[166].infos",
+  "jp": "ランダムなレジェンダリー強化を2つ得ます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[166].names",
+  "jp": "福袋"
+ },
+ {
+  "key": "DataBase.dataUpgrades[167].infos",
+  "jp": "ショップの強化が6%の確率で無料になります"
+ },
+ {
+  "key": "DataBase.dataUpgrades[167].names",
+  "jp": "ポイントカード"
+ },
+ {
+  "key": "DataBase.dataUpgrades[168].infos",
+  "jp": "ショップ更新後、9%の確率ですべての枠にレジェンダリー強化が並びます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[168].names",
+  "jp": "VIPカード"
+ },
+ {
+  "key": "DataBase.dataUpgrades[169].infos",
+  "jp": "レジェンダリー強化を買うと、次のショップ手動更新が無料になります"
+ },
+ {
+  "key": "DataBase.dataUpgrades[169].names",
+  "jp": "リベート"
+ },
+ {
+  "key": "DataBase.dataUpgrades[16].names",
+  "jp": "膨張弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[170].infos",
+  "jp": "ミサイルは分裂1回ごとにダメージ+100%"
+ },
+ {
+  "key": "DataBase.dataUpgrades[170].names",
+  "jp": "クラスターミサイル"
+ },
+ {
+  "key": "DataBase.dataUpgrades[171].infos",
+  "jp": "ミサイルは銃口の向きと精度の影響を受けず、照準位置へ正確に飛びます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[171].names",
+  "jp": "衛星測位"
+ },
+ {
+  "key": "DataBase.dataUpgrades[172].infos",
+  "jp": "ミサイルの射程がfac0pm、ダメージがfac1pm"
+ },
+ {
+  "key": "DataBase.dataUpgrades[172].names",
+  "jp": "短距離ミサイル"
+ },
+ {
+  "key": "DataBase.dataUpgrades[173].infos",
+  "jp": "ミサイルは照準位置を追尾して旋回します。最大角速度はfac0t fac1pmです"
+ },
+ {
+  "key": "DataBase.dataUpgrades[173].names",
+  "jp": "遠隔操作"
+ },
+ {
+  "key": "DataBase.dataUpgrades[17].names",
+  "jp": "成長弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[188].infos",
+  "jp": "体力が50%より高いとき与えるダメージが2倍、50%より低いとき受けるダメージが半分（切り上げ）、ちょうど50%のときは両方の効果を得ます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[188].names",
+  "jp": "均衡の力"
+ },
+ {
+  "key": "DataBase.dataUpgrades[189].infos",
+  "jp": "進攻フェイズ中、3/n秒ごとに自分に1ダメージを与えます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[189].names",
+  "jp": "焼身"
+ },
+ {
+  "key": "DataBase.dataUpgrades[18].names",
+  "jp": "収縮弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[190].infos",
+  "jp": "壁の跳ね返りと敵のノックバックを半分しか受けなくなります"
+ },
+ {
+  "key": "DataBase.dataUpgrades[190].names",
+  "jp": "重量級"
+ },
+ {
+  "key": "DataBase.dataUpgrades[191].infos",
+  "jp": "ダメージ源が自分の場合はダメージが半分（切り上げ）、それ以外の場合はダメージが3倍になります"
+ },
+ {
+  "key": "DataBase.dataUpgrades[191].names",
+  "jp": "利己主義"
+ },
+ {
+  "key": "DataBase.dataUpgrades[192].infos",
+  "jp": "進攻フェイズ中、位置が変わっていなければfac0n秒ごとに失った体力のfac1pnを回復（切り上げ）、動いていればfac0n秒ごとに現在体力のfac2pn分のダメージを自分に与えます（切り上げ）"
+ },
+ {
+  "key": "DataBase.dataUpgrades[192].names",
+  "jp": "その場を動くな"
+ },
+ {
+  "key": "DataBase.dataUpgrades[193].names",
+  "jp": "爆発物専門家"
+ },
+ {
+  "key": "DataBase.dataUpgrades[195].infos",
+  "jp": "エリートとボスだけが地雷を起動でき、通常の敵は起動できなくなります。"
+ },
+ {
+  "key": "DataBase.dataUpgrades[195].names",
+  "jp": "地雷フィルター"
+ },
+ {
+  "key": "DataBase.dataUpgrades[196].infos",
+  "jp": "ダメージを受けるたびに、場にあるすべての榴弾と地雷を即座に起爆し、爆発ダメージを2倍にします"
+ },
+ {
+  "key": "DataBase.dataUpgrades[196].names",
+  "jp": "起爆"
+ },
+ {
+  "key": "DataBase.dataUpgrades[197].infos",
+  "jp": "地雷のダメージがfac0pmになりますが、進攻フェイズの終了時に起爆します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[197].names",
+  "jp": "時限爆弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[198].infos",
+  "jp": "地雷は毎秒+15%の割合で徐々に拡大します（準備フェイズでは無効）"
+ },
+ {
+  "key": "DataBase.dataUpgrades[198].names",
+  "jp": "超級地雷"
+ },
+ {
+  "key": "DataBase.dataUpgrades[199].infos",
+  "jp": "地雷が9秒以内に起動されなかった場合、自動で起爆します。同時にその位置へ瞬間移動し、体力を1回復します（準備フェイズでは停止）"
+ },
+ {
+  "key": "DataBase.dataUpgrades[199].names",
+  "jp": "火薬回収"
+ },
+ {
+  "key": "DataBase.dataUpgrades[19].names",
+  "jp": "風船弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[1].infos",
+  "jp": "弾はrngの射程でT字に2発へ分裂します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[1].names",
+  "jp": "T字分裂"
+ },
+ {
+  "key": "DataBase.dataUpgrades[200].infos",
+  "jp": "upname8eがなくても榴弾は壁で無限に跳ね返りますが、榴弾はupname7eの効果を発動しなくなります"
+ },
+ {
+  "key": "DataBase.dataUpgrades[200].names",
+  "jp": "跳弾榴弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[201].infos",
+  "jp": "ダメージを受けるたびに、ランダムな位置へ瞬間移動します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[201].names",
+  "jp": "反応"
+ },
+ {
+  "key": "DataBase.dataUpgrades[208].infos",
+  "jp": "難度レベルを1段階下げます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[208].names",
+  "jp": "青い薬"
+ },
+ {
+  "key": "DataBase.dataUpgrades[209].infos",
+  "jp": "upname68e、upname69e、upname70e、upname73e、upname74eを1つずつ得ます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[209].names",
+  "jp": "基本セット"
+ },
+ {
+  "key": "DataBase.dataUpgrades[20].names",
+  "jp": "突進弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[210].infos",
+  "jp": "upname7eとupname8eを1つずつ得ます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[210].names",
+  "jp": "跳弾セット"
+ },
+ {
+  "key": "DataBase.dataUpgrades[211].infos",
+  "jp": "ショップを即座に1回無料で更新し、この更新で並んだ強化がすべて無料になります"
+ },
+ {
+  "key": "DataBase.dataUpgrades[211].names",
+  "jp": "幸運到来"
+ },
+ {
+  "key": "DataBase.dataUpgrades[212].infos",
+  "jp": "upname134eを3つ得ます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[212].names",
+  "jp": "大量注射"
+ },
+ {
+  "key": "DataBase.dataUpgrades[213].infos",
+  "jp": "upname189eを2つ得ます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[213].names",
+  "jp": "二重焼身"
+ },
+ {
+  "key": "DataBase.dataUpgrades[214].infos",
+  "jp": "upname100e、upname92e、upname97e、upname71eを1つずつ得ます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[214].names",
+  "jp": "超級生存セット"
+ },
+ {
+  "key": "DataBase.dataUpgrades[215].infos",
+  "jp": "upname41e、upname40e、upname37eを1つずつ得ます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[215].names",
+  "jp": "工兵セット"
+ },
+ {
+  "key": "DataBase.dataUpgrades[21].names",
+  "jp": "究極弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[220].infos",
+  "jp": "体力が満タンのとき、fac1tがfac2pm"
+ },
+ {
+  "key": "DataBase.dataUpgrades[220].names",
+  "jp": "完璧主義"
+ },
+ {
+  "key": "DataBase.dataUpgrades[221].infos",
+  "jp": "移動していないとき、fac1tがfac2pm、fac3tがfac4pa"
+ },
+ {
+  "key": "DataBase.dataUpgrades[221].names",
+  "jp": "監視者"
+ },
+ {
+  "key": "DataBase.dataUpgrades[223].infos",
+  "jp": "失っているfac2tがfac1pnあるごとに、fac3tがfac4pa"
+ },
+ {
+  "key": "DataBase.dataUpgrades[223].names",
+  "jp": "激怒"
+ },
+ {
+  "key": "DataBase.dataUpgrades[224].infos",
+  "jp": "体力が残り1のとき、fac1tがfac2pm、fac3tがfac4pm"
+ },
+ {
+  "key": "DataBase.dataUpgrades[224].names",
+  "jp": "生存本能"
+ },
+ {
+  "key": "DataBase.dataUpgrades[225].infos",
+  "jp": "ダメージを受けるとfac0n秒間、fac1tがfac2pm\nこの効果は重ね掛けでき、重なるたびに残り時間が更新されますが、受けるダメージがfac3pa"
+ },
+ {
+  "key": "DataBase.dataUpgrades[225].names",
+  "jp": "復讐"
+ },
+ {
+  "key": "DataBase.dataUpgrades[226].infos",
+  "jp": "自ら移動しているとき、fac1tがfac2pm"
+ },
+ {
+  "key": "DataBase.dataUpgrades[226].names",
+  "jp": "斥候"
+ },
+ {
+  "key": "DataBase.dataUpgrades[227].infos",
+  "jp": "失っているfac2tがfac1pnあるごとに、fac3tがfac4pa"
+ },
+ {
+  "key": "DataBase.dataUpgrades[227].names",
+  "jp": "膨れ上がり"
+ },
+ {
+  "key": "DataBase.dataUpgrades[228].infos",
+  "jp": "敵を倒すたびに、fac0tがfac1pa、fac2tがfac3pa。\nこの効果は永続的に重なりますが、ダメージを受けるとすべて失われます。"
+ },
+ {
+  "key": "DataBase.dataUpgrades[228].names",
+  "jp": "正義の刃"
+ },
+ {
+  "key": "DataBase.dataUpgrades[229].infos",
+  "jp": "fac1tがfac0nあるごとに、fac3tがfac2pa。\nfac5tがfac4pnあるごとに、fac3tがfac6pa。\n進攻フェイズ中、毎秒fac1tのfac7pn分のダメージを自分に与えます。切り捨て、最低1です。"
+ },
+ {
+  "key": "DataBase.dataUpgrades[229].names",
+  "jp": "タイタン"
+ },
+ {
+  "key": "DataBase.dataUpgrades[22].infos",
+  "jp": "弾はrngの射程でfac0n秒間停止します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[22].names",
+  "jp": "凍結弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[23].names",
+  "jp": "獣弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[240].infos",
+  "jp": "シールド容量 fac1na"
+ },
+ {
+  "key": "DataBase.dataUpgrades[240].names",
+  "jp": "シールド強化"
+ },
+ {
+  "key": "DataBase.dataUpgrades[241].infos",
+  "jp": "シールド容量 fac1na\n戦場アイテムを使うたびにシールドを1回復します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[241].names",
+  "jp": "戦闘シールド"
+ },
+ {
+  "key": "DataBase.dataUpgrades[242].infos",
+  "jp": "シールド容量 fac1na\n進攻フェイズ中、6秒ごとにシールドを1回復します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[242].names",
+  "jp": "シールド充電器"
+ },
+ {
+  "key": "DataBase.dataUpgrades[243].infos",
+  "jp": "シールド容量 fac1na\nダメージを受けたとき、体力が残り3未満なら30%の確率でシールドを全回復します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[243].names",
+  "jp": "最後の希望"
+ },
+ {
+  "key": "DataBase.dataUpgrades[244].infos",
+  "jp": "シールド容量 fac1na\n体力を回復したとき、シールドが0かつ体力が満タンならシールドを1回復します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[244].names",
+  "jp": "過剰回復"
+ },
+ {
+  "key": "DataBase.dataUpgrades[24].infos",
+  "jp": "弾はrngの射程でランダムな位置へ瞬間移動します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[24].names",
+  "jp": "量子弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[250].infos",
+  "jp": "弾が分裂しても、そのfac0tが減らなくなります"
+ },
+ {
+  "key": "DataBase.dataUpgrades[250].names",
+  "jp": "分裂プロテクター"
+ },
+ {
+  "key": "DataBase.dataUpgrades[251].infos",
+  "jp": "弾が分裂するたび、そのfac0tがfac1pm、fac2tがfac3pm"
+ },
+ {
+  "key": "DataBase.dataUpgrades[251].names",
+  "jp": "分裂エンジン"
+ },
+ {
+  "key": "DataBase.dataUpgrades[255].infos",
+  "jp": "upType1Name系統の強化が弾のサイズに影響しなくなります\nupType1Name系統の強化を1つ持つごとに、通常弾とミサイルのダメージがfac0pm"
+ },
+ {
+  "key": "DataBase.dataUpgrades[255].names",
+  "jp": "サイズ抑制器"
+ },
+ {
+  "key": "DataBase.dataUpgrades[256].infos",
+  "jp": "即時発動型のupType1Name系統の強化は、発動に必要な射程が半分になります\n漸進型のupType1Name系統の強化は、射程50%で最大効果に達します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[256].names",
+  "jp": "超級変化"
+ },
+ {
+  "key": "DataBase.dataUpgrades[260].infos",
+  "jp": "弾が跳ね返るたび、そのfac0tがfac1pa、fac2tがfac3pa"
+ },
+ {
+  "key": "DataBase.dataUpgrades[260].names",
+  "jp": "超級跳弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[2].infos",
+  "jp": "弾はrngの射程で3発へ分裂します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[2].names",
+  "jp": "三分裂"
+ },
+ {
+  "key": "DataBase.dataUpgrades[36].infos",
+  "jp": "戦場アイテムが自動で自機に寄ってきます（準備フェイズでは無効）"
+ },
+ {
+  "key": "DataBase.dataUpgrades[36].names",
+  "jp": "磁力"
+ },
+ {
+  "key": "DataBase.dataUpgrades[37].infos",
+  "jp": "進攻フェイズが終わるたびに、現在位置に地雷をn個生成します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[37].names",
+  "jp": "伏兵"
+ },
+ {
+  "key": "DataBase.dataUpgrades[38].infos",
+  "jp": "あらゆる手段で生成される戦場アイテムの数が2倍になります"
+ },
+ {
+  "key": "DataBase.dataUpgrades[38].names",
+  "jp": "収集家"
+ },
+ {
+  "key": "DataBase.dataUpgrades[39].infos",
+  "jp": "地雷のサイズと爆発ダメージが2倍になります"
+ },
+ {
+  "key": "DataBase.dataUpgrades[39].names",
+  "jp": "工兵長"
+ },
+ {
+  "key": "DataBase.dataUpgrades[3].infos",
+  "jp": "弾はrngの射程でX字に4発へ分裂します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[3].names",
+  "jp": "X字分裂"
+ },
+ {
+  "key": "DataBase.dataUpgrades[40].infos",
+  "jp": "ボスを倒すたびに、その位置に地雷をn個生成します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[40].names",
+  "jp": "遺骸"
+ },
+ {
+  "key": "DataBase.dataUpgrades[41].infos",
+  "jp": "戦場アイテムを使うたびに、現在位置に地雷をn個残します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[41].names",
+  "jp": "武器庫"
+ },
+ {
+  "key": "DataBase.dataUpgrades[42].infos",
+  "jp": "コモンの戦場アイテムが出現しなくなり、レア、エピック、レジェンダリーが出やすくなります"
+ },
+ {
+  "key": "DataBase.dataUpgrades[42].names",
+  "jp": "浄化者"
+ },
+ {
+  "key": "DataBase.dataUpgrades[43].infos",
+  "jp": "進攻フェイズを終えるたびに、ランダムな戦場アイテムを1個生成します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[43].names",
+  "jp": "戦利品"
+ },
+ {
+  "key": "DataBase.dataUpgrades[44].infos",
+  "jp": "fac0tの向きが反転します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[44].names",
+  "jp": "重力"
+ },
+ {
+  "key": "DataBase.dataUpgrades[49].infos",
+  "jp": "弾かミサイルをBossに命中させるたび、fac0pnの確率でミサイルを1発撃ちます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[49].names",
+  "jp": "エースミサイル"
+ },
+ {
+  "key": "DataBase.dataUpgrades[4].infos",
+  "jp": "弾はrngの射程で十字に4発へ分裂します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[4].names",
+  "jp": "十字分裂"
+ },
+ {
+  "key": "DataBase.dataUpgrades[50].infos",
+  "jp": "弾かミサイルを敵に命中させるたび、fac0pnの確率でミサイルを1発撃ちます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[50].names",
+  "jp": "連続ミサイル"
+ },
+ {
+  "key": "DataBase.dataUpgrades[51].infos",
+  "jp": "（廃止） "
+ },
+ {
+  "key": "DataBase.dataUpgrades[51].names",
+  "jp": "防衛ミサイル"
+ },
+ {
+  "key": "DataBase.dataUpgrades[52].infos",
+  "jp": "弾かミサイルがクリティカルするたび、fac0pnの確率でミサイルを1発撃ちます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[52].names",
+  "jp": "クリティカルミサイル"
+ },
+ {
+  "key": "DataBase.dataUpgrades[53].infos",
+  "jp": "（廃止） "
+ },
+ {
+  "key": "DataBase.dataUpgrades[53].names",
+  "jp": "能動ミサイル"
+ },
+ {
+  "key": "DataBase.dataUpgrades[54].infos",
+  "jp": "敵に触れるたび、[あなたのfac4t^2]のダメージを与えます。 \n失っているfac1tがfac0n点あるごとに、そのダメージがfac2pa。"
+ },
+ {
+  "key": "DataBase.dataUpgrades[54].names",
+  "jp": "棘"
+ },
+ {
+  "key": "DataBase.dataUpgrades[55].infos",
+  "jp": "エリートを倒すたびに体力を1回復します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[55].names",
+  "jp": "エリートハンター"
+ },
+ {
+  "key": "DataBase.dataUpgrades[56].infos",
+  "jp": "ボスを倒すたびに体力を9回復します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[56].names",
+  "jp": "エースシューター"
+ },
+ {
+  "key": "DataBase.dataUpgrades[57].infos",
+  "jp": "敵に[2^n]倍のダメージを与えますが、被弾するたびに自分にnダメージをn回与えます。\nこの追加ダメージは、この強化自身を除くすべての被弾時効果を発動させます。"
+ },
+ {
+  "key": "DataBase.dataUpgrades[57].names",
+  "jp": "諸刃の剣"
+ },
+ {
+  "key": "DataBase.dataUpgrades[58].infos",
+  "jp": "fac0tの向きが反転します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[58].names",
+  "jp": "反動制御"
+ },
+ {
+  "key": "DataBase.dataUpgrades[59].infos",
+  "jp": "各ラウンド最初の手動更新が無料になります"
+ },
+ {
+  "key": "DataBase.dataUpgrades[59].names",
+  "jp": "厚意"
+ },
+ {
+  "key": "DataBase.dataUpgrades[5].infos",
+  "jp": "弾はrngの射程で進行方向を反転します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[5].names",
+  "jp": "ブーメラン"
+ },
+ {
+  "key": "DataBase.dataUpgrades[60].infos",
+  "jp": "敵を倒すたびに、その位置に爆発を起こします。爆発ダメージは[その敵の最大体力 fac0pm]でupname57eの影響を受けず、爆発範囲は[fac2n + その敵のサイズ fac1nm]です"
+ },
+ {
+  "key": "DataBase.dataUpgrades[60].names",
+  "jp": "誘爆"
+ },
+ {
+  "key": "DataBase.dataUpgrades[61].infos",
+  "jp": "弾がクリティカルするたび、着弾点に爆発を起こします。爆発範囲は[その弾のfac1t fac0pm]、爆発ダメージはその弾のクリティカルダメージと同じです"
+ },
+ {
+  "key": "DataBase.dataUpgrades[61].names",
+  "jp": "炸裂弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[62].infos",
+  "jp": "ダメージを受けるたびに、ランダムな敵へ榴弾を1発撃ちます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[62].names",
+  "jp": "防衛榴弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[63].infos",
+  "jp": "エリートを倒すたびに、ランダムな敵へ榴弾を1発撃ちます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[63].names",
+  "jp": "エリート榴弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[64].infos",
+  "jp": "榴弾の射程 x300%"
+ },
+ {
+  "key": "DataBase.dataUpgrades[64].names",
+  "jp": "榴弾ブースター"
+ },
+ {
+  "key": "DataBase.dataUpgrades[65].infos",
+  "jp": "榴弾は最初の跳ね返りでサイズと速度が2倍になります"
+ },
+ {
+  "key": "DataBase.dataUpgrades[65].names",
+  "jp": "超級榴弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[66].infos",
+  "jp": "榴弾が破壊されるたびに、爆発地点に地雷が1個出現します"
+ },
+ {
+  "key": "DataBase.dataUpgrades[66].names",
+  "jp": "粘着榴弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[67].names",
+  "jp": "ノックバック強化"
+ },
+ {
+  "key": "DataBase.dataUpgrades[68].names",
+  "jp": "クリティカル率上昇"
+ },
+ {
+  "key": "DataBase.dataUpgrades[69].names",
+  "jp": "クリティカル威力上昇"
+ },
+ {
+  "key": "DataBase.dataUpgrades[6].infos",
+  "jp": "弾はrngの射程で一度だけランダムに方向を変えます"
+ },
+ {
+  "key": "DataBase.dataUpgrades[6].names",
+  "jp": "ランダム弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[70].names",
+  "jp": "ダメージ上昇"
+ },
+ {
+  "key": "DataBase.dataUpgrades[71].names",
+  "jp": "生存力上昇"
+ },
+ {
+  "key": "DataBase.dataUpgrades[72].names",
+  "jp": "移動速度上昇"
+ },
+ {
+  "key": "DataBase.dataUpgrades[73].names",
+  "jp": "射速上昇"
+ },
+ {
+  "key": "DataBase.dataUpgrades[74].names",
+  "jp": "射程上昇"
+ },
+ {
+  "key": "DataBase.dataUpgrades[75].names",
+  "jp": "反動増加"
+ },
+ {
+  "key": "DataBase.dataUpgrades[76].names",
+  "jp": "反動軽減"
+ },
+ {
+  "key": "DataBase.dataUpgrades[77].names",
+  "jp": "精度上昇"
+ },
+ {
+  "key": "DataBase.dataUpgrades[78].names",
+  "jp": "大型化"
+ },
+ {
+  "key": "DataBase.dataUpgrades[79].names",
+  "jp": "小型化"
+ },
+ {
+  "key": "DataBase.dataUpgrades[7].infos",
+  "jp": "弾は敵に当たっても消えず跳ね返ります。最大n回"
+ },
+ {
+  "key": "DataBase.dataUpgrades[7].names",
+  "jp": "跳弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[80].names",
+  "jp": "大口径弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[81].names",
+  "jp": "小口径弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[82].names",
+  "jp": "俊敏"
+ },
+ {
+  "key": "DataBase.dataUpgrades[83].names",
+  "jp": "強装弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[84].names",
+  "jp": "無謀"
+ },
+ {
+  "key": "DataBase.dataUpgrades[85].names",
+  "jp": "安全距離"
+ },
+ {
+  "key": "DataBase.dataUpgrades[86].names",
+  "jp": "安定"
+ },
+ {
+  "key": "DataBase.dataUpgrades[87].names",
+  "jp": "精密射撃"
+ },
+ {
+  "key": "DataBase.dataUpgrades[88].names",
+  "jp": "近距離クリティカル"
+ },
+ {
+  "key": "DataBase.dataUpgrades[89].names",
+  "jp": "望遠鏡"
+ },
+ {
+  "key": "DataBase.dataUpgrades[8].infos",
+  "jp": "弾は壁に当たっても消えず跳ね返ります。最大n回"
+ },
+ {
+  "key": "DataBase.dataUpgrades[8].names",
+  "jp": "壁跳弾"
+ },
+ {
+  "key": "DataBase.dataUpgrades[90].names",
+  "jp": "クリティカル熟練"
+ },
+ {
+  "key": "DataBase.dataUpgrades[91].names",
+  "jp": "駆け抜ける者"
+ },
+ {
+  "key": "DataBase.dataUpgrades[92].names",
+  "jp": "タンク"
+ },
+ {
+  "key": "DataBase.dataUpgrades[93].names",
+  "jp": "戦士"
+ },
+ {
+  "key": "DataBase.dataUpgrades[94].names",
+  "jp": "集中"
+ },
+ {
+  "key": "DataBase.dataUpgrades[95].names",
+  "jp": "器用"
+ },
+ {
+  "key": "DataBase.dataUpgrades[96].names",
+  "jp": "直感"
+ },
+ {
+  "key": "DataBase.dataUpgrades[97].names",
+  "jp": "警戒"
+ },
+ {
+  "key": "DataBase.dataUpgrades[98].names",
+  "jp": "刹那"
+ },
+ {
+  "key": "DataBase.dataUpgrades[99].names",
+  "jp": "雷光"
+ },
+ {
+  "key": "DataBase.dataUpgrades[9].names",
+  "jp": "強化弾"
+ },
+ {
+  "key": "DataBase.dataVarColors[0].names",
+  "jp": "レッド"
+ },
+ {
+  "key": "DataBase.dataVarColors[10].names",
+  "jp": "マゼンタ"
+ },
+ {
+  "key": "DataBase.dataVarColors[11].names",
+  "jp": "ホットピンク"
+ },
+ {
+  "key": "DataBase.dataVarColors[12].names",
+  "jp": "ライトレッド／ピンク"
+ },
+ {
+  "key": "DataBase.dataVarColors[13].names",
+  "jp": "未定"
+ },
+ {
+  "key": "DataBase.dataVarColors[14].names",
+  "jp": "レインボー？"
+ },
+ {
+  "key": "DataBase.dataVarColors[15].names",
+  "jp": "未定"
+ },
+ {
+  "key": "DataBase.dataVarColors[16].names",
+  "jp": "未定"
+ },
+ {
+  "key": "DataBase.dataVarColors[17].names",
+  "jp": "未定"
+ },
+ {
+  "key": "DataBase.dataVarColors[18].names",
+  "jp": "旧版ブルー"
+ },
+ {
+  "key": "DataBase.dataVarColors[19].names",
+  "jp": "旧版ホワイトグレー"
+ },
+ {
+  "key": "DataBase.dataVarColors[1].names",
+  "jp": "オレンジ"
+ },
+ {
+  "key": "DataBase.dataVarColors[2].names",
+  "jp": "イエロー"
+ },
+ {
+  "key": "DataBase.dataVarColors[3].names",
+  "jp": "ライム"
+ },
+ {
+  "key": "DataBase.dataVarColors[4].names",
+  "jp": "グリーン"
+ },
+ {
+  "key": "DataBase.dataVarColors[5].names",
+  "jp": "アクア"
+ },
+ {
+  "key": "DataBase.dataVarColors[6].names",
+  "jp": "シアン"
+ },
+ {
+  "key": "DataBase.dataVarColors[7].names",
+  "jp": "インディゴ"
+ },
+ {
+  "key": "DataBase.dataVarColors[8].names",
+  "jp": "ブルー"
+ },
+ {
+  "key": "DataBase.dataVarColors[9].names",
+  "jp": "パープル"
+ },
+ {
+  "key": "DataBase.gameParameters.settings_IntSets[0].languageSets[0].langs",
+  "jp": "オフ"
+ },
+ {
+  "key": "DataBase.gameParameters.settings_IntSets[0].languageSets[1].langs",
+  "jp": "低"
+ },
+ {
+  "key": "DataBase.gameParameters.settings_IntSets[0].languageSets[2].langs",
+  "jp": "中"
+ },
+ {
+  "key": "DataBase.gameParameters.settings_IntSets[0].languageSets[3].langs",
+  "jp": "高"
+ },
+ {
+  "key": "DataBase.gameParameters.settings_IntSets[0].languageSets[4].langs",
+  "jp": "最高"
+ },
+ {
+  "key": "LanguageText.ability_Desc[10]",
+  "jp": "クリティカルが発生する確率です。 \\nクリティカルした弾はダメージ、サイズ、速度がすべて高くなります。 \\nクリティカル弾は通常の弾より白く明るく光ります。"
+ },
+ {
+  "key": "LanguageText.ability_Desc[11]",
+  "jp": "クリティカル時に弾のダメージ、サイズ、速度にかかる倍率です。\\nサイズと速度の倍率は最大200%までに制限されます。"
+ },
+ {
+  "key": "LanguageText.ability_Desc[13]",
+  "jp": "射撃の精度です。"
+ },
+ {
+  "key": "LanguageText.ability_Desc[14]",
+  "jp": "弾を撃つと反動を受けます。\\n反動の強さは弾サイズ、弾速、この係数によって決まります。"
+ },
+ {
+  "key": "LanguageText.ability_Desc[15]",
+  "jp": "弾が命中すると敵をノックバックします。\\nノックバックの強さは弾サイズ、弾速、この係数によって決まります。"
+ },
+ {
+  "key": "LanguageText.ability_Desc[1]",
+  "jp": "最大体力です。最低値は1です。"
+ },
+ {
+  "key": "LanguageText.ability_Desc[2]",
+  "jp": "1秒あたりに移動する距離です。"
+ },
+ {
+  "key": "LanguageText.ability_Desc[3]",
+  "jp": "1秒あたりの射撃回数です。"
+ },
+ {
+  "key": "LanguageText.ability_Desc[4]",
+  "jp": "弾1発が敵に与えるダメージです。"
+ },
+ {
+  "key": "LanguageText.ability_Desc[6]",
+  "jp": "弾が1秒あたりに飛ぶ距離です。反動とノックバックにも影響します。"
+ },
+ {
+  "key": "LanguageText.ability_Desc[7]",
+  "jp": "弾が飛ぶ最大距離です（闘技場の一辺は45）。"
+ },
+ {
+  "key": "LanguageText.ability_Desc[8]",
+  "jp": "自機のサイズです。物理的な力の効果に影響します。"
+ },
+ {
+  "key": "LanguageText.ability_Desc[9]",
+  "jp": "弾のサイズです。反動とノックバックにも影響します。"
+ },
+ {
+  "key": "LanguageText.asset_Credits.smallTitles[0].name",
+  "jp": "ゲームデザイン・開発"
+ },
+ {
+  "key": "LanguageText.asset_Credits.smallTitles[0].specialTexts[0]",
+  "jp": "以下の熱心なプレイヤーの皆さまのご支援とご協力に、心より感謝いたします。"
+ },
+ {
+  "key": "LanguageText.asset_Credits.smallTitles[1].name",
+  "jp": "音楽制作・アイコンデザイン"
+ },
+ {
+  "key": "LanguageText.asset_Credits.smallTitles[2].name",
+  "jp": "Logo・メインメニューUIデザイン"
+ },
+ {
+  "key": "LanguageText.asset_Credits.smallTitles[3].name",
+  "jp": "宣伝映像制作"
+ },
+ {
+  "key": "LanguageText.asset_Credits.smallTitles[4].name",
+  "jp": "スペシャルサンクス"
+ },
+ {
+  "key": "LanguageText.asset_Credits.smallTitles[4].specialTexts[0]",
+  "jp": "Geometry Arena を遊んでくださるすべての方へ、ありがとうございます。"
+ },
+ {
+  "key": "LanguageText.asset_Credits.smallTitles[4].specialTexts[1]",
+  "jp": "皆さまのおかげでこのゲームはより良いものになります！"
+ },
+ {
+  "key": "LanguageText.asset_Credits.title",
+  "jp": "制作スタッフ"
+ },
+ {
+  "key": "LanguageText.asset_ManualLog.smallTitles[0].infos[0]",
+  "jp": "[移動]\\tWSAD  /  ↑↓←→ "
+ },
+ {
+  "key": "LanguageText.asset_ManualLog.smallTitles[0].infos[1]",
+  "jp": "[射撃]\\t左クリック"
+ },
+ {
+  "key": "LanguageText.asset_ManualLog.smallTitles[0].infos[2]",
+  "jp": "[スキル]  \\t右クリック  /  スペースキー"
+ },
+ {
+  "key": "LanguageText.asset_ManualLog.smallTitles[0].name",
+  "jp": "操作ガイド"
+ },
+ {
+  "key": "LanguageText.asset_ManualLog.smallTitles[1].infos[0]",
+  "jp": "[欠片] 敵は欠片を落とします。ショップで強化を買うのに使い、さまざまな能力を得られます。"
+ },
+ {
+  "key": "LanguageText.asset_ManualLog.smallTitles[1].infos[1]",
+  "jp": "[スター] ゲーム中に手に入ります。メインメニューでキャラクターを永続的に強化するのに使います。"
+ },
+ {
+  "key": "LanguageText.asset_ManualLog.smallTitles[1].infos[2]",
+  "jp": "[おすすめ] 初心者の方は「難度オプション」で「イージーモード」を有効にすると、最初の体験が快適になります。"
+ },
+ {
+  "key": "LanguageText.asset_ManualLog.smallTitles[1].infos[3]",
+  "jp": "[おすすめ] 敵を召喚してくる敵から先に倒しましょう。放っておくと戦闘が非常に苦しくなります。"
+ },
+ {
+  "key": "LanguageText.asset_ManualLog.smallTitles[1].infos[4]",
+  "jp": "[見える化] 能力値の文字にカーソルを合わせると詳細が表示され、ゲームの理解が深まります。"
+ },
+ {
+  "key": "LanguageText.asset_ManualLog.smallTitles[1].infos[5]",
+  "jp": "[焦らずに] このゲームの核は成長です。最初は難しくても、遊ぶほど爽快になっていきます。頑張って！"
+ },
+ {
+  "key": "LanguageText.asset_ManualLog.smallTitles[1].infos[6]",
+  "jp": "[またあとで] 今はこのページの内容が分からなくても大丈夫です。あとでまた見に来てください。"
+ },
+ {
+  "key": "LanguageText.asset_ManualLog.smallTitles[1].name",
+  "jp": "はじめて遊ぶ方へ"
+ },
+ {
+  "key": "LanguageText.asset_ManualLog.smallTitles[2].infos[0]",
+  "jp": "[クラス解放] 各クラスには解放条件があります。新しいクラスを試してみましょう！"
+ },
+ {
+  "key": "LanguageText.asset_ManualLog.smallTitles[2].infos[1]",
+  "jp": "[難度レベル] 簡単すぎますか？「挑戦」ボタンで難度レベルを上げると、報酬が増えます！"
+ },
+ {
+  "key": "LanguageText.asset_ManualLog.smallTitles[2].infos[2]",
+  "jp": "[難度オプション] 才能が育ってきたら「難度オプション」を有効にしてみましょう。新しい挑戦とより多くのスターが待っています。"
+ },
+ {
+  "key": "LanguageText.asset_ManualLog.smallTitles[2].infos[3]",
+  "jp": "中国語とTencent QQをお使いの方は、QQグループでこのゲームの議論に参加できます。（グループID：492123829）"
+ },
+ {
+  "key": "LanguageText.asset_ManualLog.smallTitles[2].name",
+  "jp": "上級者向けのヒント"
+ },
+ {
+  "key": "LanguageText.asset_ManualLog.smallTitles[2].specialTexts[0]",
+  "jp": "ご意見はメール China011Games@outlook.com までお寄せください。お待ちしています！"
+ },
+ {
+  "key": "LanguageText.asset_ManualLog.title",
+  "jp": "ゲームガイド"
+ },
+ {
+  "key": "LanguageText.autoFire",
+  "jp": "オートファイア [F]"
+ },
+ {
+  "key": "LanguageText.battleAward.aboutLeaderboard_BigTitle",
+  "jp": "ランキング"
+ },
+ {
+  "key": "LanguageText.battleAward.aboutLeaderboard_ErrorTips[1]",
+  "jp": "ネットワーク機能が無効"
+ },
+ {
+  "key": "LanguageText.battleAward.aboutLeaderboard_ErrorTips[2]",
+  "jp": "接続失敗"
+ },
+ {
+  "key": "LanguageText.battleAward.aboutLeaderboard_ErrorTips[3]",
+  "jp": "データ異常"
+ },
+ {
+  "key": "LanguageText.battleAward.aboutLeaderboard_ErrorTips[4]",
+  "jp": "Steamに未ログイン"
+ },
+ {
+  "key": "LanguageText.battleAward.aboutLeaderboard_Error_Daily_TimeOut",
+  "jp": "この日のチャレンジは期限切れです。\\n当日中に終えてください。"
+ },
+ {
+  "key": "LanguageText.battleAward.aboutLeaderboard_Error_Mode_VersionTooOld",
+  "jp": "開始時のバージョンが古すぎます。\\nランキングに登録できません。"
+ },
+ {
+  "key": "LanguageText.battleAward.aboutLeaderboard_MyHighestRecord",
+  "jp": "自己ベスト："
+ },
+ {
+  "key": "LanguageText.battleAward.aboutLeaderboard_NewRecord",
+  "jp": "自己新記録！"
+ },
+ {
+  "key": "LanguageText.battleAward.aboutLeaderboard_NoBrokenRecords",
+  "jp": "記録更新なし"
+ },
+ {
+  "key": "LanguageText.battleAward.aboutLeaderboard_OpenNetwordAndRetry",
+  "jp": "ここを押して有効化"
+ },
+ {
+  "key": "LanguageText.battleAward.aboutLeaderboard_Ranking",
+  "jp": "順位"
+ },
+ {
+  "key": "LanguageText.battleAward.aboutLeaderboard_Retry",
+  "jp": "ここを押して再試行"
+ },
+ {
+  "key": "LanguageText.battleAward.aboutLeaderboard_Stars",
+  "jp": "スター"
+ },
+ {
+  "key": "LanguageText.battleAward.aboutLeaderboard_Uploading",
+  "jp": "アップロード中…… "
+ },
+ {
+  "key": "LanguageText.battleAward.button_Restart",
+  "jp": "もう一度"
+ },
+ {
+  "key": "LanguageText.battleAward.button_ReturnToMainMenu",
+  "jp": "メインメニューへ"
+ },
+ {
+  "key": "LanguageText.battleAward.info_Finish",
+  "jp": "エンドレスモードに挑戦しよう！"
+ },
+ {
+  "key": "LanguageText.battleAward.title_Finish",
+  "jp": "クリア！"
+ },
+ {
+  "key": "LanguageText.battleAward.title_GameOver",
+  "jp": "ゲームオーバー"
+ },
+ {
+  "key": "LanguageText.battleAward.youHaveGot",
+  "jp": "獲得したもの"
+ },
+ {
+  "key": "LanguageText.battleFactorInfo[0]",
+  "jp": "敵を倒したときに得られるスター数に影響します。\\n初期値では、通常の敵は10、エリートは100、ボスは300のスターを落とします。\\n召喚された敵は30%のスターしか落としません。"
+ },
+ {
+  "key": "LanguageText.battleFactorInfo[10]",
+  "jp": "ショップにエピック強化が並ぶ実際の確率です。\\n各品質の強化の出現確率は重み付けアルゴリズムで計算されます。"
+ },
+ {
+  "key": "LanguageText.battleFactorInfo[11]",
+  "jp": "ショップにレジェンダリー強化が並ぶ実際の確率です。\\n各品質の強化の出現確率は重み付けアルゴリズムで計算されます。"
+ },
+ {
+  "key": "LanguageText.battleFactorInfo[12]",
+  "jp": "ダメージを受けるたびに短い無敵時間に入ります。\\n実際の無敵時間の長さはこの値と同じです。"
+ },
+ {
+  "key": "LanguageText.battleFactorInfo[1]",
+  "jp": "現在のレベルにいる敵の総数です（ボスを除く）。"
+ },
+ {
+  "key": "LanguageText.battleFactorInfo[3]",
+  "jp": "敵が倒れたときに落とす欠片の数に影響します。\\n初期値では、通常の敵は1、エリートは2、ボスは5の欠片を落とします。\\n召喚された敵は欠片を落としません。"
+ },
+ {
+  "key": "LanguageText.battleFactorInfo[5]",
+  "jp": "現在のレベルにいる敵のうち、エリートが占める割合です。"
+ },
+ {
+  "key": "LanguageText.battleFactorInfo[6]",
+  "jp": "敵の実際の速度に影響します。\\n敵ごとに基礎速度は異なりますが、実際の速度はこの値の影響を受けます。"
+ },
+ {
+  "key": "LanguageText.battleFactorInfo[7]",
+  "jp": "敵の実際の体力に影響します。\\n初期値では、通常の敵は10、エリートは120、ボスは390、スーパーボスは630の体力を持ちます。"
+ },
+ {
+  "key": "LanguageText.battleFactorInfo[8]",
+  "jp": "ショップにコモン強化が並ぶ実際の確率です。\\n各品質の強化の出現確率は重み付けアルゴリズムで計算されます。"
+ },
+ {
+  "key": "LanguageText.battleFactorInfo[9]",
+  "jp": "ショップにレア強化が並ぶ実際の確率です。\\n各品質の強化の出現確率は重み付けアルゴリズムで計算されます。"
+ },
+ {
+  "key": "LanguageText.battleFactor[0]",
+  "jp": "スター獲得"
+ },
+ {
+  "key": "LanguageText.battleFactor[10]",
+  "jp": "エピック強化"
+ },
+ {
+  "key": "LanguageText.battleFactor[11]",
+  "jp": "レジェンダリー強化"
+ },
+ {
+  "key": "LanguageText.battleFactor[12]",
+  "jp": "無敵時間"
+ },
+ {
+  "key": "LanguageText.battleFactor[1]",
+  "jp": "敵の数"
+ },
+ {
+  "key": "LanguageText.battleFactor[2]",
+  "jp": "レベル時間"
+ },
+ {
+  "key": "LanguageText.battleFactor[3]",
+  "jp": "欠片ドロップ"
+ },
+ {
+  "key": "LanguageText.battleFactor[4]",
+  "jp": "通常の敵"
+ },
+ {
+  "key": "LanguageText.battleFactor[5]",
+  "jp": "エリート"
+ },
+ {
+  "key": "LanguageText.battleFactor[6]",
+  "jp": "敵の速度"
+ },
+ {
+  "key": "LanguageText.battleFactor[7]",
+  "jp": "敵の体力"
+ },
+ {
+  "key": "LanguageText.battleFactor[8]",
+  "jp": "コモン強化"
+ },
+ {
+  "key": "LanguageText.battleFactor[9]",
+  "jp": "レア強化"
+ },
+ {
+  "key": "LanguageText.battleItemLibrary.manualTip",
+  "jp": "右クリックかESCで戻ります。"
+ },
+ {
+  "key": "LanguageText.battleItemLibrary.multiTip",
+  "jp": "ヒント：同じランクの戦場アイテムは等確率で出現します"
+ },
+ {
+  "key": "LanguageText.battleItemLibrary.title",
+  "jp": "戦場アイテム"
+ },
+ {
+  "key": "LanguageText.bulletEffectInfo.growing",
+  "jp": "弾は徐々に変化し、最終的に次の状態になります："
+ },
+ {
+  "key": "LanguageText.bulletEffectInfo.sudden",
+  "jp": "弾はrngの射程で即座に次のように変化します："
+ },
+ {
+  "key": "LanguageText.challenge",
+  "jp": "挑戦"
+ },
+ {
+  "key": "LanguageText.challengeMenu.button_LevelMax",
+  "jp": "これ以上ありません"
+ },
+ {
+  "key": "LanguageText.challengeMenu.button_LevelUp",
+  "jp": "次のレベルに挑戦"
+ },
+ {
+  "key": "LanguageText.challengeMenu.button_Return",
+  "jp": "戻る"
+ },
+ {
+  "key": "LanguageText.challengeMenu.info_NoEffect",
+  "jp": "効果なし"
+ },
+ {
+  "key": "LanguageText.challengeMenu.panel_challenge",
+  "jp": "難度レベル"
+ },
+ {
+  "key": "LanguageText.challengeMenu.title_CurrentDiffilevel",
+  "jp": "現在のレベル"
+ },
+ {
+  "key": "LanguageText.challengeMenu.title_DiffiLevelUpPreview",
+  "jp": "次のレベル"
+ },
+ {
+  "key": "LanguageText.confirm_Confirm",
+  "jp": "決定"
+ },
+ {
+  "key": "LanguageText.confirm_No",
+  "jp": "いいえ"
+ },
+ {
+  "key": "LanguageText.confirm_Tips",
+  "jp": "ヒント"
+ },
+ {
+  "key": "LanguageText.confirm_Title",
+  "jp": "よろしいですか？"
+ },
+ {
+  "key": "LanguageText.confirm_Yes",
+  "jp": "はい"
+ },
+ {
+  "key": "LanguageText.dailyChallenge.awardInfo",
+  "jp": "ここを押すと、各日のチャレンジの順位報酬を受け取れます。\\nデイリー報酬の受け取りに期限はありません。\\nその日のチャレンジが終わっていれば、いつでも受け取れます。 \\n\\nデイリーチャレンジの報酬は次のとおりです。 \\n1位： \\t\\t\\t\\t\\t600ジオメトリコイン ＋ 上級ルーン3個（ランダム）。 \\n2〜3位： \\t\\t\\t480ジオメトリコイン ＋ 上級ルーン2個（ランダム）。 \\n4〜10位： \\t\\t360ジオメトリコイン ＋ 上級ルーン1個（ランダム）。 \\n11〜20位： \\t\\t240ジオメトリコイン\\n21〜30位：\\t\\t120ジオメトリコイン\\n31〜50位： \\t\\t60ジオメトリコイン\\n51位以下： \\t30ジオメトリコイン"
+ },
+ {
+  "key": "LanguageText.dailyChallenge.awardPanelTitle",
+  "jp": "デイリー報酬"
+ },
+ {
+  "key": "LanguageText.dailyChallenge.currentDate",
+  "jp": "現在の日付 currentDate"
+ },
+ {
+  "key": "LanguageText.dailyChallenge.daily",
+  "jp": "デイリー"
+ },
+ {
+  "key": "LanguageText.dailyChallenge.dailyAward",
+  "jp": "デイリー報酬"
+ },
+ {
+  "key": "LanguageText.dailyChallenge.dailyAwardTotal",
+  "jp": "デイリーチャレンジの報酬を受け取る"
+ },
+ {
+  "key": "LanguageText.dailyChallenge.dailyChallenge",
+  "jp": "デイリーチャレンジ"
+ },
+ {
+  "key": "LanguageText.dailyChallenge.error_CantConnectTimeServer",
+  "jp": "エラー！ 時刻サーバーに接続できません！"
+ },
+ {
+  "key": "LanguageText.dailyChallenge.nextRefresh",
+  "jp": "本日のチャレンジの残り時間："
+ },
+ {
+  "key": "LanguageText.dailyChallenge.noAwards",
+  "jp": "受け取り可能な報酬はありません！"
+ },
+ {
+  "key": "LanguageText.dailyChallenge.ranking",
+  "jp": "ランキング"
+ },
+ {
+  "key": "LanguageText.dailyChallenge.timeCountDown",
+  "jp": "dailyLeftTime"
+ },
+ {
+  "key": "LanguageText.dailyChallenge.unawardedList",
+  "jp": "受け取り可能な報酬："
+ },
+ {
+  "key": "LanguageText.demo.lockTip",
+  "jp": "さらに多くのコンテンツを遊ぶには製品版をご購入ください"
+ },
+ {
+  "key": "LanguageText.diy.customizeBulletAlpha",
+  "jp": "弾を半透明に"
+ },
+ {
+  "key": "LanguageText.diy.customizeEnemyColor",
+  "jp": "敵の色を指定"
+ },
+ {
+  "key": "LanguageText.diy.endlessAutoRun",
+  "jp": "自動開始"
+ },
+ {
+  "key": "LanguageText.diy.endlessAutoRunTip",
+  "jp": "cd秒後に自動で開始します。\\n（止めたい場合は一時停止画面の右側で設定してください。）"
+ },
+ {
+  "key": "LanguageText.enemy",
+  "jp": "敵 "
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemyInfo_Life",
+  "jp": "体力： "
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemyInfo_MoveType",
+  "jp": "移動タイプ： "
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemyInfo_Rank",
+  "jp": "ランク： "
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemyInfo_Shape",
+  "jp": "形状： "
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemyInfo_Size",
+  "jp": "サイズ： "
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemyInfo_Speed",
+  "jp": "速度： "
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemyMoveType[0]",
+  "jp": "追尾"
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemyMoveType[1]",
+  "jp": "跳弾"
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemyMoveType[2]",
+  "jp": "突進"
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemyMoveType[3]",
+  "jp": "跳躍"
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemyRanks[0]",
+  "jp": "通常"
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemyRanks[1]",
+  "jp": "エリート"
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemyRanks[2]",
+  "jp": "Boss"
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemyRanks[3]",
+  "jp": "スーパーBoss"
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemySplitType[0]",
+  "jp": "接近時または死亡時に分裂します。"
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemySplitType[1]",
+  "jp": "跳ね返り時または死亡時に分裂します"
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemySplitType[2]",
+  "jp": "死亡時に分裂します"
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemySummonType[0]",
+  "jp": "定期的にsSummonを召喚します。"
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemySummonType[1]",
+  "jp": "跳ね返るときsSummonを召喚します。"
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemySummonType[2]",
+  "jp": "突進するときsSummonを召喚します。"
+ },
+ {
+  "key": "LanguageText.enemyLibrary.enemySummonType[3]",
+  "jp": "跳躍するときsSummonを召喚します。"
+ },
+ {
+  "key": "LanguageText.enemyLibrary.manualTip",
+  "jp": "右クリックかESCで戻ります。"
+ },
+ {
+  "key": "LanguageText.enemyLibrary.multiTip",
+  "jp": "ヒント：敵の出現確率は図形テーマとレベル数によって変わります。"
+ },
+ {
+  "key": "LanguageText.enemyLibrary.title",
+  "jp": "敵"
+ },
+ {
+  "key": "LanguageText.factorAbbOthers[0]",
+  "jp": "クラススキル"
+ },
+ {
+  "key": "LanguageText.factorAbbOthers[1]",
+  "jp": "カラーランク"
+ },
+ {
+  "key": "LanguageText.factorAbbOthers[2]",
+  "jp": "熟練度"
+ },
+ {
+  "key": "LanguageText.factorAbb[0]",
+  "jp": "体力 "
+ },
+ {
+  "key": "LanguageText.factorAbb[10]",
+  "jp": "クリ率 "
+ },
+ {
+  "key": "LanguageText.factorAbb[11]",
+  "jp": "クリ威力  "
+ },
+ {
+  "key": "LanguageText.factorAbb[12]",
+  "jp": "-"
+ },
+ {
+  "key": "LanguageText.factorAbb[13]",
+  "jp": "精度 "
+ },
+ {
+  "key": "LanguageText.factorAbb[14]",
+  "jp": "反動 "
+ },
+ {
+  "key": "LanguageText.factorAbb[15]",
+  "jp": "ノックバック "
+ },
+ {
+  "key": "LanguageText.factorAbb[1]",
+  "jp": "最大体力 "
+ },
+ {
+  "key": "LanguageText.factorAbb[2]",
+  "jp": "移動速度 "
+ },
+ {
+  "key": "LanguageText.factorAbb[3]",
+  "jp": "射速 "
+ },
+ {
+  "key": "LanguageText.factorAbb[4]",
+  "jp": "弾ダメージ "
+ },
+ {
+  "key": "LanguageText.factorAbb[5]",
+  "jp": "弾数 "
+ },
+ {
+  "key": "LanguageText.factorAbb[6]",
+  "jp": "弾速 "
+ },
+ {
+  "key": "LanguageText.factorAbb[7]",
+  "jp": "射程 "
+ },
+ {
+  "key": "LanguageText.factorAbb[8]",
+  "jp": "機体サイズ "
+ },
+ {
+  "key": "LanguageText.factorAbb[9]",
+  "jp": "弾サイズ "
+ },
+ {
+  "key": "LanguageText.factorInfinity[4]",
+  "jp": "超ダメージ"
+ },
+ {
+  "key": "LanguageText.factor[0]",
+  "jp": "体力"
+ },
+ {
+  "key": "LanguageText.factor[10]",
+  "jp": "クリティカル率"
+ },
+ {
+  "key": "LanguageText.factor[11]",
+  "jp": "クリティカル威力"
+ },
+ {
+  "key": "LanguageText.factor[12]",
+  "jp": "-"
+ },
+ {
+  "key": "LanguageText.factor[13]",
+  "jp": "精度"
+ },
+ {
+  "key": "LanguageText.factor[14]",
+  "jp": "反動"
+ },
+ {
+  "key": "LanguageText.factor[15]",
+  "jp": "ノックバック"
+ },
+ {
+  "key": "LanguageText.factor[16]",
+  "jp": "最大体力"
+ },
+ {
+  "key": "LanguageText.factor[1]",
+  "jp": "最大体力"
+ },
+ {
+  "key": "LanguageText.factor[2]",
+  "jp": "移動速度"
+ },
+ {
+  "key": "LanguageText.factor[3]",
+  "jp": "射速"
+ },
+ {
+  "key": "LanguageText.factor[4]",
+  "jp": "弾ダメージ"
+ },
+ {
+  "key": "LanguageText.factor[5]",
+  "jp": "弾数"
+ },
+ {
+  "key": "LanguageText.factor[6]",
+  "jp": "弾速"
+ },
+ {
+  "key": "LanguageText.factor[7]",
+  "jp": "射程"
+ },
+ {
+  "key": "LanguageText.factor[8]",
+  "jp": "機体サイズ"
+ },
+ {
+  "key": "LanguageText.factor[9]",
+  "jp": "弾サイズ"
+ },
+ {
+  "key": "LanguageText.fight",
+  "jp": "出撃"
+ },
+ {
+  "key": "LanguageText.floatText.battleItemActive",
+  "jp": "発動："
+ },
+ {
+  "key": "LanguageText.floatText.dailyChallenge_Close",
+  "jp": "デイリーチャレンジを無効化"
+ },
+ {
+  "key": "LanguageText.floatText.dailyChallenge_LockDO",
+  "jp": "デイリーチャレンジ中！ 難度オプションは変更できません"
+ },
+ {
+  "key": "LanguageText.floatText.dailyChallenge_LockMode",
+  "jp": "デイリーチャレンジ中！ モードは変更できません"
+ },
+ {
+  "key": "LanguageText.floatText.dailyChallenge_LockRole",
+  "jp": "デイリーチャレンジ中！ クラスは変更できません"
+ },
+ {
+  "key": "LanguageText.floatText.dailyChallenge_NewDay",
+  "jp": "日付が変わりました！ デイリーチャレンジを更新しました"
+ },
+ {
+  "key": "LanguageText.floatText.dailyChallenge_Open",
+  "jp": "デイリーチャレンジを有効化"
+ },
+ {
+  "key": "LanguageText.floatText.diffiLevelDown",
+  "jp": "難度レベル低下"
+ },
+ {
+  "key": "LanguageText.floatText.diffiLevelMax",
+  "jp": "難度レベルは最大です！"
+ },
+ {
+  "key": "LanguageText.floatText.diffiLevelUp",
+  "jp": "難度レベル上昇"
+ },
+ {
+  "key": "LanguageText.floatText.diffiOptionClose",
+  "jp": "オプション オフ"
+ },
+ {
+  "key": "LanguageText.floatText.diffiOptionOpen",
+  "jp": "オプション オン"
+ },
+ {
+  "key": "LanguageText.floatText.lackOfGeometryCoin",
+  "jp": "ジオメトリコインが足りません！"
+ },
+ {
+  "key": "LanguageText.floatText.lifeRecover",
+  "jp": "体力が回復しました"
+ },
+ {
+  "key": "LanguageText.floatText.rune_BuyGeometryCoin",
+  "jp": "ジオメトリコインを10枚獲得"
+ },
+ {
+  "key": "LanguageText.floatText.rune_BuyRune",
+  "jp": "ジオメトリコインsPrice枚でsRuneを購入"
+ },
+ {
+  "key": "LanguageText.floatText.rune_RecycleRune",
+  "jp": "sRuneを回収してジオメトリコインsPrice枚を獲得"
+ },
+ {
+  "key": "LanguageText.floatText.rune_Refresh",
+  "jp": "ルーンショップを更新しました"
+ },
+ {
+  "key": "LanguageText.floatText.shop_Refresh",
+  "jp": "ショップを更新しました"
+ },
+ {
+  "key": "LanguageText.floatText.skillModuleClose",
+  "jp": "モジュール オフ"
+ },
+ {
+  "key": "LanguageText.floatText.skillModuleOpen",
+  "jp": "モジュール オン"
+ },
+ {
+  "key": "LanguageText.floatText.stage_Enter",
+  "jp": "GO "
+ },
+ {
+  "key": "LanguageText.floatText.talentLevelUp",
+  "jp": "レベルアップ"
+ },
+ {
+  "key": "LanguageText.floatText.talent_LackOfStar",
+  "jp": "スターが足りません！"
+ },
+ {
+  "key": "LanguageText.floatText.talent_LevelMax",
+  "jp": "最大レベルです！"
+ },
+ {
+  "key": "LanguageText.floatText.tip_EnterRestStage",
+  "jp": "次のレベルの準備"
+ },
+ {
+  "key": "LanguageText.floatText.tip_EnterWaveStage",
+  "jp": "戦闘開始！"
+ },
+ {
+  "key": "LanguageText.floatText.upgradeStore_Locked",
+  "jp": "強化ショップをロックしました"
+ },
+ {
+  "key": "LanguageText.floatText.upgradeStore_Unlocked",
+  "jp": "強化ショップのロックを解除しました"
+ },
+ {
+  "key": "LanguageText.floatText.upgrade_Delete",
+  "jp": "破棄"
+ },
+ {
+  "key": "LanguageText.floatText.upgrade_Gain",
+  "jp": "獲得"
+ },
+ {
+  "key": "LanguageText.floatText.upgrade_LackOfFragment",
+  "jp": "欠片が足りません！"
+ },
+ {
+  "key": "LanguageText.floatText.upgrade_SoldOut",
+  "jp": "売り切れです！"
+ },
+ {
+  "key": "LanguageText.floatText.wander_LevelUp",
+  "jp": "レベルアップ"
+ },
+ {
+  "key": "LanguageText.fragment",
+  "jp": "欠片"
+ },
+ {
+  "key": "LanguageText.input.key_Move",
+  "jp": "移動キー"
+ },
+ {
+  "key": "LanguageText.input.key_Shoot",
+  "jp": "射撃ボタン"
+ },
+ {
+  "key": "LanguageText.input.key_Skill",
+  "jp": "スキルボタン"
+ },
+ {
+  "key": "LanguageText.level_Infinity",
+  "jp": "エンドレス"
+ },
+ {
+  "key": "LanguageText.level_Wander",
+  "jp": "放浪"
+ },
+ {
+  "key": "LanguageText.mainMenu.main_ContinueGame",
+  "jp": "続きから"
+ },
+ {
+  "key": "LanguageText.mainMenu.main_Credits",
+  "jp": "制作スタッフ"
+ },
+ {
+  "key": "LanguageText.mainMenu.main_GiveUp",
+  "jp": "放棄"
+ },
+ {
+  "key": "LanguageText.mainMenu.main_Manual",
+  "jp": "手引き"
+ },
+ {
+  "key": "LanguageText.mainMenu.main_NewGame",
+  "jp": "ゲーム開始"
+ },
+ {
+  "key": "LanguageText.mainMenu.main_QuitApp",
+  "jp": "終了"
+ },
+ {
+  "key": "LanguageText.mainMenu.main_RankLists",
+  "jp": "ランキング"
+ },
+ {
+  "key": "LanguageText.mainMenu.main_Setting",
+  "jp": "設定"
+ },
+ {
+  "key": "LanguageText.mainMenu.main_UpdateLog",
+  "jp": "更新履歴"
+ },
+ {
+  "key": "LanguageText.mainMenu.main_UpgradeList",
+  "jp": "図鑑"
+ },
+ {
+  "key": "LanguageText.mainMenu.preview_Return",
+  "jp": "戻る"
+ },
+ {
+  "key": "LanguageText.mainMenu.preview_StartGame",
+  "jp": "開始"
+ },
+ {
+  "key": "LanguageText.main_Ability",
+  "jp": "能力値 "
+ },
+ {
+  "key": "LanguageText.main_Color",
+  "jp": "カラー"
+ },
+ {
+  "key": "LanguageText.main_Color_UnlockInfo",
+  "jp": "クラスのカラーレベルがvdj以上で解放"
+ },
+ {
+  "key": "LanguageText.main_Common.locked",
+  "jp": "未解放"
+ },
+ {
+  "key": "LanguageText.main_Common.optino_Unchosen",
+  "jp": "未選択"
+ },
+ {
+  "key": "LanguageText.main_Common.option_Chosen",
+  "jp": "選択中"
+ },
+ {
+  "key": "LanguageText.main_Common.option_Off",
+  "jp": "オフ"
+ },
+ {
+  "key": "LanguageText.main_Common.option_On",
+  "jp": "オン"
+ },
+ {
+  "key": "LanguageText.main_Common.tip_CtrlBuy100times",
+  "jp": "（Ctrlを押しながらで100回購入）"
+ },
+ {
+  "key": "LanguageText.main_Common.tip_ShiftBuy10times",
+  "jp": "（Shiftを押しながらで10回購入）"
+ },
+ {
+  "key": "LanguageText.main_DifficultyOptions",
+  "jp": "難度オプション "
+ },
+ {
+  "key": "LanguageText.main_Job",
+  "jp": "クラス "
+ },
+ {
+  "key": "LanguageText.main_Job_UnlockInfo",
+  "jp": "vjnのスキルレベルがvdj以上で解放"
+ },
+ {
+  "key": "LanguageText.main_Modes.mode_Singles[0].info",
+  "jp": "基本のゲームモードです。初心者がゲームに慣れるのに役立ちます。\\n4つの大レベルからなり、それぞれ異なる図形テーマを持ちます。\\n各大レベルは5つの小レベルからなり、5つ目はボス戦です。"
+ },
+ {
+  "key": "LanguageText.main_Modes.mode_Singles[0].titleName",
+  "jp": "通常モード"
+ },
+ {
+  "key": "LanguageText.main_Modes.mode_Singles[1].info",
+  "jp": "通常モードをクリアするとエンドレスモードが解放されます。 \\n\\nエンドレスモードのレベルは無限に続き、図形テーマが順に切り替わります。 \\nレベルが上がるほど敵の体力とスターが増え、各レベルにボスが出現します。 \\n20レベル生き延びるごとに、ボスの数が+1されます。 \\n\\nエンドレスモードではジオメトリコイン x120% 。"
+ },
+ {
+  "key": "LanguageText.main_Modes.mode_Singles[1].titleName",
+  "jp": "エンドレスモード"
+ },
+ {
+  "key": "LanguageText.main_Modes.mode_Singles[1].unlockTip",
+  "jp": "通常モードをクリアするとエンドレスモードが解放されます。"
+ },
+ {
+  "key": "LanguageText.main_Modes.mode_Singles[2].info",
+  "jp": "エンドレスモードで40レベル以上生き延びると放浪モードが解放されます。 \\n\\n放浪モードは難しく、その分の見返りも大きい、ゲームに慣れたプレイヤー向けのモードです。 \\nレベルは無限に続き、図形テーマが順に切り替わります。\\n進攻フェイズの長さは30秒に固定され、準備フェイズは省略されます。 \\n強化ショップと挑戦パネルはいつでも開けて、セーブもいつでもできます。 \\nレベルが上がるにつれて難度とスター報酬が急激に増加します。 \\n\\n敵は湧き続けます。 \\n場には常にボスがおり、倒すとすぐに新しいボスが出現します。 \\n敵の出現速度は場にいる敵の数に反比例します。 \\nつまり、敵を速く倒すほど、同じ時間でより多くのスターと欠片が手に入ります。 \\n\\n放浪モードではジオメトリコイン x120%。 "
+ },
+ {
+  "key": "LanguageText.main_Modes.mode_Singles[2].titleName",
+  "jp": "放浪モード"
+ },
+ {
+  "key": "LanguageText.main_Modes.mode_Singles[2].unlockTip",
+  "jp": "エンドレスモードで40レベル以上生き延びると放浪モードが解放されます。"
+ },
+ {
+  "key": "LanguageText.main_Modes.mode_Singles[3].info",
+  "jp": "デイリーチャレンジはエンドレスモードをもとにしています。 \\nデイリーチャレンジではランダムに指定されたクラスと難度オプションでしか遊べませんが、カラー、スキルモジュール、ルーンは自由に組み合わせられます。 \\nデイリーチャレンジは協定世界時0:00に切り替わります。 \\nその日のうちにチャレンジを終えると、スコアはエンドレスモードとデイリーチャレンジの両方のランキングに参加できます。 \\n日付が変わったあと、ルーン工房の「デイリー報酬」を押すと、順位に応じてジオメトリコインとランダムなルーン報酬を受け取れます。 \\n\\n注意： \\nその日のうちにチャレンジを終えられなかった場合、スコアはデイリーチャレンジのランキングには参加できませんが、エンドレスモードのランキングには参加できます。 \\n報酬の受け取りに期限はないので、いつでも受け取れます。 \\n"
+ },
+ {
+  "key": "LanguageText.main_Modes.mode_Singles[3].titleName",
+  "jp": "デイリーチャレンジ"
+ },
+ {
+  "key": "LanguageText.main_Modes.mode_Singles[3].unlockTip",
+  "jp": "エンドレスモードで20レベル以上生き延び、全クラスを解放するとデイリーチャレンジが解放されます"
+ },
+ {
+  "key": "LanguageText.main_RoleSkill",
+  "jp": "スキル "
+ },
+ {
+  "key": "LanguageText.main_Talents",
+  "jp": "才能 "
+ },
+ {
+  "key": "LanguageText.main_UpdateLog.close",
+  "jp": "閉じる"
+ },
+ {
+  "key": "LanguageText.main_UpdateLog.firstPage",
+  "jp": "最初のページです"
+ },
+ {
+  "key": "LanguageText.main_UpdateLog.lastPage",
+  "jp": "最後のページです"
+ },
+ {
+  "key": "LanguageText.main_UpdateLog.nextPage",
+  "jp": "次のページ"
+ },
+ {
+  "key": "LanguageText.main_UpdateLog.previousPage",
+  "jp": "前のページ"
+ },
+ {
+  "key": "LanguageText.main_UpdateLog.title",
+  "jp": "更新履歴"
+ },
+ {
+  "key": "LanguageText.manual.skipTutorial",
+  "jp": "チュートリアルを飛ばす"
+ },
+ {
+  "key": "LanguageText.manual.title",
+  "jp": "手引き"
+ },
+ {
+  "key": "LanguageText.newGamePanel.clearAll",
+  "jp": "すべて解除"
+ },
+ {
+  "key": "LanguageText.newGamePanel.selectAll",
+  "jp": "すべて選択"
+ },
+ {
+  "key": "LanguageText.newGamePanel.title_Mode",
+  "jp": "モード"
+ },
+ {
+  "key": "LanguageText.newGamePanel.title_Skill",
+  "jp": "スキル"
+ },
+ {
+  "key": "LanguageText.newTip",
+  "jp": "(新)"
+ },
+ {
+  "key": "LanguageText.optimization.bulletOptmization_CurrentActual",
+  "jp": "現在の実効値 "
+ },
+ {
+  "key": "LanguageText.optimization.bulletOptmization_FactorTip",
+  "jp": "この機能を有効にすると、射速の一部を弾ダメージのボーナスに変換します。"
+ },
+ {
+  "key": "LanguageText.optimization.bulletOptmization_Off",
+  "jp": "弾の最適化はオフです。"
+ },
+ {
+  "key": "LanguageText.optimization.bulletOptmization_On",
+  "jp": "弾の最適化はオンです。"
+ },
+ {
+  "key": "LanguageText.optimization.bulletOptmization_OpenTip",
+  "jp": " 設定パネルで切り替えられます。"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[0]",
+  "jp": "フルスクリーン"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[10]",
+  "jp": "背景の星"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[11]",
+  "jp": "進攻フェイズ中はツールチップ非表示"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[12]",
+  "jp": "ダメージ表示"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[13]",
+  "jp": "物理演算の最適化"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[14]",
+  "jp": "フレームレート表示"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[15]",
+  "jp": "ネットワーク機能"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[16]",
+  "jp": "最適化"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[17]",
+  "jp": "自機の位置表示"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[18]",
+  "jp": "体力の簡易表示"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[19]",
+  "jp": "DPS表示"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[1]",
+  "jp": "戦闘中の能力値表示"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[20]",
+  "jp": "敵の体力表示"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[21]",
+  "jp": "チュートリアルを飛ばす"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[2]",
+  "jp": "レベルパラメータ一覧"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[30]",
+  "jp": "グロー"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[3]",
+  "jp": "取得強化一覧"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[4]",
+  "jp": "弾のパーティクル"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[5]",
+  "jp": "敵のパーティクル"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[6]",
+  "jp": "効果音"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[7]",
+  "jp": "音楽"
+ },
+ {
+  "key": "LanguageText.panelSetting.boolInfos[9]",
+  "jp": "垂直同期"
+ },
+ {
+  "key": "LanguageText.panelSetting.confirm",
+  "jp": "決定"
+ },
+ {
+  "key": "LanguageText.panelSetting.resolution",
+  "jp": "解像度"
+ },
+ {
+  "key": "LanguageText.panelSetting.setToolTipInfos[13]",
+  "jp": "オンにすると、物理演算の頻度を動的に調整して性能を最適化します。 \\nフレームレートは上がりますが、状況によっては物理演算の精度が下がることがあります。"
+ },
+ {
+  "key": "LanguageText.panelSetting.setToolTipInfos[15]",
+  "jp": "オンにすると、bug報告、データ分析、ランキングのために一部のデータを収集します。\\n収集するのはゲーム内のデータとSteamIDのみで、プライバシー情報を不正に収集することはありません。\\n注意：オフにするとランキングにデータを登録できなくなります。"
+ },
+ {
+  "key": "LanguageText.panelSetting.setToolTipInfos[16]",
+  "jp": "オンにすると、射速を動的に制限し、余った射速を同等の弾ダメージに変換します。 \\n主な目的は弾数を減らすことで、フレームレートが大きく改善します。 \\n<color=#00E600>有効にすることを推奨します。</color>\\n\\nスライダーは画面上の弾数に影響します。\\n終盤でも快適に動くなら右へ、そうでなければ左へ動かしてください。"
+ },
+ {
+  "key": "LanguageText.panelSetting.setToolTipInfos[18]",
+  "jp": "オンにすると、体力がマス目ではなくバーで表示されます。"
+ },
+ {
+  "key": "LanguageText.panelSetting.setToolTipInfos[19]",
+  "jp": "オンにすると、現在のレベルでの毎秒ダメージ量が画面左側に表示されます。"
+ },
+ {
+  "key": "LanguageText.panelSetting.titles[0]",
+  "jp": "基本"
+ },
+ {
+  "key": "LanguageText.panelSetting.titles[1]",
+  "jp": "エフェクト"
+ },
+ {
+  "key": "LanguageText.panelSetting.titles[2]",
+  "jp": "インターフェイス"
+ },
+ {
+  "key": "LanguageText.pauseMenu.confirm_GiveUp",
+  "jp": "放棄しますか？"
+ },
+ {
+  "key": "LanguageText.pauseMenu.confirm_Save",
+  "jp": "保存して終了しますか？"
+ },
+ {
+  "key": "LanguageText.pauseMenu.continueGame",
+  "jp": "再開"
+ },
+ {
+  "key": "LanguageText.pauseMenu.giveUp",
+  "jp": "放棄"
+ },
+ {
+  "key": "LanguageText.pauseMenu.info_CantSave",
+  "jp": "セーブは準備フェイズでのみ可能です"
+ },
+ {
+  "key": "LanguageText.pauseMenu.info_CantSave_PlayerDie",
+  "jp": "セーブできません：すでに死亡しています"
+ },
+ {
+  "key": "LanguageText.pauseMenu.info_DeleteUpgrade",
+  "jp": "次の強化を捨てます： "
+ },
+ {
+  "key": "LanguageText.pauseMenu.info_Tooltip_Upgrade_DeleteTip",
+  "jp": "押すとこの強化を捨てます（SHIFT長押しで確認を省略）"
+ },
+ {
+  "key": "LanguageText.pauseMenu.saveAndExit",
+  "jp": "保存して終了"
+ },
+ {
+  "key": "LanguageText.pauseMenu.title_Pause",
+  "jp": "一時停止"
+ },
+ {
+  "key": "LanguageText.player",
+  "jp": "自機 "
+ },
+ {
+  "key": "LanguageText.rankListPanel.close",
+  "jp": "戻る"
+ },
+ {
+  "key": "LanguageText.rankListPanel.myRank_Empty",
+  "jp": "なし"
+ },
+ {
+  "key": "LanguageText.rankListPanel.myRank_Text",
+  "jp": "自分の順位"
+ },
+ {
+  "key": "LanguageText.rankListPanel.refresh",
+  "jp": "更新"
+ },
+ {
+  "key": "LanguageText.rankListPanel.tips_ComeSoon",
+  "jp": "近日公開"
+ },
+ {
+  "key": "LanguageText.rankListPanel.tips_Flag1NetWorkClose",
+  "jp": "ネットワーク機能が無効です。設定から有効にしてください！"
+ },
+ {
+  "key": "LanguageText.rankListPanel.tips_Flag2ConnectError",
+  "jp": "接続に失敗しました。ネットワークを確認してください！"
+ },
+ {
+  "key": "LanguageText.rankListPanel.tips_Flag3DataError",
+  "jp": "データ異常です。開発者にご連絡ください！"
+ },
+ {
+  "key": "LanguageText.rankListPanel.tips_Flag4SteamError",
+  "jp": "Steamネットワークに接続できませんでした！"
+ },
+ {
+  "key": "LanguageText.rankListPanel.tips_Loading",
+  "jp": "読み込み中……"
+ },
+ {
+  "key": "LanguageText.rankListPanel.titleRowTexts_Infinity[0]",
+  "jp": "順位"
+ },
+ {
+  "key": "LanguageText.rankListPanel.titleRowTexts_Infinity[10]",
+  "jp": "強化"
+ },
+ {
+  "key": "LanguageText.rankListPanel.titleRowTexts_Infinity[11]",
+  "jp": "時間\\n(分)"
+ },
+ {
+  "key": "LanguageText.rankListPanel.titleRowTexts_Infinity[1]",
+  "jp": "バージョン"
+ },
+ {
+  "key": "LanguageText.rankListPanel.titleRowTexts_Infinity[2]",
+  "jp": "名前"
+ },
+ {
+  "key": "LanguageText.rankListPanel.titleRowTexts_Infinity[3]",
+  "jp": "クラス"
+ },
+ {
+  "key": "LanguageText.rankListPanel.titleRowTexts_Infinity[4]",
+  "jp": "カラー"
+ },
+ {
+  "key": "LanguageText.rankListPanel.titleRowTexts_Infinity[5]",
+  "jp": "レベル"
+ },
+ {
+  "key": "LanguageText.rankListPanel.titleRowTexts_Infinity[6]",
+  "jp": "スター"
+ },
+ {
+  "key": "LanguageText.rankListPanel.titleRowTexts_Infinity[7]",
+  "jp": "難度\\nオプション"
+ },
+ {
+  "key": "LanguageText.rankListPanel.titleRowTexts_Infinity[8]",
+  "jp": "平均\\n難度"
+ },
+ {
+  "key": "LanguageText.rankListPanel.titleRowTexts_Infinity[9]",
+  "jp": "欠片"
+ },
+ {
+  "key": "LanguageText.rankListPanel.titles[0]",
+  "jp": "通常モード"
+ },
+ {
+  "key": "LanguageText.rankListPanel.titles[1]",
+  "jp": "エンドレスモード"
+ },
+ {
+  "key": "LanguageText.rankListPanel.titles[2]",
+  "jp": "放浪モード"
+ },
+ {
+  "key": "LanguageText.rankListPanel.titles[3]",
+  "jp": "デイリーチャレンジ"
+ },
+ {
+  "key": "LanguageText.ranks[0]",
+  "jp": "コモン "
+ },
+ {
+  "key": "LanguageText.ranks[1]",
+  "jp": "レア "
+ },
+ {
+  "key": "LanguageText.ranks[2]",
+  "jp": "エピック "
+ },
+ {
+  "key": "LanguageText.ranks[3]",
+  "jp": "レジェンダリー "
+ },
+ {
+  "key": "LanguageText.runeInfo.autoFuse_FloatTip_Disable",
+  "jp": "自動合成を無効化"
+ },
+ {
+  "key": "LanguageText.runeInfo.autoFuse_FloatTip_Enable",
+  "jp": "自動合成を有効化"
+ },
+ {
+  "key": "LanguageText.runeInfo.autoFuse_IconName",
+  "jp": "自動合成"
+ },
+ {
+  "key": "LanguageText.runeInfo.autoFuse_Start",
+  "jp": "自動合成"
+ },
+ {
+  "key": "LanguageText.runeInfo.autoFuse_Stop",
+  "jp": "停止"
+ },
+ {
+  "key": "LanguageText.runeInfo.autoFuse_StopTip_CantSelectMore",
+  "jp": "これ以上は特性を選べません"
+ },
+ {
+  "key": "LanguageText.runeInfo.autoFuse_StopTip_Finish",
+  "jp": "目標を達成したため、自動合成を停止しました"
+ },
+ {
+  "key": "LanguageText.runeInfo.autoFuse_StopTip_LackOfGeometryCoin",
+  "jp": "ジオメトリコインが不足したため、自動合成を停止しました"
+ },
+ {
+  "key": "LanguageText.runeInfo.autoFuse_TipInfo_NotProcess",
+  "jp": "合成素材の特性を押すと選択できます。 \\n現在の素材では、最大propResultMax個の特性を持つ結果が得られます。 \\n現在propLock個を選択中で、あとpropToLock個選べます。 \\n注意：選ぶ特性が多いほど、必要な合成回数も増えます。 \\n自動合成はジオメトリコインを急速に消費するので、ご注意ください。  "
+ },
+ {
+  "key": "LanguageText.runeInfo.autoFuse_TipInfo_OnProcess",
+  "jp": "自動合成の実行中です。 \\n選んだ特性がすべて揃うまで止まりません。\\n対応するボタンを押せば手動で止められます。"
+ },
+ {
+  "key": "LanguageText.runeInfo.button_BuyNewBigRune",
+  "jp": "上級ルーン購入"
+ },
+ {
+  "key": "LanguageText.runeInfo.button_BuyNewRune",
+  "jp": "ランダム購入"
+ },
+ {
+  "key": "LanguageText.runeInfo.button_Clear",
+  "jp": "クリア"
+ },
+ {
+  "key": "LanguageText.runeInfo.button_DecideLater",
+  "jp": "やめる"
+ },
+ {
+  "key": "LanguageText.runeInfo.button_ReFuse",
+  "jp": "再合成"
+ },
+ {
+  "key": "LanguageText.runeInfo.button_Synthesize",
+  "jp": "合成"
+ },
+ {
+  "key": "LanguageText.runeInfo.button_TakeOff",
+  "jp": "外す"
+ },
+ {
+  "key": "LanguageText.runeInfo.floatTip_CantRecycleFavorite",
+  "jp": "お気に入りのルーンは回収できません。先にお気に入りを解除してください。"
+ },
+ {
+  "key": "LanguageText.runeInfo.fuseRule",
+  "jp": "ルールを見る"
+ },
+ {
+  "key": "LanguageText.runeInfo.mid_ButtonBuy",
+  "jp": "購入"
+ },
+ {
+  "key": "LanguageText.runeInfo.mid_ButtonEquip",
+  "jp": "装備"
+ },
+ {
+  "key": "LanguageText.runeInfo.mid_ButtonFuse",
+  "jp": "合成"
+ },
+ {
+  "key": "LanguageText.runeInfo.mid_ButtonMark",
+  "jp": "お気に入り登録"
+ },
+ {
+  "key": "LanguageText.runeInfo.mid_ButtonMark_Cancle",
+  "jp": "お気に入り解除"
+ },
+ {
+  "key": "LanguageText.runeInfo.mid_ButtonRecycle",
+  "jp": "回収"
+ },
+ {
+  "key": "LanguageText.runeInfo.mid_BuyPrice",
+  "jp": "価格"
+ },
+ {
+  "key": "LanguageText.runeInfo.mid_RecyclePrice",
+  "jp": "回収額"
+ },
+ {
+  "key": "LanguageText.runeInfo.mode_Manage",
+  "jp": "管理"
+ },
+ {
+  "key": "LanguageText.runeInfo.mode_ManageInfo",
+  "jp": "ここではルーンの装備と合成、デイリーチャレンジ報酬の受け取りができます。\\n右クリックかESCで戻ります。"
+ },
+ {
+  "key": "LanguageText.runeInfo.mode_Store",
+  "jp": "ショップ"
+ },
+ {
+  "key": "LanguageText.runeInfo.mode_StoreInfo",
+  "jp": "ここでは新しいルーンの購入と古いルーンの回収ができます。\\n右クリックかESCで戻ります。"
+ },
+ {
+  "key": "LanguageText.runeInfo.newRune_Confirm",
+  "jp": "決定"
+ },
+ {
+  "key": "LanguageText.runeInfo.newRune_Title",
+  "jp": "新しいルーン"
+ },
+ {
+  "key": "LanguageText.runeInfo.outButton_ClickTip",
+  "jp": "押すとルーン工房に入ります"
+ },
+ {
+  "key": "LanguageText.runeInfo.outButton_CurrentRune",
+  "jp": "装備中のルーン："
+ },
+ {
+  "key": "LanguageText.runeInfo.outButton_CurrentRuneEmpty",
+  "jp": "装備中のルーン：なし"
+ },
+ {
+  "key": "LanguageText.runeInfo.outButton_Info",
+  "jp": "ルーンを育てて、その恩恵を味わいましょう！"
+ },
+ {
+  "key": "LanguageText.runeInfo.outButton_LockTip",
+  "jp": "通常モードをクリアするとルーンシステムが解放されます"
+ },
+ {
+  "key": "LanguageText.runeInfo.outButton_Locked",
+  "jp": "未解放"
+ },
+ {
+  "key": "LanguageText.runeInfo.prop_BlockUpgradeType",
+  "jp": "sUpgradeType系統の強化がショップに並ばなくなります"
+ },
+ {
+  "key": "LanguageText.runeInfo.prop_OriginUpgrade",
+  "jp": "開始時に所持： "
+ },
+ {
+  "key": "LanguageText.runeInfo.prop_UpgradeType",
+  "jp": "sUpgradeType系統の強化の出現確率がsProp、価格がsPrice"
+ },
+ {
+  "key": "LanguageText.runeInfo.rune",
+  "jp": "ルーン"
+ },
+ {
+  "key": "LanguageText.runeInfo.runeEquip",
+  "jp": "装備中のルーン"
+ },
+ {
+  "key": "LanguageText.runeInfo.runeIcon_InEquip",
+  "jp": "装備\\n中"
+ },
+ {
+  "key": "LanguageText.runeInfo.runeIcon_New",
+  "jp": "新"
+ },
+ {
+  "key": "LanguageText.runeInfo.runeIcon_ToFuse",
+  "jp": "合成\\n素材"
+ },
+ {
+  "key": "LanguageText.runeInfo.runeList",
+  "jp": "所持ルーン"
+ },
+ {
+  "key": "LanguageText.runeInfo.runeStore_BuyGeometryCoin_Info",
+  "jp": "スターsPrice個でジオメトリコインsGC枚を買います。\\n購入回数が増えるほど価格は永続的に上がります。"
+ },
+ {
+  "key": "LanguageText.runeInfo.runeStore_BuyGeometryCoin_Title",
+  "jp": "ジオメトリコインを買う"
+ },
+ {
+  "key": "LanguageText.runeInfo.runeStore_BuyRuneGood_Info",
+  "jp": "ジオメトリコインsPrice枚でこのルーンを買います。"
+ },
+ {
+  "key": "LanguageText.runeInfo.runeStore_BuyRuneGood_Title",
+  "jp": "このルーンを買う"
+ },
+ {
+  "key": "LanguageText.runeInfo.runeStore_FreeRefreshTimeCountDown",
+  "jp": "無料更新まで sMin:sSec"
+ },
+ {
+  "key": "LanguageText.runeInfo.runeStore_PanelTitle",
+  "jp": "ルーンショップ"
+ },
+ {
+  "key": "LanguageText.runeInfo.runeSynthesis",
+  "jp": "ルーン合成"
+ },
+ {
+  "key": "LanguageText.runeInfo.slot_CurrentSlot",
+  "jp": "このスロット："
+ },
+ {
+  "key": "LanguageText.runeInfo.slot_CurrentSlotEmpty",
+  "jp": "このスロットは空です"
+ },
+ {
+  "key": "LanguageText.runeInfo.sort_ChooseButtons[0]",
+  "jp": "古い順"
+ },
+ {
+  "key": "LanguageText.runeInfo.sort_ChooseButtons[1]",
+  "jp": "新しい順"
+ },
+ {
+  "key": "LanguageText.runeInfo.sort_ChooseButtons[2]",
+  "jp": "形状順"
+ },
+ {
+  "key": "LanguageText.runeInfo.sort_ChooseButtons[3]",
+  "jp": "上位から順"
+ },
+ {
+  "key": "LanguageText.runeInfo.sort_ChooseButtons[4]",
+  "jp": "下位から順"
+ },
+ {
+  "key": "LanguageText.runeInfo.sort_OpenButton",
+  "jp": "並び替え"
+ },
+ {
+  "key": "LanguageText.runeInfo.sort_PanelTitle",
+  "jp": "ルーンの並び替え"
+ },
+ {
+  "key": "LanguageText.runeInfo.synResult_BigTitle",
+  "jp": "ルーン合成"
+ },
+ {
+  "key": "LanguageText.runeInfo.synResult_Choose",
+  "jp": "受け入れる"
+ },
+ {
+  "key": "LanguageText.runeInfo.synResult_SmallTitles[0]",
+  "jp": "素材A"
+ },
+ {
+  "key": "LanguageText.runeInfo.synResult_SmallTitles[1]",
+  "jp": "素材B"
+ },
+ {
+  "key": "LanguageText.runeInfo.synResult_SmallTitles[2]",
+  "jp": "結果"
+ },
+ {
+  "key": "LanguageText.runeInfo.synResult_Tip",
+  "jp": "（特性にカーソルを合わせると詳細が表示されます）"
+ },
+ {
+  "key": "LanguageText.runeInfo.tip_Defavoirite",
+  "jp": "右クリックかWで「お気に入り」を解除します。"
+ },
+ {
+  "key": "LanguageText.runeInfo.tip_Favorite",
+  "jp": "右クリックかWで「お気に入り」に登録します。"
+ },
+ {
+  "key": "LanguageText.runeInfo.tip_ViewDetail",
+  "jp": "中クリックかSで詳細を表示します。"
+ },
+ {
+  "key": "LanguageText.runeInfo.title_RuneDetail",
+  "jp": "ルーン詳細"
+ },
+ {
+  "key": "LanguageText.runeInfo.title_RuneEquip",
+  "jp": "装備"
+ },
+ {
+  "key": "LanguageText.runeInfo.title_RuneSynthesis",
+  "jp": "合成"
+ },
+ {
+  "key": "LanguageText.score",
+  "jp": "スコア"
+ },
+ {
+  "key": "LanguageText.shapeThemes[0]",
+  "jp": "現在の図形テーマ：三角。\\n敵の大半は三角形で、一部に円や四角が混ざります。"
+ },
+ {
+  "key": "LanguageText.shapeThemes[1]",
+  "jp": "現在の図形テーマ：円。\\n敵の大半は円で、一部に三角や四角が混ざります。"
+ },
+ {
+  "key": "LanguageText.shapeThemes[2]",
+  "jp": "現在の図形テーマ：四角。\\n敵の大半は四角で、一部に円や三角が混ざります。"
+ },
+ {
+  "key": "LanguageText.shapeThemes[3]",
+  "jp": "現在の図形テーマ：総合。\\n円、三角、四角の敵が等確率で出現し、より強力な敵とスーパーボスも現れます。"
+ },
+ {
+  "key": "LanguageText.shapes[0].shapeInfo",
+  "jp": "円と円環でできた敵です。移動タイプは跳弾型と跳躍型が中心です。"
+ },
+ {
+  "key": "LanguageText.shapes[0].shapeName",
+  "jp": "円"
+ },
+ {
+  "key": "LanguageText.shapes[1].shapeInfo",
+  "jp": "三角形でできた敵です。移動タイプは追尾型が中心です。"
+ },
+ {
+  "key": "LanguageText.shapes[1].shapeName",
+  "jp": "三角"
+ },
+ {
+  "key": "LanguageText.shapes[2].shapeInfo",
+  "jp": "四角と中空四角でできた敵です。移動タイプは突進型が中心です。"
+ },
+ {
+  "key": "LanguageText.shapes[2].shapeName",
+  "jp": "四角"
+ },
+ {
+  "key": "LanguageText.shop",
+  "jp": "ショップ"
+ },
+ {
+  "key": "LanguageText.shopMenu.button_Buy",
+  "jp": "購入"
+ },
+ {
+  "key": "LanguageText.shopMenu.button_Return",
+  "jp": "戻る"
+ },
+ {
+  "key": "LanguageText.shopMenu.info_Price",
+  "jp": "価格"
+ },
+ {
+  "key": "LanguageText.shopMenu.lock_Locked",
+  "jp": "ロック中\\n押すと解除"
+ },
+ {
+  "key": "LanguageText.shopMenu.lock_Unlocked",
+  "jp": "ロック解除中\\n押すとロック"
+ },
+ {
+  "key": "LanguageText.shopMenu.mysteryBag_Get",
+  "jp": "受け取る"
+ },
+ {
+  "key": "LanguageText.shopMenu.mysteryBag_Refuse",
+  "jp": "捨てる"
+ },
+ {
+  "key": "LanguageText.shopMenu.mysteryBag_Tip",
+  "jp": "受け取りますか？"
+ },
+ {
+  "key": "LanguageText.shopMenu.mysteryBag_Title",
+  "jp": "福袋"
+ },
+ {
+  "key": "LanguageText.shopMenu.panel_Shop",
+  "jp": "強化ショップ"
+ },
+ {
+  "key": "LanguageText.shopMenu.refresh",
+  "jp": "更新"
+ },
+ {
+  "key": "LanguageText.shopMenu.refresh_FreeOnce",
+  "jp": "無料"
+ },
+ {
+  "key": "LanguageText.shopMenu.smallTitle_Ability",
+  "jp": "[能力値]"
+ },
+ {
+  "key": "LanguageText.shopMenu.smallTitle_Bullet",
+  "jp": "[弾効果]"
+ },
+ {
+  "key": "LanguageText.shopMenu.smallTitle_Special",
+  "jp": "[特殊効果]"
+ },
+ {
+  "key": "LanguageText.shopMenu.soldOut_Info",
+  "jp": "次の準備フェイズで更新されます"
+ },
+ {
+  "key": "LanguageText.shopMenu.soldOut_Title",
+  "jp": "売り切れ"
+ },
+ {
+  "key": "LanguageText.shopMenu.upgrade",
+  "jp": "強化"
+ },
+ {
+  "key": "LanguageText.shopMenu.upgrade_tipN",
+  "jp": "（nは所持しているこの強化の数です。現在curnum個）"
+ },
+ {
+  "key": "LanguageText.skill.skillType[0]",
+  "jp": "パッシブスキル"
+ },
+ {
+  "key": "LanguageText.skill.skillType[1]",
+  "jp": "アクティブスキル"
+ },
+ {
+  "key": "LanguageText.skill.skillType[2]",
+  "jp": "状態スキル"
+ },
+ {
+  "key": "LanguageText.skillModule.abilityChange",
+  "jp": "能力値の変化："
+ },
+ {
+  "key": "LanguageText.skillModule.skillModule_Title",
+  "jp": "スキルモジュール"
+ },
+ {
+  "key": "LanguageText.skillModule.skillModule_Total",
+  "jp": "スキルモジュール"
+ },
+ {
+  "key": "LanguageText.skillModule.specialEffect",
+  "jp": "特殊効果："
+ },
+ {
+  "key": "LanguageText.skillModule.stringJobSkillModule",
+  "jp": "sJob sSM"
+ },
+ {
+  "key": "LanguageText.skillModule.unlockTip",
+  "jp": "スキルレベルMAXかつ熟練度レベルsLevelNeed以上で解放"
+ },
+ {
+  "key": "LanguageText.stringReplace.encost",
+  "jp": "エネルギー消費速度"
+ },
+ {
+  "key": "LanguageText.stringReplace.enmax",
+  "jp": "エネルギー容量"
+ },
+ {
+  "key": "LanguageText.stringReplace.enrec",
+  "jp": "エネルギー回復速度"
+ },
+ {
+  "key": "LanguageText.stringReplace.sBuffMax",
+  "jp": "最大ボーナス"
+ },
+ {
+  "key": "LanguageText.stringReplace.sBuffSpd",
+  "jp": "蓄積速度"
+ },
+ {
+  "key": "LanguageText.stringReplace.sLaserDamage",
+  "jp": "レーザーダメージ"
+ },
+ {
+  "key": "LanguageText.stringReplace.sLaserDamageFrequency",
+  "jp": "レーザーダメージ頻度"
+ },
+ {
+  "key": "LanguageText.stringReplace.sLaserFireNum",
+  "jp": "レーザー本数"
+ },
+ {
+  "key": "LanguageText.stringReplace.sLaserLength",
+  "jp": "レーザー長"
+ },
+ {
+  "key": "LanguageText.stringReplace.sLaserLifetime",
+  "jp": "レーザー持続時間"
+ },
+ {
+  "key": "LanguageText.stringReplace.sLaserOverload",
+  "jp": "レーザー過負荷状態"
+ },
+ {
+  "key": "LanguageText.stringReplace.sLaserWidth",
+  "jp": "レーザー幅"
+ },
+ {
+  "key": "LanguageText.stringReplace.shrad",
+  "jp": "シールド半径"
+ },
+ {
+  "key": "LanguageText.stringReplace.ssBulletDrone",
+  "jp": "主力ドローン"
+ },
+ {
+  "key": "LanguageText.stringReplace.ssBulletDrones",
+  "jp": "主力ドローン"
+ },
+ {
+  "key": "LanguageText.stringReplace.ssGrenadeDrone",
+  "jp": "榴弾ドローン"
+ },
+ {
+  "key": "LanguageText.stringReplace.ssItemDrone",
+  "jp": "支援ドローン"
+ },
+ {
+  "key": "LanguageText.stringReplace.ssLaserDrone",
+  "jp": "レーザードローン"
+ },
+ {
+  "key": "LanguageText.stringReplace.ssLaserDrones",
+  "jp": "レーザードローン"
+ },
+ {
+  "key": "LanguageText.stringReplace.ssLightDrone",
+  "jp": "オーブドローン"
+ },
+ {
+  "key": "LanguageText.stringReplace.ssSword",
+  "jp": "剣"
+ },
+ {
+  "key": "LanguageText.stringReplace.ssSwordDamage",
+  "jp": "剣のダメージ"
+ },
+ {
+  "key": "LanguageText.stringReplace.ssSwordHitBack",
+  "jp": "剣のノックバック"
+ },
+ {
+  "key": "LanguageText.stringReplace.ssSwordLength",
+  "jp": "剣の長さ"
+ },
+ {
+  "key": "LanguageText.stringReplace.ssSwordNum",
+  "jp": "剣の本数"
+ },
+ {
+  "key": "LanguageText.stringReplace.ssSwordSpeed",
+  "jp": "剣の飛行速度"
+ },
+ {
+  "key": "LanguageText.stringReplace.ssSwordWidth",
+  "jp": "剣の幅"
+ },
+ {
+  "key": "LanguageText.stringReplace.ssSwords",
+  "jp": "剣"
+ },
+ {
+  "key": "LanguageText.stringReplace.ssTargetDrone",
+  "jp": "デコイドローン"
+ },
+ {
+  "key": "LanguageText.talent_AllRoles",
+  "jp": "全クラス "
+ },
+ {
+  "key": "LanguageText.talent_Cost",
+  "jp": "強化コスト："
+ },
+ {
+  "key": "LanguageText.talent_CurLevel",
+  "jp": "レベル： "
+ },
+ {
+  "key": "LanguageText.talent_CurLevelView",
+  "jp": "レベル表示："
+ },
+ {
+  "key": "LanguageText.talent_InfinityPre",
+  "jp": "超 - "
+ },
+ {
+  "key": "LanguageText.talent_Level",
+  "jp": "レベル"
+ },
+ {
+  "key": "LanguageText.talent_MaxLevel",
+  "jp": "最大レベル： "
+ },
+ {
+  "key": "LanguageText.talent_NextLevelPreview",
+  "jp": "強化プレビュー："
+ },
+ {
+  "key": "LanguageText.talent_Proficiency",
+  "jp": "クラス熟練度"
+ },
+ {
+  "key": "LanguageText.talent_Proficiency_Progress",
+  "jp": "進捗： "
+ },
+ {
+  "key": "LanguageText.toolTip_Ability.battle_Buff",
+  "jp": " バフ由来"
+ },
+ {
+  "key": "LanguageText.toolTip_Ability.battle_Buff_CurrentView",
+  "jp": "効果まとめ :"
+ },
+ {
+  "key": "LanguageText.toolTip_Ability.battle_Buff_LayerNumber",
+  "jp": "バフ重ね掛け数 :"
+ },
+ {
+  "key": "LanguageText.toolTip_Ability.battle_Init",
+  "jp": " メインメニュー由来"
+ },
+ {
+  "key": "LanguageText.toolTip_Ability.battle_Skill",
+  "jp": " スキル由来"
+ },
+ {
+  "key": "LanguageText.toolTip_Ability.battle_Upgrade",
+  "jp": " 強化由来"
+ },
+ {
+  "key": "LanguageText.toolTip_Ability.common_From",
+  "jp": " 由来 "
+ },
+ {
+  "key": "LanguageText.toolTip_Ability.main_Basic",
+  "jp": " 基礎値"
+ },
+ {
+  "key": "LanguageText.toolTip_Ability.main_Color",
+  "jp": " カラー由来"
+ },
+ {
+  "key": "LanguageText.toolTip_Ability.main_Do",
+  "jp": " 難度オプション由来"
+ },
+ {
+  "key": "LanguageText.toolTip_Ability.main_FromSkillModule",
+  "jp": " スキルモジュール由来"
+ },
+ {
+  "key": "LanguageText.toolTip_Ability.main_InfinityInfo",
+  "jp": "ヒント：超ダメージは他の才能より能力値の上昇幅が小さいですが、レベル100まで上げられます。 \\n他の才能を最大まで上げてから伸ばすのがおすすめです。"
+ },
+ {
+  "key": "LanguageText.toolTip_Ability.main_Role",
+  "jp": " クラス由来"
+ },
+ {
+  "key": "LanguageText.toolTip_Ability.main_Rune",
+  "jp": " ルーン由来"
+ },
+ {
+  "key": "LanguageText.toolTip_Ability.main_Talent",
+  "jp": " 才能由来"
+ },
+ {
+  "key": "LanguageText.toolTip_FactorBattle.allUpgradeTotalWeight",
+  "jp": "全レアリティの重み合計"
+ },
+ {
+  "key": "LanguageText.toolTip_FactorBattle.basic",
+  "jp": " 基礎値"
+ },
+ {
+  "key": "LanguageText.toolTip_FactorBattle.fromDiffiLevel",
+  "jp": " 難度レベル由来"
+ },
+ {
+  "key": "LanguageText.toolTip_FactorBattle.fromDiffiOpt",
+  "jp": " 難度オプション由来"
+ },
+ {
+  "key": "LanguageText.toolTip_FactorBattle.fromWaveLevel",
+  "jp": " ゲームレベル由来"
+ },
+ {
+  "key": "LanguageText.toolTip_FactorBattle.upgradeBasicWeight",
+  "jp": "強化の基礎重み"
+ },
+ {
+  "key": "LanguageText.toolTip_FactorBattle.upgradeTotalWeight",
+  "jp": "強化の実効重み"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[0]",
+  "jp": "スター"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[10]",
+  "jp": "難度レベル"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[11]",
+  "jp": "ジオメトリコイン"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[12]",
+  "jp": "ルーンを装備"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[13]",
+  "jp": "ルーン合成"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[14]",
+  "jp": "ルーンを購入"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[15]",
+  "jp": "並び替え"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[16]",
+  "jp": "スキルモジュール"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[17]",
+  "jp": "上級ルーンを購入"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[18]",
+  "jp": "ルーンショップ"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[19]",
+  "jp": "合成結果を受け入れる"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[1]",
+  "jp": "欠片"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[20]",
+  "jp": "再合成"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[21]",
+  "jp": "この合成をやめる"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[22]",
+  "jp": "DPS"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[23]",
+  "jp": "コモンの戦場アイテム"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[24]",
+  "jp": "レアの戦場アイテム"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[25]",
+  "jp": "エピックの戦場アイテム"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[26]",
+  "jp": "レジェンダリーの戦場アイテム"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[27]",
+  "jp": "敵の色をカスタマイズ"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[28]",
+  "jp": "弾を半透明に"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[29]",
+  "jp": "自動開始"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[2]",
+  "jp": "クラス"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[30]",
+  "jp": "ルーン合成のルール"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[31]",
+  "jp": "自動合成"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[3]",
+  "jp": "カラー"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[4]",
+  "jp": "難度オプション"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[5]",
+  "jp": "才能"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[6]",
+  "jp": "能力値"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[7]",
+  "jp": "スキル"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[8]",
+  "jp": "クラス熟練度"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStringsHead[9]",
+  "jp": "強化ショップ"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[0]",
+  "jp": "敵を倒すと手に入ります。メインメニューでクラスを永続的に強化するのに使えます"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[10]",
+  "jp": "自分から高い難度に挑むことができ、その分だけ報酬が増えます。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[11]",
+  "jp": "レベルをクリアすると手に入り、ルーンの購入と合成に使えます。 \\n基本的にレベルを1つクリアするごとに1枚もらえます。 \\nクラス熟練度を上げると獲得枚数が増えます。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[12]",
+  "jp": "「ルーン詳細」パネルの「装備」ボタン（ショートカット：1）を押すとルーンを装備します。 \\n装備できるルーンは1つだけです。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[13]",
+  "jp": "「ルーン詳細」パネルの「合成」ボタン（ショートカット：2）を押すとルーンを合成スロットに入れます。\\nここの「合成」ボタン（ショートカット：E）を押すと、ジオメトリコイン1枚で選んだ2つのルーンを合成します。\\n合成すると素材のルーンが消費され、より強い新しいルーンが生まれます。 \\n合成後は、再合成、結果を受け入れる、合成をやめる、のいずれかを選べます。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[14]",
+  "jp": "ジオメトリコイン20枚でランダムな新しいルーンを買います。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[15]",
+  "jp": "ここを押すとルーン一覧の並び順を選べます。\\n「お気に入り」印のついたルーンは常に先頭に表示されます。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[16]",
+  "jp": "クラススキルが最大レベルに達し、一定のクラス熟練度があると、そのクラスのスキルモジュールが解放されます。 \\nスキルモジュールは能力値とクラススキルに変化を与えます。 \\n自由に組み合わせて、そのクラスならではの戦い方を作れます。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[17]",
+  "jp": "ジオメトリコイン200枚でランダムな上級ルーンを買います。 \\n上級ルーンは品質が高めですが、特性の種類はランダムに決まります。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[18]",
+  "jp": "ルーンショップでは、スターでジオメトリコインを買ったり、ジオメトリコインでルーンを買ったりできます。 \\nルーンショップの更新にはジオメトリコイン1枚が必要で、3分ごとに無料更新の機会が得られます。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[19]",
+  "jp": "素材2つを消費して合成結果を受け取ります。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[1]",
+  "jp": "敵を倒すと手に入ります。強化ショップで強化を買うのに使えます"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[20]",
+  "jp": "合成結果に満足できない場合、ここを押すとジオメトリコイン1枚で結果を作り直せます。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[21]",
+  "jp": "素材2つはそのまま残りますが、使ったジオメトリコインは戻りません。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[22]",
+  "jp": "現在のレベルでの毎秒ダメージ量です。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[23]",
+  "jp": "すべての戦場アイテムのうち、コモンの出現確率は55%です。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[24]",
+  "jp": "すべての戦場アイテムのうち、レアの出現確率は30%です。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[25]",
+  "jp": "すべての戦場アイテムのうち、エピックの出現確率は12%です。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[26]",
+  "jp": "すべての戦場アイテムのうち、レジェンダリーの出現確率は3%です。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[27]",
+  "jp": "このオプションを有効にすると、敵と壁の色を固定して設定できます。 \\n下のスライダーで色を自由に調整してください。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[28]",
+  "jp": "このオプションを有効にすると、弾と爆発エフェクトが半透明になります。 \\n下のスライダーで自由に調整できます。 \\n左端まで動かすと、弾と爆発エフェクトが完全に透明になります。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[29]",
+  "jp": "エンドレスモード専用です。\\nこのオプションを有効にすると、準備フェイズに入るたびに一定のカウントダウン後、自動で次のレベルへ進みます。 \\nカウントダウンの長さは下のスライダーで調整できます。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[2]",
+  "jp": "クラスを選びます。各クラスは固有のスキルと異なる能力値を持ちます。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[30]",
+  "jp": "[ルーン特性のルール]\\n1. 特性の数はルーンのランクと追加特性の数で決まります。\\n2. ランクに応じて、ベーシック、レア、エピック、レジェンダリーのルーンは最低それぞれ2、3、4、5個の特性を持ちます。\\n3. 追加特性の数はルーン名に+nの形で表示され、最大+4です。\\n4. したがって1つのルーンは最大9個の特性を持てます。\\n5. 各ルーンの最初の特性はルーンの形状で決まり、形状才能とみなせます。\\n\\n[ルーン合成のルール]\\n1. 合成後、結果のランクが上がることがあります。\\n2. 素材2つの追加特性数の差が3以上の場合、結果の追加特性数は減ります。\\n差が2以下の場合、結果の追加特性数が増えることがあります。 \\n3. 結果の形状は素材のどちらかからランダムに選ばれ、対応する形状才能を引き継ぎます。 \\n4. 合成後、各特性のランクが上がることがあります。\\n特に「開始時に所持」の特性はランクが上がると、新しいランクに対応するランダムな強化に内容が変わります。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[31]",
+  "jp": "ルーン合成のルールは複雑なので、効率よく合成したい場合はこのアイコンを押して自動合成を有効にできます。\\n自動合成を始める前に、素材2つの中から欲しい特性を必要な数だけ選べます。\\nそのあとシステムが毎秒20回のペースで再合成を繰り返し、選んだ特性がすべて揃うまで続けます。 \\n\\n注意：選ぶ特性が多いほど、必要な合成回数も増えます。 \\n自動合成はジオメトリコインを急速に消費するので、ご注意ください。  \\n\\nルーン合成のルールは下のアイコンから確認できます。 "
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[3]",
+  "jp": "クラスの色を選びます。見た目が変わり、能力値にも影響します。 \\nカラーランクを上げると、より上位の色を使えるようになります。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[4]",
+  "jp": "難度オプションで遊び方を決め、スターの獲得率を上げましょう。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[5]",
+  "jp": "スターを使ってクラスを永続的に強化します。 \\nクラスの才能は全クラスにもわずかな能力値ボーナスを与えます。 "
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[6]",
+  "jp": "ここで能力値を確認できます。名前にカーソルを合わせると詳細が表示されます。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[7]",
+  "jp": "各クラスは固有のスキルを持ちます。これを上げるとクラススキルが強化されます。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[8]",
+  "jp": "このクラスを使うと、レベルを1つ突破するごとにクラス熟練度が1点得られます。 \\nクラス熟練度を上げると、獲得ジオメトリコインとそのクラスの弾ダメージが永続的に増加します。"
+ },
+ {
+  "key": "LanguageText.toolTip_TipStrings[9]",
+  "jp": "欠片を使って強化を買い、ゲーム中の自機を強くします。 \\n進攻フェイズが終わるたびにショップは自動更新されます。 \\nパネル左側で手動のロックと更新ができます。 \\n欠片を100消費するごとに、強化の平均価格が5%上がります（最大3000%）。"
+ },
+ {
+  "key": "LanguageText.tooltip_GeometryCoin.basic",
+  "jp": " レベル由来"
+ },
+ {
+  "key": "LanguageText.tooltip_GeometryCoin.fromDaily",
+  "jp": " デイリーチャレンジ由来"
+ },
+ {
+  "key": "LanguageText.tooltip_GeometryCoin.fromMastery",
+  "jp": " クラス熟練度由来"
+ },
+ {
+  "key": "LanguageText.tooltip_GeometryCoin.fromMode_Endless",
+  "jp": " エンドレスモード由来"
+ },
+ {
+  "key": "LanguageText.tooltip_GeometryCoin.fromMode_Wander",
+  "jp": " 放浪モード由来"
+ },
+ {
+  "key": "LanguageText.tooltip_GeometryCoin.gainBonus",
+  "jp": "ジオメトリコイン獲得量 "
+ },
+ {
+  "key": "LanguageText.tooltip_GeometryCoin.geometryCoin",
+  "jp": "ジオメトリコイン"
+ },
+ {
+  "key": "LanguageText.tutorial.InText_Skip",
+  "jp": "（ここを押すとチュートリアルを飛ばします）"
+ },
+ {
+  "key": "LanguageText.tutorial.Init_AskTitle",
+  "jp": "簡単なチュートリアルを見ますか？"
+ },
+ {
+  "key": "LanguageText.tutorial.Init_No",
+  "jp": "いいえ"
+ },
+ {
+  "key": "LanguageText.tutorial.Init_Yes",
+  "jp": "はい"
+ },
+ {
+  "key": "LanguageText.upgradeLibrary.manualTip",
+  "jp": "左クリック長押しかマウスホイールで一覧をドラッグできます。\\n右クリックかESCで戻ります。"
+ },
+ {
+  "key": "LanguageText.upgradeLibrary.multiTip",
+  "jp": "ヒント：複数の系統を持つ強化は、複数の場所に表示されます。"
+ },
+ {
+  "key": "LanguageText.upgradeLibrary.title",
+  "jp": "強化"
+ },
+ {
+  "key": "LanguageText.wave",
+  "jp": "レベル"
+ },
+ {
+  "key": "LanguageText.waveStage[0]",
+  "jp": "準備フェイズ"
+ },
+ {
+  "key": "LanguageText.waveStage[1]",
+  "jp": "進攻フェイズ"
+ },
+ {
+  "key": "LanguageText.waveStage[2]",
+  "jp": "進攻フェイズ"
+ }
+]
