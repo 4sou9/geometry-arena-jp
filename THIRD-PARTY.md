@@ -1,5 +1,8 @@
 # Third-party components
 
+The MIT licence in [LICENSE](LICENSE) covers this mod's code and translation only.
+The components below are licensed separately.
+
 ## Noto Sans JP
 
 The installer embeds two static instances cut from the Noto Sans JP variable font that ships with
