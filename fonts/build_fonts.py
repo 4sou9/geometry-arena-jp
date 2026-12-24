@@ -1,20 +1,31 @@
 """Builds the two static font files the installer embeds.
 
-Windows ships Noto Sans JP as a variable font whose default instance is Thin, so a Regular and a
-Bold instance are cut from it. Their vertical metrics are then forced to match the Source Han Sans
+Noto Sans JP is a variable font whose default instance is Thin, so a Regular and a Bold instance
+are cut from it. Their vertical metrics are then forced to match the Source Han Sans
 CN that the game embeds, because Unity derives line height from those numbers and any difference
 would move every block of text.
 
 The result is renamed, as the OFL asks of modified fonts.
 
+The source font is downloaded from a fixed Google Fonts commit and checked against its SHA-256, so
+every machine builds the same files.
+
+    pip install -r requirements.txt
     python build_fonts.py [output directory]
 """
 
+import hashlib
 import io
 import os
 import sys
+import urllib.request
 
-VARIABLE_FONT = r"C:\Windows\Fonts\NotoSansJP-VF.ttf"
+SOURCE_URL = (
+    "https://raw.githubusercontent.com/google/fonts/"
+    "295d98a7a0c17c68f1341eaeea354e7960ea70d3/ofl/notosansjp/NotoSansJP%5Bwght%5D.ttf"
+)
+SOURCE_SHA256 = "c2f3b4d463500a2ddcd3849cded1fceeb9fd6d1c32e6cbecd568453ba50fc68f"
+CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "NotoSansJP-source.ttf")
 
 # Read from the SourceHanSansCN faces the game ships with.
 METRICS = {
@@ -32,11 +43,28 @@ FAMILY = "Noto Sans JP GA"
 OUTPUTS = {"Regular": 400, "Bold": 700}
 
 
-def build(weight, style):
+def source_font():
+    """Returns the variable font's bytes, downloading it on the first run."""
+    if os.path.exists(CACHE):
+        with open(CACHE, "rb") as f:
+            data = f.read()
+        if hashlib.sha256(data).hexdigest() == SOURCE_SHA256:
+            return data
+    with urllib.request.urlopen(SOURCE_URL, timeout=60) as response:
+        data = response.read()
+    digest = hashlib.sha256(data).hexdigest()
+    if digest != SOURCE_SHA256:
+        sys.exit(f"ダウンロードしたフォントのハッシュが違います: {digest}")
+    with open(CACHE, "wb") as f:
+        f.write(data)
+    return data
+
+
+def build(source, weight, style):
     from fontTools import ttLib
     from fontTools.varLib import instancer
 
-    font = ttLib.TTFont(VARIABLE_FONT)
+    font = ttLib.TTFont(io.BytesIO(source), recalcTimestamp=False)
     instancer.instantiateVariableFont(font, {"wght": weight}, inplace=True, updateFontNames=False)
 
     hhea = font["hhea"]
@@ -71,17 +99,11 @@ def build(weight, style):
 
 
 if __name__ == "__main__":
-    if not os.path.exists(VARIABLE_FONT):
-        sys.exit(
-            f"{VARIABLE_FONT} が見つかりません。\n"
-            "Windowsの「設定 → 時刻と言語 → 言語と地域 → 日本語 → 言語のオプション」から\n"
-            "「追加のフォント」を入れるか、Google Fonts の Noto Sans JP を同じ名前で置いてください。"
-        )
-
     out_dir = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.abspath(__file__))
     os.makedirs(out_dir, exist_ok=True)
+    source = source_font()
     for style, weight in OUTPUTS.items():
-        data = build(weight, style)
+        data = build(source, weight, style)
         path = os.path.join(out_dir, f"NotoSansJP-GA-{style}.ttf")
         with open(path, "wb") as f:
             f.write(data)

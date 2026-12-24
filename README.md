@@ -37,7 +37,14 @@ PowerShell で次を実行し、出た値をリリースページの SHA-256 と
 Get-FileHash .\GeometryArenaJP-Installer.exe
 ```
 
-中身が気になる場合は、このリポジトリのソースから自分で[ビルド](#ビルド)できます。
+`SHA256SUMS.txt` が付いているリリースのEXEは、このリポジトリのソースから [GitHub Actions](.github/workflows/release.yml) で作っています。
+[GitHub CLI](https://cli.github.com/) があれば、それも確かめられます。
+
+```powershell
+gh attestation verify GeometryArenaJP-Installer.exe --repo 4sou9/geometry-arena-jp
+```
+
+自分で[ビルド](#ビルド)して使うこともできます。
 
 ### 途中で出る画面
 
@@ -67,13 +74,18 @@ Steam の「管理」から「ローカルファイルを閲覧」で開くフ�
 
 ## ビルド
 
-MOD本体がゲームの Unity アセンブリを参照するので、ゲームを入れた環境が必要です。
+.NET SDK（8以降）と Python が必要です。ゲームは要りません。
 
 ```powershell
+pip install -r fonts/requirements.txt
 .\build.ps1
 ```
 
 `dist\GeometryArenaJP-Installer.exe` ができます。
+フォントは初回に Google Fonts から取得し、ハッシュを照合します。
+
+MOD本体は、ゲームの Unity アセンブリの代わりに `stubs/` の宣言を参照します。
+Unity の新しい機能を使うときは、そこに宣言を足してください。
 
 翻訳は `translation/parts/` を編集して `python translation/tools.py build` で反映します。
 説明文に混ざる `fac0pa` や `upType3Name` は実行時に数値へ置き換わるので、訳文から落とさないでください。

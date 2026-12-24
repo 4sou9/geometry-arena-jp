@@ -5,6 +5,7 @@ dist/
 # Build outputs that build.ps1 regenerates.
 Installer/assets/GeometryArenaJP.dll
 Installer/assets/NotoSansJP-GA-*.ttf
+fonts/NotoSansJP-source.ttf
 
 # Dumps of the game's own text, produced locally with JapaneseMod/dump.enabled.
 translation/work.json

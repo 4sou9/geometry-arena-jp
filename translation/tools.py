@@ -84,7 +84,7 @@ def build():
         targets.append(os.path.join(MOD_DIR, "JapaneseMod", "japanese.json"))
     for out in targets:
         os.makedirs(os.path.dirname(out), exist_ok=True)
-        with open(out, "w", encoding="utf-8") as f:
+        with open(out, "w", encoding="utf-8", newline="\n") as f:
             json.dump(rows, f, ensure_ascii=False, indent=1)
         print(f"wrote {len(rows)} entries to {out}")
 

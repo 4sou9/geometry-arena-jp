@@ -1,0 +1,91 @@
+# Builds the installer from the source in this repository, without the game. A tag also attests the
+# file and opens a draft release; pull requests and manual runs only build.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  build:
+    runs-on: windows-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: "10.0.x"
+      - run: pip install -r fonts/requirements.txt
+      - run: ./build.ps1
+      - name: Check that the committed translation matches its parts
+        run: git diff --exit-code
+      - name: Checksum
+        run: |
+          $hash = (Get-FileHash dist/GeometryArenaJP-Installer.exe).Hash.ToLower()
+          [IO.File]::WriteAllText("$PWD/dist/SHA256SUMS.txt", "$hash  GeometryArenaJP-Installer.exe`n")
+          Get-Content dist/SHA256SUMS.txt
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release
+          path: |
+            dist/GeometryArenaJP-Installer.exe
+            dist/SHA256SUMS.txt
+          if-no-files-found: error
+
+  # Separate from the build, so that no dependency's build code runs with these permissions.
+  release:
+    if: github.ref_type == 'tag'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release
+          path: release
+      - uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-checksums: release/SHA256SUMS.txt
+      - name: Create draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          {
+            echo "Geometry Arena v1.1.0 用の日本語化MODです。"
+            echo
+            echo "## 導入"
+            echo
+            echo "1. 下の \`GeometryArenaJP-Installer.exe\` をダウンロード"
+            echo "2. ダブルクリックして \`1\` を押す"
+            echo
+            echo "元に戻すときは \`2\` を押してください。"
+            echo
+            echo "署名のない個人製のEXEなので、Windowsの警告が出ることがあります。"
+            echo "何を書き換えるか、ファイルが本物かどうかの確かめ方は [README](https://github.com/$GH_REPO#readme) にあります。"
+            echo
+            echo "## 変更点"
+            echo
+            echo "（公開前に書く）"
+            echo
+            echo "## SHA-256"
+            echo
+            echo '```'
+            cat release/SHA256SUMS.txt
+            echo '```'
+          } > notes.md
+          gh release create "$TAG" release/* --draft --verify-tag --title "$TAG" --notes-file notes.md

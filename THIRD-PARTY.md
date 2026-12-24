@@ -5,8 +5,8 @@ The components below are licensed separately.
 
 ## Noto Sans JP
 
-The installer embeds two static instances cut from the Noto Sans JP variable font that ships with
-Windows, renamed to **Noto Sans JP GA** because they are modified. The modifications are:
+The installer embeds two static instances cut from the Noto Sans JP variable font published by
+Google Fonts, renamed to **Noto Sans JP GA** because they are modified. The modifications are:
 
 - instanced at weight 400 and weight 700, since the variable font's default instance is Thin
 - vertical metrics overwritten to match the Source Han Sans CN the game embeds, so that Unity keeps
@@ -16,7 +16,7 @@ Noto Sans JP is © 2014-2021 Adobe, with Reserved Font Name 'Source', and is lic
 SIL Open Font License, Version 1.1. The full licence text is in [fonts/OFL.txt](fonts/OFL.txt).
 The reserved name is not used by the renamed instances.
 
-`fonts/build_fonts.py` reproduces the instances from the font on the build machine.
+`fonts/build_fonts.py` reproduces the instances from a fixed commit of the Google Fonts repository.
 
 ## Mono.Cecil
 

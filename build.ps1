@@ -1,44 +1,20 @@
 ﻿<#
 Builds the single-file installer that gets attached to a GitHub release.
 
-The mod assembly compiles against the game's own Unity assemblies, so a copy of Geometry Arena has
-to be present. Point -GameDir at it, or let the script find it the same way the installer does.
+The game is not needed: the mod assembly compiles against the declarations in stubs\.
+The fonts need Python with the packages in fonts\requirements.txt.
 
     .\build.ps1
-    .\build.ps1 -GameDir "D:\SteamLibrary\steamapps\common\Geometry Arena"
     .\build.ps1 -SkipFonts        # reuse the fonts already in Installer\assets
 #>
 [CmdletBinding()]
 param(
-    [string]$GameDir,
     [switch]$SkipFonts
 )
 
 $ErrorActionPreference = "Stop"
 $root = $PSScriptRoot
 $assets = Join-Path $root "Installer\assets"
-
-function Find-GameDir {
-    $steam = (Get-ItemProperty "HKCU:\Software\Valve\Steam" -ErrorAction SilentlyContinue).SteamPath
-    if (-not $steam) { return $null }
-    $libraries = @($steam)
-    $vdf = Join-Path $steam "steamapps\libraryfolders.vdf"
-    if (Test-Path $vdf) {
-        $libraries += ([regex]::Matches((Get-Content $vdf -Raw -Encoding UTF8), '"path"\s*"([^"]+)"') |
-            ForEach-Object { $_.Groups[1].Value -replace '\\\\', '\' })
-    }
-    foreach ($library in $libraries) {
-        $candidate = Join-Path $library "steamapps\common\Geometry Arena"
-        if (Test-Path (Join-Path $candidate "Geometry Arena.exe")) { return $candidate }
-    }
-    return $null
-}
-
-if (-not $GameDir) { $GameDir = Find-GameDir }
-if (-not $GameDir -or -not (Test-Path (Join-Path $GameDir "Geometry Arena.exe"))) {
-    throw "Geometry Arena が見つかりません。-GameDir で指定してください。"
-}
-Write-Host "Game: $GameDir"
 
 New-Item -ItemType Directory -Force -Path $assets | Out-Null
 
@@ -59,8 +35,7 @@ try {
 }
 
 Write-Host "`n== mod assembly =="
-# The csproj reads GameDir to locate UnityEngine.dll and friends.
-dotnet build (Join-Path $root "GeometryArenaJP.csproj") -c Release -p:GameDir=$GameDir
+dotnet build (Join-Path $root "GeometryArenaJP.csproj") -c Release
 if ($LASTEXITCODE -ne 0) { throw "mod build failed" }
 Copy-Item (Join-Path $root "bin\Release\GeometryArenaJP.dll") $assets -Force
 
