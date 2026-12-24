@@ -52,6 +52,23 @@ namespace GeometryArenaJP.Installer
             File.WriteAllBytes(destination, file);
         }
 
+        /// <summary>Tells the game's own file from one this installer wrote, by the font names in it.</summary>
+        public static FileState Inspect(string assets)
+        {
+            byte[] file;
+            try
+            {
+                file = File.ReadAllBytes(assets);
+            }
+            catch (Exception)
+            {
+                return FileState.Unknown;
+            }
+            if (FindFontNames(file, OriginalFontName).Count == 2) return FileState.Original;
+            if (FindFontNames(file, FallbackFontName).Count == 2) return FileState.Patched;
+            return FileState.Unknown;
+        }
+
         private static void Write(byte[] file, (int Offset, int Length) face, byte[] replacement, string label)
         {
             if (replacement.Length > face.Length)
@@ -83,23 +100,30 @@ namespace GeometryArenaJP.Installer
         /// <summary>Rewrites the font name field of each face, in place, keeping its length.</summary>
         private static int ReplaceFontName(byte[] file)
         {
-            byte[] original = Encoding.UTF8.GetBytes(OriginalFontName);
             byte[] fallback = Encoding.UTF8.GetBytes(FallbackFontName);
-            if (original.Length != fallback.Length)
+            if (Encoding.UTF8.GetByteCount(OriginalFontName) != fallback.Length)
                 throw new InvalidOperationException("The replacement font name must be the same length.");
 
-            int count = 0;
-            for (int i = 4; i + original.Length <= file.Length; i++)
+            List<int> offsets = FindFontNames(file, OriginalFontName);
+            foreach (int offset in offsets) Buffer.BlockCopy(fallback, 0, file, offset, fallback.Length);
+            return offsets.Count;
+        }
+
+        /// <summary>Offsets of every font name field holding exactly this name.</summary>
+        private static List<int> FindFontNames(byte[] file, string name)
+        {
+            byte[] pattern = Encoding.UTF8.GetBytes(name);
+            var found = new List<int>();
+            for (int i = 4; i + pattern.Length <= file.Length; i++)
             {
-                if (!Matches(file, i, original)) continue;
+                if (!Matches(file, i, pattern)) continue;
                 // A Unity string is a 32-bit length followed by its bytes; the same text also sits
                 // inside the font files themselves, where no such length precedes it.
-                if (BitConverter.ToInt32(file, i - 4) != original.Length) continue;
-                Buffer.BlockCopy(fallback, 0, file, i, fallback.Length);
-                count++;
-                i += original.Length - 1;
+                if (BitConverter.ToInt32(file, i - 4) != pattern.Length) continue;
+                found.Add(i);
+                i += pattern.Length - 1;
             }
-            return count;
+            return found;
         }
 
         private static bool Matches(byte[] file, int offset, byte[] pattern)

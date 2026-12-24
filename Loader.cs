@@ -104,13 +104,23 @@ namespace GeometryArenaJP
 
 			public static void Ensure()
 			{
-				if (instance != null) return;
+				if (instance != null)
+				{
+					// The host outlives scenes, so a new scene has to start the sweeps again.
+					instance.Restart();
+					return;
+				}
 				var host = new GameObject("GeometryArenaJP.SceneText");
 				DontDestroyOnLoad(host);
 				instance = host.AddComponent<SceneTextRunner>();
 			}
 
 			private void OnEnable()
+			{
+				Restart();
+			}
+
+			private void Restart()
 			{
 				sweepsLeft = 6;
 				nextSweep = 0f;

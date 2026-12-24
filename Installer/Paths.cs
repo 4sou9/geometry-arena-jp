@@ -22,5 +22,8 @@ namespace GeometryArenaJP.Installer
         public static string In(string gameDir, string relative) => Path.Combine(gameDir, relative);
 
         public static string Backup(string path) => path + BackupSuffix;
+
+        /// <summary>Where a file is built before it replaces the real one.</summary>
+        public static string Temporary(string path) => path + ".jptmp";
     }
 }

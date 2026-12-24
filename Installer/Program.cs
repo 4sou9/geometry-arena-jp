@@ -1,4 +1,5 @@
 using System;
+using System.Diagnostics;
 using System.IO;
 using System.Linq;
 using System.Reflection;
@@ -15,6 +16,9 @@ namespace GeometryArenaJP.Installer
         private const string Title = "Geometry Arena 日本語化MOD";
         private const string InstallFlag = "--install";
         private const string UninstallFlag = "--uninstall";
+
+        private static readonly string[] TranslationFiles = { "japanese.json", "scene_japanese.json" };
+        private const string KeptSuffix = ".bak";
 
         private static bool pause;
 
@@ -35,6 +39,13 @@ namespace GeometryArenaJP.Installer
 
                 bool uninstall = args.Contains(UninstallFlag);
                 if (!chosenOnCommandLine) uninstall = AskUninstall(gameDir);
+
+                if (IsGameRunning())
+                {
+                    Console.Error.WriteLine();
+                    Console.Error.WriteLine("Geometry Arena が起動中です。ゲームを終了してから、もう一度実行してください。");
+                    return Finish(1);
+                }
 
                 // Ask first, elevate second, so nobody has to answer the same question twice.
                 if (!Elevation.CanWriteGameFiles(gameDir) && !args.Contains(Elevation.ElevatedFlag))
@@ -190,22 +201,40 @@ namespace GeometryArenaJP.Installer
             string assets = Paths.In(gameDir, Paths.SharedAssets);
 
             Console.WriteLine("導入しています…");
-            Backup(assembly);
-            Backup(assets);
+            FileState assemblyState = CodeInjector.Inspect(assembly);
+            FileState assetsState = FontPatcher.Inspect(assets);
+            RequirePatchable(assembly, assemblyState);
+            RequirePatchable(assets, assetsState);
+            Backup(assembly, assemblyState);
+            Backup(assets, assetsState);
 
+            // Both patched files are built next to the originals first, so a failure on either one
+            // leaves the game exactly as it was.
             byte[] mod = Resource("GeometryArenaJP.dll");
-            CodeInjector.Inject(Paths.Backup(assembly), assembly, Path.GetDirectoryName(assembly), mod);
-            File.WriteAllBytes(Paths.In(gameDir, Paths.ModAssembly), mod);
-            Console.WriteLine("  ゲームコードにローダーを組み込みました");
+            string newAssembly = Paths.Temporary(assembly);
+            string newAssets = Paths.Temporary(assets);
+            try
+            {
+                CodeInjector.Inject(Paths.Backup(assembly), newAssembly, Path.GetDirectoryName(assembly), mod);
+                FontPatcher.Patch(Paths.Backup(assets), newAssets,
+                    Resource("NotoSansJP-GA-Regular.ttf"), Resource("NotoSansJP-GA-Bold.ttf"));
 
-            FontPatcher.Patch(Paths.Backup(assets), assets,
-                Resource("NotoSansJP-GA-Regular.ttf"), Resource("NotoSansJP-GA-Bold.ttf"));
-            Console.WriteLine("  フォントを Noto Sans JP に差し替えました");
+                // The loader goes in before the code that calls it.
+                File.WriteAllBytes(Paths.In(gameDir, Paths.ModAssembly), mod);
+                File.Move(newAssembly, assembly, true);
+                Console.WriteLine("  ゲームコードにローダーを組み込みました");
+                File.Move(newAssets, assets, true);
+                Console.WriteLine("  フォントを Noto Sans JP に差し替えました");
+            }
+            finally
+            {
+                File.Delete(newAssembly);
+                File.Delete(newAssets);
+            }
 
             string modFolder = Paths.In(gameDir, Paths.ModFolder);
             Directory.CreateDirectory(modFolder);
-            foreach (string name in new[] { "japanese.json", "scene_japanese.json" })
-                File.WriteAllBytes(Path.Combine(modFolder, name), Resource(name));
+            foreach (string name in TranslationFiles) WriteTranslation(Path.Combine(modFolder, name), Resource(name));
             Console.WriteLine("  翻訳データを書き出しました");
 
             Console.WriteLine();
@@ -213,46 +242,92 @@ namespace GeometryArenaJP.Installer
             Console.WriteLine("訳文は " + Path.Combine(Paths.ModFolder, "japanese.json") + " を直接編集できます。");
         }
 
+        /// <summary>The translation is meant to be edited by hand, so a differing file is kept aside.</summary>
+        private static void WriteTranslation(string path, byte[] content)
+        {
+            if (File.Exists(path) && !File.ReadAllBytes(path).AsSpan().SequenceEqual(content))
+            {
+                string kept = path + KeptSuffix;
+                File.Copy(path, kept, true);
+                Console.WriteLine("  前の " + Path.GetFileName(path) + " を " + Path.GetFileName(kept) + " に残しました");
+            }
+            File.WriteAllBytes(path, content);
+        }
+
         private static void Uninstall(string gameDir)
         {
             Console.WriteLine("元に戻しています…");
-            int restored = 0;
-            foreach (string relative in new[] { Paths.Assembly, Paths.SharedAssets })
-            {
-                string target = Paths.In(gameDir, relative);
-                string backup = Paths.Backup(target);
-                if (!File.Exists(backup)) continue;
-                File.Copy(backup, target, true);
-                File.Delete(backup);
-                Console.WriteLine("  " + Path.GetFileName(target) + " を復元しました");
-                restored++;
-            }
+            string assembly = Paths.In(gameDir, Paths.Assembly);
+            string assets = Paths.In(gameDir, Paths.SharedAssets);
+            bool allOriginal = Restore(assembly, CodeInjector.Inspect(assembly));
+            allOriginal &= Restore(assets, FontPatcher.Inspect(assets));
 
+            // Game code that still calls the loader would crash without it.
             string modAssembly = Paths.In(gameDir, Paths.ModAssembly);
-            if (File.Exists(modAssembly)) File.Delete(modAssembly);
+            if (File.Exists(modAssembly) && CodeInjector.Inspect(assembly) == FileState.Original) File.Delete(modAssembly);
 
             string modFolder = Paths.In(gameDir, Paths.ModFolder);
             if (Directory.Exists(modFolder))
             {
-                foreach (string name in new[] { "japanese.json", "scene_japanese.json", "scene_dump.json", "dump.json" })
-                {
-                    string path = Path.Combine(modFolder, name);
-                    if (File.Exists(path)) File.Delete(path);
-                }
+                foreach (string name in TranslationFiles.Concat(TranslationFiles.Select(n => n + KeptSuffix))
+                             .Concat(new[] { "scene_dump.json", "dump.json" }))
+                    File.Delete(Path.Combine(modFolder, name));
                 if (!Directory.EnumerateFileSystemEntries(modFolder).Any()) Directory.Delete(modFolder);
             }
 
             Console.WriteLine();
-            Console.WriteLine(restored > 0
+            Console.WriteLine(allOriginal
                 ? "元に戻しました。"
-                : "バックアップが見つかりませんでした。Steamの「ファイルの整合性を確認」で復元できます。");
+                : "元に戻せないファイルがありました。Steamの「ファイルの整合性を確認」で復元できます。");
         }
 
-        private static void Backup(string path)
+        /// <summary>
+        /// Puts one file back and drops its backup. After a Steam update the file on disk is already
+        /// the game's own and newer than the backup, so then only the backup goes. Returns whether
+        /// the file is the original afterwards.
+        /// </summary>
+        private static bool Restore(string target, FileState state)
         {
-            string backup = Paths.Backup(path);
-            if (File.Exists(backup)) return;
-            File.Copy(path, backup);
+            string backup = Paths.Backup(target);
+            if (state == FileState.Patched && File.Exists(backup))
+            {
+                File.Copy(backup, target, true);
+                Console.WriteLine("  " + Path.GetFileName(target) + " を復元しました");
+                state = FileState.Original;
+            }
+            if (state != FileState.Original) return false;
+            File.Delete(backup);
+            return true;
+        }
+
+        private static void RequirePatchable(string path, FileState state)
+        {
+            if (state == FileState.Original) return;
+            if (state == FileState.Patched && File.Exists(Paths.Backup(path))) return;
+            throw new InvalidOperationException(
+                Path.GetFileName(path) + (state == FileState.Patched
+                    ? " の元のファイルが残っていません。"
+                    : " が壊れているか、対応していないバージョンです。")
+                + "Steamの「ファイルの整合性を確認」をしてから、もう一度実行してください。");
+        }
+
+        /// <summary>
+        /// Every patch starts from the backup, so it has to match the installed game version. An
+        /// original on disk is always at least as new as an earlier backup and replaces it.
+        /// </summary>
+        private static void Backup(string path, FileState state)
+        {
+            if (state != FileState.Original) return;
+            string temporary = Paths.Temporary(path);
+            File.Copy(path, temporary, true);
+            File.Move(temporary, Paths.Backup(path), true);
+        }
+
+        private static bool IsGameRunning()
+        {
+            Process[] running = Process.GetProcessesByName("Geometry Arena");
+            foreach (Process process in running) process.Dispose();
+            return running.Length > 0;
         }
 
         private static byte[] Resource(string name)

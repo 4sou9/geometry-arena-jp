@@ -63,16 +63,20 @@ namespace GeometryArenaJP.Installer
         }
 
         /// <summary>True if the assembly already carries our injected calls.</summary>
-        public static bool IsInjected(string assembly)
+        public static bool IsInjected(string assembly) => Inspect(assembly) == FileState.Patched;
+
+        public static FileState Inspect(string assembly)
         {
             try
             {
                 using AssemblyDefinition game = AssemblyDefinition.ReadAssembly(assembly);
-                return game.MainModule.AssemblyReferences.Any(r => r.Name == "GeometryArenaJP");
+                return game.MainModule.AssemblyReferences.Any(r => r.Name == "GeometryArenaJP")
+                    ? FileState.Patched
+                    : FileState.Original;
             }
             catch (Exception)
             {
-                return false;
+                return FileState.Unknown;
             }
         }
     }

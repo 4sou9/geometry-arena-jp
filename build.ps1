@@ -24,7 +24,7 @@ function Find-GameDir {
     $libraries = @($steam)
     $vdf = Join-Path $steam "steamapps\libraryfolders.vdf"
     if (Test-Path $vdf) {
-        $libraries += ([regex]::Matches((Get-Content $vdf -Raw), '"path"\s*"([^"]+)"') |
+        $libraries += ([regex]::Matches((Get-Content $vdf -Raw -Encoding UTF8), '"path"\s*"([^"]+)"') |
             ForEach-Object { $_.Groups[1].Value -replace '\\\\', '\' })
     }
     foreach ($library in $libraries) {
@@ -45,11 +45,18 @@ New-Item -ItemType Directory -Force -Path $assets | Out-Null
 if (-not $SkipFonts) {
     Write-Host "`n== fonts =="
     python (Join-Path $root "fonts\build_fonts.py") $assets
+    if ($LASTEXITCODE -ne 0) { throw "font build failed" }
 }
 
 Write-Host "`n== translation =="
+$previousGameDir = $env:GEOMETRY_ARENA_DIR
 $env:GEOMETRY_ARENA_DIR = ""
-python (Join-Path $root "translation\tools.py") build
+try {
+    python (Join-Path $root "translation\tools.py") build
+    if ($LASTEXITCODE -ne 0) { throw "translation build failed" }
+} finally {
+    $env:GEOMETRY_ARENA_DIR = $previousGameDir
+}
 
 Write-Host "`n== mod assembly =="
 # The csproj reads GameDir to locate UnityEngine.dll and friends.
